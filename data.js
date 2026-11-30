@@ -294,10 +294,11 @@ const travelData = {
         }
       ]
     },
-    destinations: {
+  destinations: {
       sectionTitle: "Recommended Destinations by Region",
-      sectionSubtitle: "Dedicated spot highlights across Seoul, Busan, Gangwon, Jeju, Incheon, Jeolla, and Daejeon.",
-      spots: [
+      sectionSubtitle: "Explore regional itineraries across Seoul, Busan, Gangwon, Jeju, Incheon, Jeolla, and Daejeon.",
+      spots: []
+    },
         {
           region: "Seoul",
           title: "Gyeongbokgung · Bukchon · Hongdae · Myeongdong",
