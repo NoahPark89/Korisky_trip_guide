@@ -67,7 +67,7 @@ const travelData = {
         summary: "Free multilingual travel assistance, interpretation, and tourist police support.",
         detail: "Call 1330 (no area code needed) anytime for English, Japanese, or Chinese support. For emergencies: Police is 112, Fire & Ambulance is 119.",
         image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
-      }
+      },
       {
         id: 7,
         category: "emergency",
@@ -104,7 +104,6 @@ const travelData = {
         detail: "Visit Lotte or SK Rent-a-Car desks in the 1F Arrival Hall. You MUST present three physical documents: your Passport, Home Driver's License, and a Geneva Convention International Driving Permit (IDP booklet). Digital copies are not accepted.",
         image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
       }
-      
     ]
   },
   ko: {
@@ -175,8 +174,7 @@ const travelData = {
         summary: "24시간 무료 다국어 통역, 관광 안내, 불편 신고 서비스를 제공합니다.",
         detail: "언어 소통이 어렵거나 길을 잃었을 때 국번 없이 1330으로 전화하세요. 긴급 신고는 경찰 112, 화재 및 구급차는 119입니다.",
         image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
-      }
-// [한국어 - ko.tips 배열 끝에 추가]
+      },
       {
         id: 7,
         category: "emergency",
@@ -213,7 +211,6 @@ const travelData = {
         detail: "1층 입국장 내 롯데렌터카·SK렌터카 데스크에서 차량을 인수할 때 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자'가 모두 있어야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
         image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
       }
-      
     ]
   },
   ru: {
@@ -284,8 +281,7 @@ const travelData = {
         summary: "Бесплатная многоязычная справочная, помощь с переводом и поддержка туристов.",
         detail: "Звоните 1330 без кода города в любое время. В экстренных случаях: полиция — 112, пожарная и скорая помощь — 119.",
         image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
-      }
-// [러시아어 - ru.tips 배열 끝에 추가]
+      },
       {
         id: 7,
         category: "emergency",
@@ -322,7 +318,6 @@ const travelData = {
         detail: "Подойдите к стойкам Lotte или SK Rent-a-Car в зале прилёта (1 этаж). Для получения машины обязательны: загранпаспорт, национальные права и бумажная книжка Международного водительского удостоверения (МВУ Женевской конвенции). Фото или копии не принимаются.",
         image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
       }
-      
     ]
   }
 };
