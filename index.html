@@ -8,24 +8,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;900&family=Noto+Sans:wght@400;600;700;900&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="data.js?v=2"></script>
-  <script src="app.js?v=2"></script>
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-<style>
+  <style>
     body {
       font-family: 'Noto Sans', 'Noto Sans KR', sans-serif;
     }
     .hero-bright {
-      background-image: 
-        /* 가운데 글자 영역만 아주 은은하게 밝혀서 가독성 확보 (양옆 일러스트는 거의 그대로 노출) */
+      background-image:
         radial-gradient(ellipse at center, rgba(255, 253, 250, 0.52) 0%, rgba(255, 253, 250, 0.12) 55%, rgba(255, 253, 250, 0) 85%),
-        /* 하단 경계만 아래 페이지 배경(#FAF8F5)과 자연스럽게 연결 */
         linear-gradient(to bottom, rgba(250, 248, 245, 0) 75%, rgba(250, 248, 245, 0.96) 100%),
         url('./images/hero-bright.png');
       background-position: center top;
       background-size: cover;
     }
-  </style>
   </style>
 </head>
 <body class="bg-[#FAF8F5] text-slate-800 antialiased selection:bg-rose-500 selection:text-white">
@@ -37,15 +32,15 @@
         <span class="text-rose-600">KORISKY</span>
         <span class="text-slate-900">TRIP GUIDE</span>
       </a>
- <!-- 3개 언어 전체 노출 버튼 그룹 -->
+      <!-- 3개 언어 전체 노출 버튼 그룹 -->
       <div id="lang-switcher" class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner">
-        <button onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
+        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
           EN
         </button>
-        <button onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
+        <button type="button" onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
           한국어
         </button>
-        <button onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
+        <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
           Русский
         </button>
       </div>
@@ -58,7 +53,7 @@
       <span id="hero-badge" class="inline-block px-4 py-1.5 mb-4 rounded-full text-xs font-bold tracking-widest uppercase bg-white/90 text-rose-600 border border-rose-200 shadow-sm">
         South Korea First-Timer's Handbook
       </span>
-    <h1 id="hero-title" class="text-4xl md:text-6xl font-black tracking-tight text-slate-900 mb-5 leading-tight [text-shadow:0_2px_14px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.9)]">
+      <h1 id="hero-title" class="text-4xl md:text-6xl font-black tracking-tight text-slate-900 mb-5 leading-tight [text-shadow:0_2px_14px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.9)]">
         Experience the Pulse of Korea
       </h1>
       <p id="hero-subtitle" class="text-lg md:text-xl text-slate-900 font-semibold mb-8 max-w-2xl mx-auto leading-relaxed [text-shadow:0_1px_12px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.9)]">
@@ -88,7 +83,7 @@
     <div class="bg-white border border-stone-200 rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl my-8">
       <div class="relative h-56 sm:h-64">
         <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
-        <button id="close-modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-rose-600 hover:text-white flex items-center justify-center font-bold shadow-md transition-colors">
+        <button type="button" id="close-modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-rose-600 hover:text-white flex items-center justify-center font-bold shadow-md transition-colors">
           ✕
         </button>
       </div>
@@ -108,8 +103,8 @@
   </footer>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
   <script>
     AOS.init({ once: true, duration: 600 });
   </script>
