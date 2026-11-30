@@ -22,7 +22,7 @@ const travelData = {
         summary: "Google Maps walking & driving navigation doesn't work properly in Korea due to local security laws.",
         detail: "Download 'Naver Map' or 'KakaoMap' before landing. Both support full English interfaces, real-time subway arrival times, and exact bus exit numbers.",
         ctaLabel: "Open Guide & Maps",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-map.png",
         links: [
           { label: "Naver Map Web", url: "https://map.naver.com/" },
           { label: "KakaoMap Web", url: "https://map.kakao.com/" }
@@ -36,7 +36,7 @@ const travelData = {
         summary: "Tap once for subways, buses, and convenience stores. Check exact airport kiosk & store locations.",
         detail: "Buy a T-money card at any airport convenience store (CU, GS25, 7-Eleven) and charge it with KRW cash. If you want currency exchange + transit + prepaid debit in one, use a WOWPASS machine.",
         ctaLabel: "View Map & Locations",
-        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-tmoney.png",
         locationGuide: {
           heading: "Incheon Airport Floor Map & Locations",
           items: [
@@ -59,7 +59,7 @@ const travelData = {
         summary: "Tipping is not practiced in Korea, and side dishes (Banchan) are freely refillable.",
         detail: "Look for a small button on the corner of your restaurant table to call staff. Water and extra side dishes are often self-service—just look for the 'Self (셀프)' bar.",
         ctaLabel: "Read Etiquette Tip",
-        image: "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80"
+        image: "./images/tip-food.png"
       },
       {
         id: 4,
@@ -69,7 +69,7 @@ const travelData = {
         summary: "Bright, fast, and traffic-free rail connection from B1 Transportation Center to downtown Seoul.",
         detail: "Follow 'Airport Railroad' signs to B1. Express Train runs non-stop to Seoul Station in 43 mins, while All-Stop Train stops at major stations including Gimpo Airport, Hongdae, DMC, and Seoul Station.",
         ctaLabel: "Compare Trains & Info",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-arex.png",
         comparison: {
           heading: "Express Train vs. All-Stop Train Stations",
           express: {
@@ -97,7 +97,7 @@ const travelData = {
         summary: "Papago translates menus; Kakao T and Uber (partnered with UT in Korea) help you catch taxis easily.",
         detail: "Use Papago's 'Image' mode to scan Korean restaurant menus instantly. In Korea, Uber operates with local taxis and supports foreign accounts/cards smoothly alongside Kakao T.",
         ctaLabel: "App Links & Ride Tips",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
           { label: "Kakao T", url: "https://www.kakaomobility.com/" },
@@ -112,7 +112,7 @@ const travelData = {
         summary: "Free multilingual travel assistance, interpretation, and tourist police support.",
         detail: "Call 1330 (no area code needed) anytime for English, Japanese, or Chinese support. For emergencies: Police is 112, Fire & Ambulance is 119.",
         ctaLabel: "Helpline & Visit Korea",
-        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-1330.png",
         links: [
           { label: "Visit Korea (Official Tourism)", url: "https://english.visitkorea.or.kr/" }
         ]
@@ -125,7 +125,7 @@ const travelData = {
         summary: "SKT, KT, and LG U+ counters operate at the airport. Check booth locations & support numbers.",
         detail: "1) eSIM (Fastest): Buy online before flying and scan QR via Airport Wi-Fi. 2) Physical USIM: Visit SKT, KT, or LG U+ booths with your passport. 3) Pocket Wi-Fi: Good for groups; return before departure.",
         ctaLabel: "Carrier Map & Contacts",
-        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-sim.png",
         locationGuide: {
           heading: "Incheon Airport Carrier Booths & Contacts",
           items: [
@@ -148,7 +148,7 @@ const travelData = {
         summary: "Direct buses from 1F Arrival Platforms to Myeongdong, Hongdae, Gangnam, and regional cities.",
         detail: "Buy a ticket at the 1F indoor ticket counter or outdoor kiosk, then step out to your numbered platform. Staff load your luggage underneath.",
         ctaLabel: "Bus Numbers & Map",
-        image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-bus.png",
         locationGuide: {
           heading: "Key Bus Numbers & T1 1F Boarding Gates",
           items: [
@@ -171,7 +171,7 @@ const travelData = {
         summary: "Pick up your car at T1 1F or T2 B1. Physical International Driving Permit (IDP) is mandatory.",
         detail: "Present three physical documents at the airport desk: Passport, Home Driver's License, and Geneva Convention International Driving Permit (IDP booklet). Digital copies are strictly rejected.",
         ctaLabel: "Rental Desks & Booking",
-        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-rentcar.png",
         locationGuide: {
           heading: "Airport Rent-a-Car Desk Locations",
           items: [
@@ -209,7 +209,7 @@ const travelData = {
         summary: "한국에서는 보안법상 구글 맵의 도보 및 내비게이션 길찾기 기능이 제한됩니다.",
         detail: "입국 전 'Naver Map' 또는 'KakaoMap'을 설치하세요. 영문 지원은 물론 실시간 지하철 도착 정보와 빠른 환승 출구 번호까지 정확히 안내합니다.",
         ctaLabel: "지도 링크 보기",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-map.png",
         links: [
           { label: "네이버 지도 열기", url: "https://map.naver.com/" },
           { label: "카카오맵 열기", url: "https://map.kakao.com/" }
@@ -223,7 +223,7 @@ const travelData = {
         summary: "카드 한 장으로 지하철·버스·편의점 결제 해결! 공항 내 정확한 구매·발급 위치를 확인하세요.",
         detail: "공항 1층 입국장 및 지하 1층 편의점(CU, GS25, 세븐일레븐)에서 T-money를 구매해 현금 충전할 수 있습니다. 외화 환전과 교통카드 기능을 한 번에 쓰려면 WOWPASS 무인 발급기를 이용하세요.",
         ctaLabel: "약도 & 위치 보기",
-        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-tmoney.png",
         locationGuide: {
           heading: "인천공항 층별 구매·발급 위치 약도",
           items: [
@@ -246,7 +246,7 @@ const travelData = {
         summary: "한국 식당에는 팁 문화가 없으며, 기본 반찬은 대부분 무료로 리필됩니다.",
         detail: "직원을 부를 땐 테이블 모서리의 호출 벨을 누르세요. 물과 추가 반찬은 '셀프(Self)' 코너에서 직접 가져다 먹는 경우가 많습니다.",
         ctaLabel: "에티켓 상세 보기",
-        image: "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80"
+        image: "./images/tip-food.png"
       },
       {
         id: 4,
@@ -256,7 +256,7 @@ const travelData = {
         summary: "밝고 쾌적한 지하 1층 교통센터에서 직통열차와 일반열차 정차역을 비교해 보세요.",
         detail: "지하 1층 교통센터(Airport Railroad) 표지판을 따라 이동하세요. 직통열차는 서울역까지 무정차 43분, 일반열차는 김포공항·홍대입구·디지털미디어시티(DMC) 등 주요 역에 정차합니다.",
         ctaLabel: "정차역 비교 보기",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-arex.png",
         comparison: {
           heading: "직통열차 vs 일반열차 정차역 비교",
           express: {
@@ -284,7 +284,7 @@ const travelData = {
         summary: "파파고로 메뉴를 번역하고, 카카오 T나 해외 계정·카드로도 편한 Uber로 택시를 호출하세요.",
         detail: "식당 메뉴판은 파파고 '이미지' 번역 기능으로 바로 읽을 수 있습니다. 한국에서는 Uber가 국내 택시 서비스와 연동되어 외국인 여행자도 해외 계정·카드로 택시 호출이 가능합니다.",
         ctaLabel: "파파고·카카오T·우버 링크",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-taxi.png",
         links: [
           { label: "네이버 파파고(Papago)", url: "https://papago.naver.com/" },
           { label: "카카오 T", url: "https://www.kakaomobility.com/" },
@@ -299,7 +299,7 @@ const travelData = {
         summary: "24시간 무료 다국어 통역, 관광 안내, 불편 신고 서비스를 제공합니다.",
         detail: "언어 소통이 어렵거나 길을 잃었을 때 국번 없이 1330으로 전화하세요. 긴급 신고는 경찰 112, 화재 및 구급차는 119입니다.",
         ctaLabel: "관광청 사이트 이동",
-        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-1330.png",
         links: [
           { label: "한국관광공사(Visit Korea 다국어)", url: "https://english.visitkorea.or.kr/" }
         ]
@@ -312,7 +312,7 @@ const travelData = {
         summary: "인천공항 입국장에 상주하는 SKT·KT·LG U+ 위치 약도와 고객센터 연락처를 확인하세요.",
         detail: "1) eSIM: 출국 전 온라인 구매 후 공항 와이파이에서 QR 등록. 2) 실물 유심: 입국장 SKT·KT·LG U+ 부스에 여권 제시. 3) 포켓와이파이: 여럿이 쓰기 좋으며 출국 시 반납.",
         ctaLabel: "통신사 약도 & 연락처",
-        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-sim.png",
         locationGuide: {
           heading: "인천공항 통신사(SKT·KT·LG U+) 위치 및 연락처",
           items: [
@@ -335,7 +335,7 @@ const travelData = {
         summary: "1층 입국장 승강장에서 서울 주요 거점(명동·홍대·강남) 및 전국 주요 도시로 직행합니다.",
         detail: "1층 입국장 내부 매표소 또는 외부 무인 발권기에서 목적지 좌석 티켓을 구매한 뒤 해당 승강장 번호로 나가세요. 기사님이 캐리어를 짐칸에 실어줍니다.",
         ctaLabel: "버스번호 & 승강장 보기",
-        image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-bus.png",
         locationGuide: {
           heading: "주요 행선지별 버스 번호 & 제1터미널 1F 승강장",
           items: [
@@ -358,7 +358,7 @@ const travelData = {
         summary: "T1 1층 및 T2 지하 1층 데스크에서 차량 인수 가능! 실물 국제운전면허증(IDP) 지참 필수.",
         detail: "차량 인수 시 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자' 3가지를 모두 제시해야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
         ctaLabel: "렌터카 위치 & 예약",
-        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-rentcar.png",
         locationGuide: {
           heading: "인천공항 렌터카 안내 데스크 위치",
           items: [
@@ -396,7 +396,7 @@ const travelData = {
         summary: "В Южной Корее навигация пешком и на авто в Google Maps работает ограниченно.",
         detail: "Скачайте 'Naver Map' или 'KakaoMap' до прилёта. В обоих есть английский интерфейс, расписание метро в реальном времени и точные номера выходов.",
         ctaLabel: "Ссылки на карты",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-map.png",
         links: [
           { label: "Открыть Naver Map", url: "https://map.naver.com/" },
           { label: "Открыть KakaoMap", url: "https://map.kakao.com/" }
@@ -410,7 +410,7 @@ const travelData = {
         summary: "Единая карта для метро, автобусов и магазинов. Схема расположения киосков и магазинов в терминалах.",
         detail: "Купите карту T-money в круглосуточном магазине (CU, GS25, 7-Eleven) и пополните наличными вонами (KRW). Для обмена валюты и проезда по одной карте используйте терминалы WOWPASS.",
         ctaLabel: "Схема и точки продаж",
-        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-tmoney.png",
         locationGuide: {
           heading: "Схема точек покупки в аэропорту Инчхон",
           items: [
@@ -433,7 +433,7 @@ const travelData = {
         summary: "В Корее не принято оставлять чаевые, а закуски (панчхан) часто бесплатные.",
         detail: "Чтобы позвать персонал, нажмите кнопку на краю стола. Вода и добавка закусок во многих местах самообслуживанием — ищите стойку 'Self (셀프)'.",
         ctaLabel: "Читать правило этикета",
-        image: "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80"
+        image: "./images/tip-food.png"
       },
       {
         id: 4,
@@ -443,7 +443,7 @@ const travelData = {
         summary: "Светлый транспортный центр на этаже B1: сравните остановки экспресса и обычного поезда.",
         detail: "Спуститесь на этаж B1 к указателям 'Airport Railroad'. Экспресс идёт до Сеульского вокзала 43 минуты без остановок, а обычная электричка останавливается на крупных станциях.",
         ctaLabel: "Сравнение поездов",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-arex.png",
         comparison: {
           heading: "Остановки: экспресс vs обычная электричка",
           express: {
@@ -471,7 +471,7 @@ const travelData = {
         summary: "Papago переводит меню; для вызова такси в Корее также работает Uber с иностранными аккаунтами.",
         detail: "Используйте режим 'Image' в Papago для перевода меню. В Южной Корее Uber работает совместно с местными такси и удобно поддерживает зарубежные аккаунты и карты.",
         ctaLabel: "Ссылки на приложения",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
           { label: "Kakao T", url: "https://www.kakaomobility.com/" },
@@ -486,7 +486,7 @@ const travelData = {
         summary: "Бесплатная многоязычная справочная, помощь с переводом и поддержка туристов.",
         detail: "Звоните 1330 без кода города в любое время. В экстренных случаях: полиция — 112, пожарная и скорая помощь — 119.",
         ctaLabel: "Сайт туризма Кореи",
-        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-1330.png",
         links: [
           { label: "Visit Korea (Официальный портал)", url: "https://english.visitkorea.or.kr/" }
         ]
@@ -499,7 +499,7 @@ const travelData = {
         summary: "Стойки SKT, KT и LG U+ в аэропорту: расположение в залах и контакты поддержки.",
         detail: "1) eSIM: купите онлайн и отсканируйте QR по Wi-Fi аэропорта. 2) Физическая SIM: обратитесь на стойки SKT, KT или LG U+ с паспортом. 3) Pocket Wi-Fi: удобно для группы, сдаётся при вылете.",
         ctaLabel: "Схема связей и контакты",
-        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-sim.png",
         locationGuide: {
           heading: "Стойки операторов и контакты в аэропорту Инчхон",
           items: [
@@ -522,7 +522,7 @@ const travelData = {
         summary: "Прямые рейсы с 1 этажа в Мёндон, Хондэ, Каннам, а также в Пусан, Тэгу и другие города.",
         detail: "Купите билет с указанием места в кассе или автомате на 1 этаже зала прилёта и выйдите к нужной платформе. Водитель поможет убрать багаж.",
         ctaLabel: "Номера и платформы",
-        image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-bus.png",
         locationGuide: {
           heading: "Номера автобусов и платформы (Терминал 1, 1 этаж)",
           items: [
@@ -545,7 +545,7 @@ const travelData = {
         summary: "Получение авто в T1 (1 этаж) и T2 (B1). Обязательно возьмите бумажное МВУ.",
         detail: "На стойке в аэропорту потребуются три оригинала: загранпаспорт, национальные права и бумажная книжка Международного водительского удостоверения (МВУ Женевской конвенции).",
         ctaLabel: "Стойки проката и бронь",
-        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+        image: "./images/tip-rentcar.png",
         locationGuide: {
           heading: "Расположение стоек проката авто в аэропорту",
           items: [
