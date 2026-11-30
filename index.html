@@ -27,32 +27,21 @@
 
   <header class="fixed top-0 w-full z-40 bg-white/85 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
     <div class="max-w-6xl mx-auto px-4 sm:px-5 h-16 flex items-center justify-between gap-2">
-      <a href="#" onclick="switchView('tips', true)" class="flex items-center gap-1.5 font-black text-base sm:text-xl tracking-tight shrink-0">
+      <a href="#" onclick="switchView('tips', false)" class="flex items-center gap-1.5 font-black text-base sm:text-xl tracking-tight shrink-0">
         <span class="text-rose-600">KORISKY</span>
-        <span class="text-slate-900 hidden xs:inline sm:inline">TRIP GUIDE</span>
+        <span class="text-slate-900">TRIP GUIDE</span>
       </a>
 
-      <div class="flex items-center gap-2 sm:gap-3">
-        <nav class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80">
-          <button id="nav-btn-tips" type="button" data-view="tips" onclick="switchView('tips', true)" class="view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-slate-900 text-white transition-all">
-            Travel Tips
-          </button>
-          <button id="nav-btn-planner" type="button" data-view="planner" onclick="switchView('planner', true)" class="view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-rose-600 transition-all">
-            FX · Itineraries · Budget
-          </button>
-        </nav>
-
-        <div id="lang-switcher" class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner">
-          <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
-            EN
-          </button>
-          <button type="button" onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
-            한국어
-          </button>
-          <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
-            Русский
-          </button>
-        </div>
+      <div id="lang-switcher" class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner">
+        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
+          EN
+        </button>
+        <button type="button" onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
+          한국어
+        </button>
+        <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
+          Русский
+        </button>
       </div>
     </div>
   </header>
@@ -80,14 +69,50 @@
     </div>
   </section>
 
-  <main class="max-w-6xl mx-auto px-5 py-12">
-    <!-- 별도 섹션 1: 기존 여행 팁 뷰 -->
+  <main class="max-w-6xl mx-auto px-5 py-10">
+    <!-- 중앙 상단: 특별한 아이콘 형태의 메인 섹션 탭 -->
+    <div class="flex justify-center mb-8">
+      <div class="inline-flex flex-wrap items-center justify-center gap-3 p-2 rounded-3xl bg-white/95 border border-stone-200/90 shadow-md">
+        <button
+          id="nav-btn-tips"
+          type="button"
+          data-view="tips"
+          onclick="switchView('tips', false)"
+          class="view-nav-btn group flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-black transition-all duration-300">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center bg-rose-100 text-rose-600 group-hover:scale-105 transition-transform">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+            </svg>
+          </span>
+          <span class="view-nav-label">여행 팁</span>
+        </button>
+
+        <button
+          id="nav-btn-planner"
+          type="button"
+          data-view="planner"
+          onclick="switchView('planner', false)"
+          class="view-nav-btn group flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-black transition-all duration-300">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center bg-amber-100 text-amber-700 group-hover:scale-105 transition-transform">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+              <path d="M12 7v5l3 3"></path>
+            </svg>
+          </span>
+          <span class="view-nav-label">환율 · 일정 · 예산</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 섹션 1: 기존 여행 팁 ('전체 보기' 카테고리 버튼 + 카드 리스트) -->
     <div id="tips-view">
       <div id="category-buttons" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
       <div id="tips-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
     </div>
 
-    <!-- 별도 섹션 2: 실시간 환율 · 지역별 추천 일정 · 물가/택시요금/예산 계산기 뷰 -->
+    <!-- 섹션 2: 실시간 환율 · 지역별 추천 일정 · 물가/택시요금/예산 계산기 -->
     <div id="planner-view" class="hidden space-y-14 scroll-mt-20">
       <section id="fx-section"></section>
       <section id="itinerary-section"></section>
@@ -118,8 +143,8 @@
   </footer>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="data.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <script src="data.js?v=6"></script>
+  <script src="app.js?v=6"></script>
   <script>
     AOS.init({ once: true, duration: 600 });
   </script>
