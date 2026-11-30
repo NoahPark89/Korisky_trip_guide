@@ -294,10 +294,11 @@ const travelData = {
         }
       ]
     },
-  destinations: {
+ destinations: {
       sectionTitle: "Recommended Destinations by Region",
       sectionSubtitle: "Explore regional itineraries across Seoul, Busan, Gangwon, Jeju, Incheon, Jeolla, and Daejeon.",
       spots: []
+    
     },
         {
           region: "Seoul",
