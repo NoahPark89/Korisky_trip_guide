@@ -2,10 +2,12 @@ const travelData = {
   en: {
     badge: "South Korea First-Timer's Handbook",
     heroTitle: "Experience the Pulse of Korea",
-    heroSubtitle: "Essential survival tips, itineraries, live KRW rates, and smart budget hacks for your first trip.",
+    heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
     searchPlaceholder: "Search tips (e.g., Subway, T-money, Uber, Papago, AREX)...",
     readMore: "Read Full Guide",
     footer: "© 2026 Korisky Trip Guide. Built for travelers exploring South Korea.",
+    navTips: "Travel Tips",
+    navPlanner: "FX · Itineraries · Budget",
     categories: [
       { id: "all", name: "All Tips" },
       { id: "apps", name: "Must-Have Apps" },
@@ -201,45 +203,98 @@ const travelData = {
       }
     },
     itineraries: {
-      sectionTitle: "Recommended Itineraries",
-      sectionSubtitle: "Click any plan to view the full day-by-day route and practical tips.",
-      openBtn: "View Day-by-Day Plan",
+      sectionTitle: "Recommended Itineraries by Region",
+      sectionSubtitle: "Explore Seoul, Busan, Gangwon, Jeju, Incheon, Jeolla, and Daejeon. Click any plan for full details.",
+      openBtn: "View Full Itinerary",
       plans: [
         {
           id: "seoul-4d",
-          badge: "3N 4D · FIRST-TIMER",
+          badge: "SEOUL · 3N 4D",
           title: "Seoul Essential 4-Day Highlights",
-          summary: "Royal palaces, Hanok alleys, Namsan views, Hongdae street culture, and Myeongdong food.",
+          summary: "Gyeongbokgung Palace, Bukchon Hanok Village, Namsan/Han River, Hongdae, and Myeongdong.",
           days: [
-            { day: "Day 1", title: "Arrival, T-money & Myeongdong Night Market", detail: "Arrive at Incheon Airport → Pick up eSIM/T-money → Ride AREX or Limousine Bus to Seoul → Check in & explore Myeongdong street food." },
-            { day: "Day 2", title: "Gyeongbokgung Palace, Bukchon & Insadong", detail: "Morning palace visit → Walk through Bukchon Hanok Village & Ikseon-dong → Afternoon tea & crafts in Insadong." },
-            { day: "Day 3", title: "Hongdae Youth Vibe & Han River / Namsan", detail: "Cafe hopping & indie shops in Hongdae → Sunset walk along the Han River or N Seoul Tower view." },
-            { day: "Day 4", title: "Seongsu Trend Street & Airport Departure", detail: "Last-minute shopping & cafes in Seongsu-dong → Head back to Incheon Airport via AREX/Limousine Bus." }
+            { day: "Day 1", title: "Arrival, T-money & Myeongdong", detail: "Arrive at Incheon Airport → Pick up eSIM/T-money → Ride AREX/Limousine Bus to Seoul → Explore Myeongdong street food." },
+            { day: "Day 2", title: "Gyeongbokgung, Bukchon & Insadong", detail: "Morning palace visit → Stroll Bukchon Hanok Village & Ikseon-dong → Tea & crafts in Insadong." },
+            { day: "Day 3", title: "Hongdae & Han River / Namsan", detail: "Cafes and indie shops in Hongdae → Sunset along the Han River or N Seoul Tower." },
+            { day: "Day 4", title: "Seongsu & Airport Departure", detail: "Cafes and trend shops in Seongsu-dong → Head back to Incheon Airport." }
           ]
         },
         {
-          id: "seoul-busan-6d",
-          badge: "5N 6D · KTX + COAST",
-          title: "Seoul + Busan Coastal 6-Day Route",
-          summary: "Combine Seoul city landmarks with Busan's beaches, Gamcheon village, and seafood.",
+          id: "busan-3d",
+          badge: "BUSAN · 2N 3D",
+          title: "Busan Coastal & Culture 3-Day Route",
+          summary: "Haeundae Blue Line coastal train, Gamcheon Culture Village, Jagalchi seafood, and Gwangalli.",
           days: [
-            { day: "Day 1–2", title: "Seoul Palaces, Bukchon & Myeongdong", detail: "Cover Gyeongbokgung, Namsan, and Seoul's top food streets before taking high-speed KTX south." },
-            { day: "Day 3", title: "KTX to Busan · Haeundae & Blue Line Park", detail: "Ride KTX (~2.5 hrs) to Busan → Coastal capsule/train ride along Haeundae & Cheongsapo." },
-            { day: "Day 4", title: "Gamcheon Culture Village & Jagalchi Market", detail: "Colorful hillside alleys in Gamcheon → Fresh seafood & street snacks near BIFF Square / Jagalchi." },
-            { day: "Day 5–6", title: "Return to Seoul & Departure", detail: "Morning sea view at Gwangalli → Return to Seoul or depart smoothly for your flight." }
+            { day: "Day 1", title: "Haeundae & Blue Line Park", detail: "Coastal capsule/beach train from Mipo to Cheongsapo → Evening stroll at Haeundae." },
+            { day: "Day 2", title: "Gamcheon Village & Jagalchi Market", detail: "Colorful hillside alleys in Gamcheon Culture Village → Fresh seafood & snacks at Jagalchi / BIFF Square." },
+            { day: "Day 3", title: "Gwangalli Bridge View & Departure", detail: "Morning ocean cafe at Gwangalli Beach → Depart via Busan Station or Gimhae Airport." }
+          ]
+        },
+        {
+          id: "gangwon-3d",
+          badge: "GANGWON (SOKCHO & EAST COAST) · 2N 3D",
+          title: "Gangwon Sokcho & East Coast 3-Day Route",
+          summary: "Crisp East Sea beaches, Seorak mountain scenery, Sokcho Jungang Market, and coastal drives.",
+          days: [
+            { day: "Day 1", title: "Sokcho Beach, Yeonggeumjeong & Jungang Market", detail: "East Sea ocean breeze at Sokcho Beach → Sunset view at Yeonggeumjeong → Fried chicken (Dakgangjeong) & squid sundae at Jungang Market." },
+            { day: "Day 2", title: "Seoraksan National Park & East Coast Drive", detail: "Scenic mountain trails or cable car at Seoraksan → Drive along the East Sea coast (Yangyang / Gangneung)." },
+            { day: "Day 3", title: "East Sea Sunrise & Return", detail: "Morning walk by the East Sea waves and coastal cafe → Return to Seoul or continue east coast travel." }
+          ]
+        },
+        {
+          id: "jeju-4d",
+          badge: "JEJU ISLAND · 3N 4D",
+          title: "Jeju Island Nature & Coast 4-Day Route",
+          summary: "Seongsan Ilchulbong, Udo or East/West coast cafes, hallabong citrus treats, and black pork BBQ.",
+          days: [
+            { day: "Day 1", title: "Jeju Arrival & Coastal Drive", detail: "Fly into Jeju (CJU) → Coastal cafe & ocean walk along Yongduam / Hamdeok." },
+            { day: "Day 2", title: "Seongsan Ilchulbong & East Jeju", detail: "Sunrise peak & crater walk at Seongsan Ilchulbong → Seopjikoji & emerald beaches." },
+            { day: "Day 3", title: "Hallasan / Oreum & West Jeju", detail: "Volcanic oreum hike or Osulloc tea fields → Sunset cafes in Aewol / Hyeopjae." },
+            { day: "Day 4", title: "Dongmun Market & Flight Out", detail: "Local snacks & souvenirs at Dongmun Traditional Market → Head to Jeju Airport." }
+          ]
+        },
+        {
+          id: "incheon-2d",
+          badge: "INCHEON · 1N 2D",
+          title: "Incheon Chinatown, Songdo & Coastal 2-Day Route",
+          summary: "Easy access near the airport: Chinatown & Jajangmyeon, Songdo Central Park, and Wolmido.",
+          days: [
+            { day: "Day 1", title: "Incheon Chinatown & Songdo Central Park", detail: "Explore Incheon Chinatown & Songwol-dong Fairy Tale Village → Evening walk & boat ride at Songdo Central Park." },
+            { day: "Day 2", title: "Wolmido / Yeongjong Seaside & Airport", detail: "Seaside boardwalk & seafood lunch → Smooth transfer to Incheon International Airport." }
+          ]
+        },
+        {
+          id: "jeolla-3d",
+          badge: "JEOLLA (JEONJU) · 2N 3D",
+          title: "Jeolla Food & Jeonju Hanok Village 3-Day Route",
+          summary: "Famous across Korea for rich culinary tradition, Jeonju Hanok Village, Gyeonggijeon, and Nambu Market.",
+          days: [
+            { day: "Day 1", title: "Jeonju Hanok Village & Bibimbap Feast", detail: "Stroll over 700 traditional hanok roofs in Jeonju Hanok Village → Enjoy authentic Jeonju bibimbap and local makgeolli/side dishes." },
+            { day: "Day 2", title: "Gyeonggijeon, Omokdae & Nambu Market", detail: "Visit historic Gyeonggijeon Shrine & Jeondong Cathedral → View the village from Omokdae → Night market food at Nambu Market." },
+            { day: "Day 3", title: "Jeolla Gourmet Finale & Return", detail: "Morning bakery/cafe stop and local specialty shopping → Return to Seoul or travel onward." }
+          ]
+        },
+        {
+          id: "daejeon-2d",
+          badge: "DAEJEON · 1N 2D",
+          title: "Daejeon Sungsimdang Bakery & City 2-Day Route",
+          summary: "Central KTX hub known for iconic bakery Sungsimdang, Jungang Market, and Daecheongho / Expo spots.",
+          days: [
+            { day: "Day 1", title: "Sungsimdang Bread Tour & Jungang Market", detail: "Visit Daejeon's famous bakery Sungsimdang (fried soboro & baguette) → Taste local kalguksu / dubu-duruchigi near Jungang Market." },
+            { day: "Day 2", title: "Hanbat Arboretum / Daecheongho & Departure", detail: "Relaxing morning walk in Daejeon's green parks or Daecheongho lakeside → Easy KTX/train departure." }
           ]
         }
       ]
     },
     budget: {
-      sectionTitle: "Korea Prices & Smart Budget Calculator",
+      sectionTitle: "Korea Prices, Taxi Fares & Budget Calculator",
       sectionSubtitle: "Estimate your trip cost by days, travel style, and airport transfer.",
       daysLabel: "Trip Duration (Days)",
       styleLabel: "Daily Travel Style",
       transferLabel: "Airport Transfer (Round-Trip)",
       currencyLabel: "Display Currency",
       styles: {
-        budget: { label: "Value / Backpacker", perDayKrw: 85000, desc: "Street food, casual diners, subway, self-service cafes" },
+        budget: { label: "Value / Backpacker", perDayKrw: 85000, desc: "Street food, chicken/casual diners, subway, self-service cafes" },
         standard: { label: "Standard Comfort", perDayKrw: 155000, desc: "Restaurants, cafes, attraction tickets, occasional taxi" },
         comfort: { label: "Relaxed / Plus", perDayKrw: 260000, desc: "BBQ/fine dining, extra shopping, taxis & tours" }
       },
@@ -255,18 +310,28 @@ const travelData = {
       benchmarks: [
         { item: "Subway / City Bus Base Fare", price: "~₩1,400–₩1,550" },
         { item: "Casual Meal / Kimbap / Bibimbap", price: "₩8,000–₩13,000" },
+        { item: "Korean Fried Chicken (1 whole)", price: "₩18,000–₩24,000" },
         { item: "Cafe Americano / Latte", price: "₩4,500–₩6,500" },
         { item: "Korean BBQ Dinner (per person)", price: "₩18,000–₩30,000" }
+      ],
+      taxiSectionTitle: "City Taxi Base Fares by Region (Reference)",
+      taxiNote: "Standard medium taxi base fares (subject to local municipal updates & late-night surcharges).",
+      taxiFares: [
+        { region: "Seoul · Incheon · Busan", fare: "₩4,800" },
+        { region: "Daegu", fare: "₩4,500" },
+        { region: "Daejeon · Gwangju · Jeju · Gangwon · Jeolla", fare: "₩4,000–₩4,800" }
       ]
     }
   },
   ko: {
     badge: "한국 첫 방문 여행자를 위한 핸드북",
     heroTitle: "한국의 역동적인 에너지를 경험하세요",
-    heroSubtitle: "필수 생존 팁, 추천 일정, 실시간 환율, 예상 여행 경비 계산기까지 한눈에 확인하세요.",
+    heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
     searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 우버, 파파고, 공항철도)...",
     readMore: "자세히 보기",
     footer: "© 2026 Korisky Trip Guide. 한국 여행자를 위한 실전 가이드.",
+    navTips: "여행 팁",
+    navPlanner: "환율 · 일정 · 예산",
     categories: [
       { id: "all", name: "전체 보기" },
       { id: "apps", name: "필수 앱" },
@@ -462,45 +527,98 @@ const travelData = {
       }
     },
     itineraries: {
-      sectionTitle: "추천 여행 일정",
-      sectionSubtitle: "카드를 누르면 일차별 상세 코스와 이동 팁을 자세히 볼 수 있습니다.",
+      sectionTitle: "지역별 추천 여행 일정",
+      sectionSubtitle: "서울·부산 외에 강원도(속초·동해안), 제주도, 인천, 전라도(전주한옥마을·미식), 대전(성심당) 코스까지 담았습니다.",
       openBtn: "일차별 상세 보기",
       plans: [
         {
           id: "seoul-4d",
-          badge: "3박 4일 · 입문 코스",
+          badge: "서울 · 3박 4일",
           title: "서울 핵심 3박 4일 베스트 일정",
-          summary: "고궁과 한옥 골목, 남산·한강 뷰, 홍대 문화와 명동 먹거리까지 알차게 도는 기본 코스.",
+          summary: "경복궁·북촌한옥마을·인사동, 남산/한강 뷰, 홍대 문화와 명동 먹거리까지 도는 기본 코스.",
           days: [
-            { day: "1일차", title: "인천공항 입국 · 교통카드 수령 · 명동 야시장", detail: "공항 도착 → 유심/eSIM 및 티머니 준비 → 공항철도/리무진으로 서울 이동 → 숙소 체크인 후 명동 거리 탐방." },
-            { day: "2일차", title: "경복궁 · 북촌한옥마을 · 인사동/익선동", detail: "오전 경복궁 관람 → 북촌 한옥 골목 및 익선동 카페 투어 → 인사동 쌈지길·전통찻집 산책." },
-            { day: "3일차", title: "홍대 감성거리 · 한강 공원 또는 남산 뷰", detail: "홍대 소품샵·맛집 투어 → 저녁 한강 산책 또는 N서울타워 야경 감상." },
-            { day: "4일차", title: "성수동 트렌드 투어 · 공항 이동 및 출국", detail: "성수동 카페·팝업 구경 후 공항철도/리무진 버스로 인천공항 이동." }
+            { day: "1일차", title: "인천공항 입국 · 교통카드 · 명동 거리", detail: "공항 도착 → 유심/eSIM·티머니 준비 → 공항철도/리무진으로 서울 이동 → 명동 먹거리 탐방." },
+            { day: "2일차", title: "경복궁 · 북촌한옥마을 · 인사동/익선동", detail: "오전 경복궁 관람 → 북촌 한옥 골목 및 익선동 카페 투어 → 인사동 찻집·소품 산책." },
+            { day: "3일차", title: "홍대 감성거리 · 한강 또는 N서울타워", detail: "홍대 소품샵·맛집 투어 → 한강 공원 산책 또는 N서울타워 야경 감상." },
+            { day: "4일차", title: "성수동 투어 · 공항 이동 및 출국", detail: "성수동 카페·팝업 구경 후 공항철도/리무진 버스로 인천공항 이동." }
           ]
         },
         {
-          id: "seoul-busan-6d",
-          badge: "5박 6일 · KTX + 바다",
-          title: "서울 + 부산 5박 6일 추천 일정",
-          summary: "서울 도심 핵심과 KTX로 잇는 부산 해변·감천문화마을·해산물 코스를 함께 즐기는 일정.",
+          id: "busan-3d",
+          badge: "부산 · 2박 3일",
+          title: "부산 바다 & 감성 2박 3일 일정",
+          summary: "해운대 블루라인파크 해변열차, 감천문화마을, 자갈치시장 해산물, 광안리 야경 코스.",
           days: [
-            { day: "1~2일차", title: "서울 고궁 · 북촌 · 명동·홍대 핵심 투어", detail: "서울 주요 명소와 로컬 미식을 먼저 즐긴 뒤 KTX로 부산 이동." },
-            { day: "3일차", title: "부산 도착 · 해운대 & 블루라인파크 해변열차", detail: "KTX(약 2시간 30분)로 부산 이동 → 해운대·미포~청사포 해변 열차 탑승." },
-            { day: "4일차", title: "감천문화마을 & 자갈치·남포동 먹거리", detail: "알록달록한 감천문화마을 골목 산책 → 자갈치시장·BIFF광장 인근 맛집 투어." },
-            { day: "5~6일차", title: "광안리 오션뷰 · 귀경 및 출국", detail: "광안리 해변 산책 및 카페 휴식 → 서울 복귀 또는 항공 일정에 맞춰 공항 이동." }
+            { day: "1일차", title: "해운대 & 블루라인파크 해변열차", detail: "미포~청사포 해변열차 탑승 → 해운대 해변 산책 및 맛집 탐방." },
+            { day: "2일차", title: "감천문화마을 & 자갈치·BIFF광장", detail: "알록달록한 감천문화마을 골목 투어 → 자갈치시장 회·해산물과 남포동 먹거리." },
+            { day: "3일차", title: "광안리 오션뷰 · 귀경 및 출국", detail: "광안대교가 보이는 해변 카페 휴식 → 부산역 KTX 또는 김해공항 이동." }
+          ]
+        },
+        {
+          id: "gangwon-3d",
+          badge: "강원도(속초·동해안) · 2박 3일",
+          title: "강원도 속초 & 동해안 2박 3일 일정",
+          summary: "시원한 동해안 바다와 속초중앙시장, 설악산 풍경, 해안 드라이브를 즐기는 강원도 코스.",
+          days: [
+            { day: "1일차", title: "속초해변 · 영금정 · 속초중앙시장", detail: "탁 트인 동해안 속초해변 산책 → 영금정 바다 전망 → 속초중앙시장 닭강정·오징어순대 투어." },
+            { day: "2일차", title: "설악산 국립공원 & 동해안 해안 드라이브", detail: "설악산 권금성 케이블카 또는 계곡·산책 코스 → 푸른 동해안을 따라 이어지는 해안 드라이브." },
+            { day: "3일차", title: "동해 일출/바다 산책 · 귀경", detail: "동해안 오션뷰 카페에서 여유로운 아침 → 서울 또는 영동권 이동." }
+          ]
+        },
+        {
+          id: "jeju-4d",
+          badge: "제주도 · 3박 4일",
+          title: "제주도 자연 & 해안 3박 4일 일정",
+          summary: "성산일출봉, 오름·해변 카페, 흑돼지와 감귤 디저트까지 즐기는 제주 핵심 코스.",
+          days: [
+            { day: "1일차", title: "제주 도착 & 북부 해안 산책", detail: "제주공항 도착 → 용두암 또는 함덕·협재 해변 산책과 해안 카페." },
+            { day: "2일차", title: "성산일출봉 & 동부 제주", detail: "성산일출봉 분화구 산책 → 섭지코지·우도/성산 일대 바다 풍경." },
+            { day: "3일차", title: "오름/차밭 & 서부 감성 투어", detail: "오름 산책 또는 오설록 티뮤지엄 → 애월·협재 노을 명소와 흑돼지 구이." },
+            { day: "4일차", title: "동문재래시장 · 제주공항 출국", detail: "동문시장에서 한라봉·감귤 간식과 기념품 쇼핑 후 제주공항 이동." }
+          ]
+        },
+        {
+          id: "incheon-2d",
+          badge: "인천 · 1박 2일",
+          title: "인천 차이나타운 & 송도 1박 2일 일정",
+          summary: "공항과 가까워 입국 첫날이나 출국 전날 붙이기 좋은 인천 차이나타운·송도·월미도 코스.",
+          days: [
+            { day: "1일차", title: "인천 차이나타운 & 송도 센트럴파크", detail: "차이나타운 짜장면·공갈빵과 송월동 동화마을 구경 → 저녁 송도 센트럴파크 야경 산책." },
+            { day: "2일차", title: "월미도/영종 바다 · 인천공항 이동", detail: "바닷가 산책 및 해물 칼국수/조개구이 식사 → 인천국제공항으로 편리하게 이동." }
+          ]
+        },
+        {
+          id: "jeolla-3d",
+          badge: "전라도(전주) · 2박 3일",
+          title: "전라도 전주한옥마을 & 미식 2박 3일 일정",
+          summary: "전주한옥마을과 경기전·남부시장, 그리고 '맛의 고장' 전라도 음식 매력을 제대로 즐기는 코스.",
+          days: [
+            { day: "1일차", title: "전주한옥마을 산책 & 전주비빔밥 미식", detail: "전통 기와가 이어진 전주한옥마을 골목 탐방 → 전주비빔밥과 정갈한 한정식·전라도 반찬 맛보기." },
+            { day: "2일차", title: "경기전 · 전동성당 · 남부시장 야시장", detail: "경기전과 전동성당 둘러보기 → 오목대에서 한옥마을 전경 감상 → 남부시장 먹거리·청년몰 투어." },
+            { day: "3일차", title: "전통 찻집 & 전라도 맛집 마무리", detail: "한옥 찻집에서 모과차·쌍화차 한 잔 → 전라도 특산 음식 맛본 뒤 귀경." }
+          ]
+        },
+        {
+          id: "daejeon-2d",
+          badge: "대전 · 1박 2일",
+          title: "대전 성심당 & 원도심 1박 2일 일정",
+          summary: "전국구 유명 빵집 '성심당' 빵지순례와 중앙시장 칼국수·두부두루치기, 대청호/엑스포 코스.",
+          days: [
+            { day: "1일차", title: "대전 성심당 빵지순례 & 중앙시장 먹방", detail: "대전의 대표 명물 빵집 성심당 방문(튀김소보로·판타스틱 등) → 중앙시장 인근 칼국수·두부두루치기 식사." },
+            { day: "2일차", title: "한밭수목원/대청호 산책 & 이동", detail: "도심 공원이나 대청호 드라이브로 여유롭게 마무리 → 대전역·복합터미널에서 이동." }
           ]
         }
       ]
     },
     budget: {
-      sectionTitle: "한국 여행 물가 & 예산 계산기",
+      sectionTitle: "한국 여행 물가 · 도시별 택시요금 & 예산 계산기",
       sectionSubtitle: "여행 일수, 여행 스타일, 공항 이동 수단을 고르면 예상 경비를 자동 계산합니다.",
       daysLabel: "여행 일수 (일)",
       styleLabel: "1일 여행 스타일",
       transferLabel: "공항 이동 (왕복 기준)",
       currencyLabel: "환산 통화 선택",
       styles: {
-        budget: { label: "가성비 알뜰형", perDayKrw: 85000, desc: "분식·백반·스트리트 푸드 위주, 지하철·버스 중심" },
+        budget: { label: "가성비 알뜰형", perDayKrw: 85000, desc: "분식·치킨/백반 위주, 지하철·버스 중심" },
         standard: { label: "표준 균형형", perDayKrw: 155000, desc: "일반 식당·카페·입장료·택시 일부 활용" },
         comfort: { label: "여유 프리미엄형", perDayKrw: 260000, desc: "고기·외식 비중 높음, 쇼핑·택시·투어 여유 있게" }
       },
@@ -516,18 +634,28 @@ const travelData = {
       benchmarks: [
         { item: "지하철 / 시내버스 기본요금", price: "약 1,400~1,550원" },
         { item: "분식·김밥·백반 한 끼", price: "8,000~13,000원" },
+        { item: "치킨 한 마리 (프랜차이즈 기준)", price: "18,000~24,000원" },
         { item: "카페 아메리카노 / 라떼", price: "4,500~6,500원" },
         { item: "삼겹살·고기 외식 (1인 기준)", price: "18,000~30,000원" }
+      ],
+      taxiSectionTitle: "도시별 시내 택시 기본요금 (참고)",
+      taxiNote: "중형택시 기본요금 기준(지자체 요금 조정 및 심야 할증에 따라 달라질 수 있습니다).",
+      taxiFares: [
+        { region: "서울 · 인천 · 부산", fare: "4,800원" },
+        { region: "대구", fare: "4,500원" },
+        { region: "대전 · 광주 · 제주 · 강원 · 전라", fare: "4,000~4,800원" }
       ]
     }
   },
   ru: {
     badge: "Путеводитель для тех, кто в Корее впервые",
     heroTitle: "Почувствуйте пульс Кореи",
-    heroSubtitle: "Советы, маршруты, курсы валют к KRW в реальном времени и калькулятор бюджета поездки.",
+    heroSubtitle: "Главные советы по выживанию, полезные приложения и лайфхаки для первой поездки в Южную Корею.",
     searchPlaceholder: "Поиск советов (например: метро, T-money, Uber, Papago, AREX)...",
     readMore: "Подробнее",
     footer: "© 2026 Korisky Trip Guide. Практический гид для путешественников по Южной Корее.",
+    navTips: "Советы",
+    navPlanner: "Курсы · Маршруты · Бюджет",
     categories: [
       { id: "all", name: "Все советы" },
       { id: "apps", name: "Нужные приложения" },
@@ -723,45 +851,98 @@ const travelData = {
       }
     },
     itineraries: {
-      sectionTitle: "Рекомендуемые маршруты",
-      sectionSubtitle: "Нажмите на карточку, чтобы открыть подробный план по дням.",
+      sectionTitle: "Маршруты по регионам Кореи",
+      sectionSubtitle: "Сеул, Пусан, Канвондо (Сокчо и восточное побережье), Чеджу, Инчхон, Чолла (Чонджу) и Тэджон.",
       openBtn: "Открыть план по дням",
       plans: [
         {
           id: "seoul-4d",
-          badge: "3 НОЧИ / 4 ДНЯ",
+          badge: "СЕУЛ · 3 НОЧИ / 4 ДНЯ",
           title: "Базовый маршрут по Сеулу за 4 дня",
-          summary: "Дворцы, ханоки, виды на город, атмосфера Хондэ и уличная еда Мёндона.",
+          summary: "Дворцы, ханоки Букчона, река Хан / Намсан, Хондэ и уличная еда Мёндона.",
           days: [
-            { day: "День 1", title: "Прилёт, карта проезда и вечер в Мёндоне", detail: "Прилёт в Инчхон → связь и карта T-money → поезд AREX или автобус в Сеул → прогулка и еда в Мёндоне." },
-            { day: "День 2", title: "Кёнбоккун, Букчон и Инсадон", detail: "Утром дворец Кёнбоккун → деревня ханоков Букчон и улочки Иксондон → чайные и сувениры в Инсадоне." },
-            { day: "День 3", title: "Хондэ и река Хан / башня Намсан", detail: "Кафе и магазины в Хондэ → закат у реки Хан или панорама с башни N Seoul Tower." },
-            { day: "День 4", title: "Сонсудон и выезд в аэропорт", detail: "Современные кофейни и шоурумы в Сонсудоне → трансфер в аэропорт Инчхон." }
+            { day: "День 1", title: "Прилёт, карта проезда и Мёндон", detail: "Инчхон → связь и T-money → AREX или автобус в Сеул → вечер в Мёндоне." },
+            { day: "День 2", title: "Кёнбоккун, Букчон и Инсадон", detail: "Дворец Кёнбоккун → деревня ханоков Букчон и Иксондон → чайные в Инсадоне." },
+            { day: "День 3", title: "Хондэ и река Хан / Намсан", detail: "Хондэ → закат у реки Хан или башня N Seoul Tower." },
+            { day: "День 4", title: "Сонсудон и выезд в аэропорт", detail: "Кафе и шоурумы Сонсудона → выезд в аэропорт Инчхон." }
           ]
         },
         {
-          id: "seoul-busan-6d",
-          badge: "5 НОЧЕЙ / 6 ДНЕЙ",
-          title: "Сеул + Пусан за 6 дней на KTX",
-          summary: "Сочетание столичного ритма Сеула и морского побережья Пусана.",
+          id: "busan-3d",
+          badge: "ПУСАН · 2 НОЧИ / 3 ДНЯ",
+          title: "Пусан: побережье и колорит за 3 дня",
+          summary: "Хэундэ и береговой поезд, деревня Камчхон, рынок Чагальчхи и Кваналли.",
           days: [
-            { day: "Дни 1–2", title: "Главные места Сеула", detail: "Дворцы, смотровые площадки и гастрономия Сеула перед поездкой на скоростном поезде KTX." },
-            { day: "День 3", title: "Переезд в Пусан · Хэундэ и береговой поезд", detail: "Поезд KTX (~2,5 ч) до Пусана → прогулка и прибрежный поезд в районе Хэундэ / Чхонсапхо." },
-            { day: "День 4", title: "Деревня Камчхон и рынок Чагальчхи", detail: "Разноцветные улочки деревни Камчхон → морепродукты и уличная еда у рынка Чагальчхи." },
-            { day: "Дни 5–6", title: "Кваналли, возвращение и вылет", detail: "Виды на мост Кваналли → возвращение в Сеул или выезд в аэропорт." }
+            { day: "День 1", title: "Хэундэ и Blue Line Park", detail: "Береговой поезд от Мипо до Чхонсапхо → прогулка у моря в Хэундэ." },
+            { day: "День 2", title: "Камчхон и рынок Чагальчхи", detail: "Яркие улочки деревни Камчхон → морепродукты и уличная еда у Чагальчхи." },
+            { day: "День 3", title: "Кваналли и отъезд", detail: "Вид на мост Кваналли → поезд KTX или вылет из Кимхэ." }
+          ]
+        },
+        {
+          id: "gangwon-3d",
+          badge: "КАНВОНДО (СОКЧО) · 2 НОЧИ / 3 ДНЯ",
+          title: "Канвондо: Сокчо и Восточное море за 3 дня",
+          summary: "Восточное побережье, рынок Сокчо, горы Сораксан и прибрежные маршруты.",
+          days: [
+            { day: "День 1", title: "Пляж Сокчо, Ёнгымджон и рынок", detail: "Восточное море у пляжа Сокчо → виды у Ёнгымджон → курица такканджон и кальмар на рынке Сокчо." },
+            { day: "День 2", title: "Сораксан и трасса вдоль моря", detail: "Горы Сораксан → живописная дорога вдоль Восточного моря." },
+            { day: "День 3", title: "Утро у моря и возвращение", detail: "Кофе с видом на море → возвращение в Сеул или поездка дальше." }
+          ]
+        },
+        {
+          id: "jeju-4d",
+          badge: "ОСТРОВ ЧЕДЖУ · 3 НОЧИ / 4 ДНЯ",
+          title: "Остров Чеджу: природа и берега за 4 дня",
+          summary: "Сонсан Ильчульбон, вулканические орымы, западные пляжи и чёрная свинина.",
+          days: [
+            { day: "День 1", title: "Прилёт на Чеджу и побережье", detail: "Прилёт в аэропорт Чеджу → прогулка у моря и кафе." },
+            { day: "День 2", title: "Пик Сонсан Ильчульбон и восток", detail: "Подъём на Сонсан Ильчульбон → мыс Сопджикоджи и восточное побережье." },
+            { day: "День 3", title: "Орымы/чайные поля и запад", detail: "Орымы или чайные плантации Осуллок → закат на западе и корейское BBQ." },
+            { day: "День 4", title: "Рынок Тонмун и вылет", detail: "Мандарины и сувениры на рынке Тонмун → аэропорт Чеджу." }
+          ]
+        },
+        {
+          id: "incheon-2d",
+          badge: "ИНЧХОН · 1 НОЧЬ / 2 ДНЯ",
+          title: "Инчхон: Чайнатаун и Сондо за 2 дня",
+          summary: "Удобно рядом с аэропортом: Чайнатаун, парк Сондо и набережная Вольмидо.",
+          days: [
+            { day: "День 1", title: "Чайнатаун и парк Сондо", detail: "Чайнатаун и деревня сказок Сонвольдон → вечер в парке Сондо." },
+            { day: "День 2", title: "Побережье и аэропорт Инчхон", detail: "Прогулка у моря → удобный трансфер в аэропорт Инчхон." }
+          ]
+        },
+        {
+          id: "jeolla-3d",
+          badge: "ЧОЛЛА (ЧОНДЖУ) · 2 НОЧИ / 3 ДНЯ",
+          title: "Чолла: деревня ханоков Чонджу и кухня за 3 дня",
+          summary: "Регион славится богатой кухней, деревней ханоков Чонджу, Кёнгиджон и рынком Намбу.",
+          days: [
+            { day: "День 1", title: "Ханок-деревня Чонджу и пибимпап", detail: "Прогулка по кварталу ханоков Чонджу → знаменитый чонджуский пибимпап и закуски." },
+            { day: "День 2", title: "Кёнгиджон, Омокдэ и рынок Намбу", detail: "Кёнгиджон и собор Чондон → вид с холма Омокдэ → рынок Намбу." },
+            { day: "День 3", title: "Чайная церемония и возвращение", detail: "Традиционный чай → возвращение в Сеул." }
+          ]
+        },
+        {
+          id: "daejeon-2d",
+          badge: "ТЭДЖОН · 1 НОЧЬ / 2 ДНЯ",
+          title: "Тэджон: пекарня Сонсимдан и город за 2 дня",
+          summary: "Знаменитая пекарня Сонсимдан, центральный рынок, калькуксу и озеро Тэчхонхо.",
+          days: [
+            { day: "День 1", title: "Пекарня Сонсимдан и рынок", detail: "Знаменитая пекарня Сонсимдан → лапша калькуксу и тубу туручхиги у центрального рынка." },
+            { day: "День 2", title: "Парки / Тэчхонхо и отъезд", detail: "Прогулка в парке или у озера Тэчхонхо → удобный выезд на поезде KTX." }
           ]
         }
       ]
     },
     budget: {
-      sectionTitle: "Цены в Корее и калькулятор бюджета",
+      sectionTitle: "Цены в Корее, такси по городам и бюджет",
       sectionSubtitle: "Выберите дни, темп поездки и трансфер из аэропорта для расчёта.",
       daysLabel: "Дней в поездке",
       styleLabel: "Стиль поездки (в день)",
       transferLabel: "Трансфер из аэропорта (туда-обратно)",
       currencyLabel: "Валюта пересчёта",
       styles: {
-        budget: { label: "Эконом", perDayKrw: 85000, desc: "Уличная еда, простые кафе, метро и автобусы" },
+        budget: { label: "Эконом", perDayKrw: 85000, desc: "Уличная еда, курица/простые кафе, метро и автобусы" },
         standard: { label: "Стандарт", perDayKrw: 155000, desc: "Рестораны, кофейни, билеты, иногда такси" },
         comfort: { label: "Комфорт", perDayKrw: 260000, desc: "BBQ и рестораны, больше покупок и такси" }
       },
@@ -777,8 +958,16 @@ const travelData = {
       benchmarks: [
         { item: "Проезд в метро / автобусе", price: "~₩1,400–₩1,550" },
         { item: "Обед в простом кафе / кимпаб", price: "₩8,000–₩13,000" },
+        { item: "Корейская курица (целая порция)", price: "₩18,000–₩24,000" },
         { item: "Кофе (американо / латте)", price: "₩4,500–₩6,500" },
         { item: "Ужин с корейским BBQ (на человека)", price: "₩18,000–₩30,000" }
+      ],
+      taxiSectionTitle: "Базовый тариф такси по городам (ориентир)",
+      taxiNote: "Базовый тариф обычного такси (завит от региона и ночной наценки).",
+      taxiFares: [
+        { region: "Сеул · Инчхон · Пусан", fare: "₩4,800" },
+        { region: "Тэгу", fare: "₩4,500" },
+        { region: "Тэджон · Кванджу · Чеджу · Канвондо · Чолла", fare: "₩4,000–₩4,800" }
       ]
     }
   }
