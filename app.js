@@ -1,11 +1,11 @@
 const langOrder = ["ru", "ko", "en"];
 const langLabels = {
-  en: "한국어",   // 누르면 다음 언어(ko)로 이동
-  ko: "Русский",  // 누르면 다음 언어(ru)로 이동
-  ru: "English"   // 누르면 다음 언어(en)로 이동
+  ru: "한국어",   // 러시아어 화면일 때 다음(ko) 버튼 표시
+  ko: "English",  // 한국어 화면일 때 다음(en) 버튼 표시
+  en: "Русский"   // 영어 화면일 때 다음(ru) 버튼 표시
 };
 
-let currentLang = "en";
+let currentLang = "ru";
 let currentCategory = "all";
 let searchQuery = "";
 
