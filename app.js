@@ -228,11 +228,22 @@ searchInput.addEventListener("input", (e) => {
   renderPage();
 });
 
-langToggleBtn.addEventListener("click", () => {
-  const nextIndex = (langOrder.indexOf(currentLang) + 1) % langOrder.length;
-  currentLang = langOrder[nextIndex];
+function setLanguage(lang) {
+  if (!travelData[lang]) return;
+  currentLang = lang;
   renderPage();
-});
+}
+
+function updateLangButtons() {
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    const isActive = btn.dataset.lang === currentLang;
+    if (isActive) {
+      btn.className = "lang-btn px-3 py-1 rounded-full text-xs font-bold bg-rose-600 text-white shadow-sm transition-all";
+    } else {
+      btn.className = "lang-btn px-3 py-1 rounded-full text-xs font-bold text-slate-600 hover:text-rose-600 transition-all";
+    }
+  });
+}
 
 closeModalBtn.addEventListener("click", closeModal);
 modal.addEventListener("click", (e) => {
