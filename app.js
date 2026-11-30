@@ -101,7 +101,7 @@ async function fetchLiveRates() {
   }
 }
 
-function switchView(viewName, shouldScroll = true) {
+function switchView(viewName, shouldScroll = false) {
   currentView = viewName === "planner" ? "planner" : "tips";
 
   const tipsSection = document.getElementById("tips-view");
@@ -117,8 +117,8 @@ function switchView(viewName, shouldScroll = true) {
   document.querySelectorAll(".view-nav-btn").forEach((btn) => {
     const active = btn.dataset.view === currentView;
     btn.className = active
-      ? "view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-slate-900 text-white shadow-sm transition-all"
-      : "view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-rose-600 transition-all";
+      ? "view-nav-btn group flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-black bg-gradient-to-r from-rose-600 to-rose-500 text-white shadow-md shadow-rose-500/25 scale-[1.02] transition-all duration-300"
+      : "view-nav-btn group flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-bold bg-[#FAF8F5] text-slate-700 hover:bg-rose-50/80 hover:text-rose-600 border border-stone-200/80 transition-all duration-300";
   });
 
   if (shouldScroll) {
@@ -492,10 +492,10 @@ function renderPage() {
   if (heroSubtitleEl) heroSubtitleEl.textContent = data.heroSubtitle;
   if (searchInput) searchInput.placeholder = data.searchPlaceholder;
 
-  const navTipsEl = document.getElementById("nav-btn-tips");
-  const navPlannerEl = document.getElementById("nav-btn-planner");
-  if (navTipsEl && data.navTips) navTipsEl.textContent = data.navTips;
-  if (navPlannerEl && data.navPlanner) navPlannerEl.textContent = data.navPlanner;
+  const navTipsLabelEl = document.querySelector("#nav-btn-tips .view-nav-label");
+  const navPlannerLabelEl = document.querySelector("#nav-btn-planner .view-nav-label");
+  if (navTipsLabelEl && data.navTips) navTipsLabelEl.textContent = data.navTips;
+  if (navPlannerLabelEl && data.navPlanner) navPlannerLabelEl.textContent = data.navPlanner;
 
   if (langToggleBtn) {
     langToggleBtn.textContent = langLabels[currentLang] || "한국어";
