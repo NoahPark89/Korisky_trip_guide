@@ -35,9 +35,18 @@
         <span class="text-rose-600">KORISKY</span>
         <span class="text-slate-900">TRIP GUIDE</span>
       </a>
-      <button id="lang-toggle" class="px-4 py-1.5 rounded-full text-xs font-bold bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white border border-rose-200 transition-colors shadow-sm">
-        한국어
-      </button>
+ <!-- 3개 언어 전체 노출 버튼 그룹 -->
+      <div id="lang-switcher" class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner">
+        <button onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
+          EN
+        </button>
+        <button onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
+          한국어
+        </button>
+        <button onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
+          Русский
+        </button>
+      </div>
     </div>
   </header>
 
