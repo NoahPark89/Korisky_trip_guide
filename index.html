@@ -26,21 +26,33 @@
 <body class="bg-[#FAF8F5] text-slate-800 antialiased selection:bg-rose-500 selection:text-white">
 
   <header class="fixed top-0 w-full z-40 bg-white/85 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2 font-black text-xl tracking-tight">
+    <div class="max-w-6xl mx-auto px-4 sm:px-5 h-16 flex items-center justify-between gap-2">
+      <a href="#" onclick="switchView('tips', true)" class="flex items-center gap-1.5 font-black text-base sm:text-xl tracking-tight shrink-0">
         <span class="text-rose-600">KORISKY</span>
-        <span class="text-slate-900">TRIP GUIDE</span>
+        <span class="text-slate-900 hidden xs:inline sm:inline">TRIP GUIDE</span>
       </a>
-      <div id="lang-switcher" class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner">
-        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
-          EN
-        </button>
-        <button type="button" onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
-          한국어
-        </button>
-        <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all">
-          Русский
-        </button>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <nav class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80">
+          <button id="nav-btn-tips" type="button" data-view="tips" onclick="switchView('tips', true)" class="view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-slate-900 text-white transition-all">
+            Travel Tips
+          </button>
+          <button id="nav-btn-planner" type="button" data-view="planner" onclick="switchView('planner', true)" class="view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-rose-600 transition-all">
+            FX · Itineraries · Budget
+          </button>
+        </nav>
+
+        <div id="lang-switcher" class="flex items-center gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner">
+          <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
+            EN
+          </button>
+          <button type="button" onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
+            한국어
+          </button>
+          <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold transition-all">
+            Русский
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -68,15 +80,19 @@
     </div>
   </section>
 
-  <main class="max-w-6xl mx-auto px-5 py-12 space-y-16">
-    <div>
+  <main class="max-w-6xl mx-auto px-5 py-12">
+    <!-- 별도 섹션 1: 기존 여행 팁 뷰 -->
+    <div id="tips-view">
       <div id="category-buttons" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
       <div id="tips-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
     </div>
 
-    <section id="fx-section"></section>
-    <section id="itinerary-section"></section>
-    <section id="budget-section"></section>
+    <!-- 별도 섹션 2: 실시간 환율 · 지역별 추천 일정 · 물가/택시요금/예산 계산기 뷰 -->
+    <div id="planner-view" class="hidden space-y-14 scroll-mt-20">
+      <section id="fx-section"></section>
+      <section id="itinerary-section"></section>
+      <section id="budget-section"></section>
+    </div>
   </main>
 
   <div id="tip-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4 overflow-y-auto">
@@ -102,8 +118,8 @@
   </footer>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="data.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="data.js?v=5"></script>
+  <script src="app.js?v=5"></script>
   <script>
     AOS.init({ once: true, duration: 600 });
   </script>
