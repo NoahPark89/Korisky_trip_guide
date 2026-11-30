@@ -1,9 +1,11 @@
 const travelData = {
   en: {
+    badge: "South Korea First-Timer's Handbook",
     heroTitle: "Experience the Pulse of Korea",
     heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
     searchPlaceholder: "Search tips (e.g., Subway, T-money, Map, Tipping)...",
     readMore: "Read Full Guide",
+    footer: "© 2026 Korisky Trip Guide. Built for travelers exploring South Korea.",
     categories: [
       { id: "all", name: "All Tips" },
       { id: "apps", name: "Must-Have Apps" },
@@ -69,10 +71,12 @@ const travelData = {
     ]
   },
   ko: {
+    badge: "한국 첫 방문 여행자를 위한 핸드북",
     heroTitle: "한국의 역동적인 에너지를 경험하세요",
     heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
     searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 지도, 팁 문화)...",
     readMore: "자세히 보기",
+    footer: "© 2026 Korisky Trip Guide. 한국 여행자를 위한 실전 가이드.",
     categories: [
       { id: "all", name: "전체 보기" },
       { id: "apps", name: "필수 앱" },
@@ -138,10 +142,12 @@ const travelData = {
     ]
   },
   ru: {
+    badge: "Путеводитель для тех, кто в Корее впервые",
     heroTitle: "Почувствуйте пульс Кореи",
     heroSubtitle: "Главные советы по выживанию, полезные приложения и лайфхаки для первой поездки в Южную Корею.",
     searchPlaceholder: "Поиск советов (например: метро, T-money, карта, чаевые)...",
     readMore: "Подробнее",
+    footer: "© 2026 Korisky Trip Guide. Практический гид для путешественников по Южной Корее.",
     categories: [
       { id: "all", name: "Все советы" },
       { id: "apps", name: "Нужные приложения" },
