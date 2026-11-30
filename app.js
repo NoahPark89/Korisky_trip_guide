@@ -1,11 +1,11 @@
-const langOrder = ["ru", "ko", "en"];
+const langOrder = ["en", "ko", "ru"];
 const langLabels = {
-  ru: "한국어",   // 러시아어 화면일 때 다음(ko) 버튼 표시
-  ko: "English",  // 한국어 화면일 때 다음(en) 버튼 표시
-  en: "Русский"   // 영어 화면일 때 다음(ru) 버튼 표시
+  en: "한국어",   // en -> ko로 전환
+  ko: "Русский",  // ko -> ru로 전환
+  ru: "English"   // ru -> en로 전환
 };
 
-let currentLang = "ru";
+let currentLang = "en";
 let currentCategory = "all";
 let searchQuery = "";
 
@@ -22,20 +22,31 @@ const modalDetail = document.getElementById("modal-detail");
 const closeModalBtn = document.getElementById("close-modal");
 
 function getReadMoreLabel(lang) {
-  if (travelData[lang]?.readMore) return travelData[lang].readMore;
+  if (travelData?.[lang]?.readMore) return travelData[lang].readMore;
   if (lang === "ko") return "자세히 보기";
   if (lang === "ru") return "Подробнее";
   return "Read Full Guide";
 }
 
 function renderPage() {
+  if (typeof travelData === "undefined") {
+    console.error("travelData is not defined. Check data.js for syntax errors.");
+    return;
+  }
+
   const data = travelData[currentLang] || travelData.en;
 
   document.documentElement.lang = currentLang;
   document.getElementById("hero-title").textContent = data.heroTitle;
   document.getElementById("hero-subtitle").textContent = data.heroSubtitle;
   searchInput.placeholder = data.searchPlaceholder;
-  langToggleBtn.textContent = langLabels[currentLang];
+  langToggleBtn.textContent = langLabels[currentLang] || "한국어";
+
+  const heroBadge = document.getElementById("hero-badge");
+  if (heroBadge && data.badge) heroBadge.textContent = data.badge;
+
+  const footerText = document.getElementById("footer-text");
+  if (footerText && data.footer) footerText.textContent = data.footer;
 
   categoryContainer.innerHTML = data.categories
     .map(
