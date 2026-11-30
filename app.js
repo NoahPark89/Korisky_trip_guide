@@ -1,0 +1,132 @@
+let currentLang = "en";
+let currentCategory = "all";
+let searchQuery = "";
+
+const tipsGrid = document.getElementById("tips-grid");
+const categoryContainer = document.getElementById("category-buttons");
+const searchInput = document.getElementById("search-input");
+const langToggleBtn = document.getElementById("lang-toggle");
+
+// 모달 요소
+const modal = document.getElementById("tip-modal");
+const modalImg = document.getElementById("modal-img");
+const modalBadge = document.getElementById("modal-badge");
+const modalTitle = document.getElementById("modal-title");
+const modalDetail = document.getElementById("modal-detail");
+const closeModalBtn = document.getElementById("close-modal");
+
+function renderPage() {
+  const data = travelData[currentLang];
+
+  // 히어로 텍스트 & 검색창 업데이트
+  document.getElementById("hero-title").textContent = data.heroTitle;
+  document.getElementById("hero-subtitle").textContent = data.heroSubtitle;
+  searchInput.placeholder = data.searchPlaceholder;
+  langToggleBtn.textContent = currentLang === "en" ? "한국어" : "English";
+
+  // 카테고리 버튼 렌더링
+  categoryContainer.innerHTML = data.categories
+    .map(
+      (cat) => `
+      <button 
+        onclick="selectCategory('${cat.id}')"
+        class="px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
+          currentCategory === cat.id
+            ? "bg-rose-600 text-white shadow-lg shadow-rose-500/30 scale-105"
+            : "bg-slate-800/80 text-slate-300 hover:bg-slate-700 hover:text-white border border-slate-700"
+        }">
+        ${cat.name}
+      </button>
+    `
+    )
+    .join("");
+
+  // 필터링된 카드 렌더링
+  const filteredTips = data.tips.filter((tip) => {
+    const matchesCat = currentCategory === "all" || tip.category === currentCategory;
+    const matchesSearch =
+      tip.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      tip.summary.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      tip.detail.toLowerCase().includes(searchQuery.toLowerCase());
+    return matchesCat && matchesSearch;
+  });
+
+  tipsGrid.innerHTML = filteredTips
+    .map(
+      (tip, index) => `
+      <article 
+        onclick="openModal(${tip.id})"
+        data-aos="fade-up" 
+        data-aos-delay="${index * 80}"
+        class="group cursor-pointer bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden shadow-xl hover:shadow-rose-500/10 hover:border-rose-500/50 transition-all duration-300 flex flex-col">
+        <div class="relative h-56 overflow-hidden">
+          <img 
+            src="${tip.image}" 
+            alt="${tip.title}" 
+            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+          <span class="absolute top-4 left-4 bg-rose-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider">
+            ${tip.badge}
+          </span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-rose-400 transition-colors">
+              ${tip.title}
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              ${tip.summary}
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-rose-400">
+            <span>${currentLang === "en" ? "Read Full Guide" : "자세히 보기"}</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+}
+
+function selectCategory(catId) {
+  currentCategory = catId;
+  renderPage();
+}
+
+function openModal(tipId) {
+  const tip = travelData[currentLang].tips.find((t) => t.id === tipId);
+  if (!tip) return;
+  modalImg.src = tip.image;
+  modalBadge.textContent = tip.badge;
+  modalTitle.textContent = tip.title;
+  modalDetail.textContent = tip.detail;
+  modal.classList.remove("hidden");
+  modal.classList.add("flex");
+}
+
+function closeModal() {
+  modal.classList.add("hidden");
+  modal.classList.remove("flex");
+}
+
+// 이벤트 리스너
+searchInput.addEventListener("input", (e) => {
+  searchQuery = e.target.value;
+  renderPage();
+});
+
+langToggleBtn.addEventListener("click", () => {
+  currentLang = currentLang === "en" ? "ko" : "en";
+  renderPage();
+});
+
+closeModalBtn.addEventListener("click", closeModal);
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) closeModal();
+});
+
+// 초기 실행
+renderPage();
