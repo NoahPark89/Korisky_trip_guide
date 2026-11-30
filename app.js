@@ -43,7 +43,6 @@ function renderPage() {
   if (heroSubtitleEl) heroSubtitleEl.textContent = data.heroSubtitle;
   if (searchInput) searchInput.placeholder = data.searchPlaceholder;
 
-  // 단일 토글 버튼이 있을 때만 텍스트 갱신 (3개 버튼 방식일 때는 updateLangButtons로 처리)
   if (langToggleBtn) {
     langToggleBtn.textContent = langLabels[currentLang] || "한국어";
   }
@@ -123,6 +122,10 @@ function renderPage() {
       `
       )
       .join("");
+  }
+
+  if (window.AOS) {
+    window.AOS.refresh();
   }
 }
 
