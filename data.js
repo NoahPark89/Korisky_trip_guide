@@ -3,8 +3,8 @@ const travelData = {
     badge: "South Korea First-Timer's Handbook",
     heroTitle: "Experience the Pulse of Korea",
     heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
-    searchPlaceholder: "Search tips (e.g., Subway, T-money, Map, Tipping)...",
-    readMore: "Read Full Guide",
+    searchPlaceholder: "Search tips (e.g., Subway, T-money, WOWPASS, Bus, Rent)...",
+    readMore: "Read Full Guide & Map",
     footer: "© 2026 Korisky Trip Guide. Built for travelers exploring South Korea.",
     categories: [
       { id: "all", name: "All Tips" },
@@ -21,16 +21,33 @@ const travelData = {
         title: "Ditch Google Maps — Use Naver or KakaoMap",
         summary: "Google Maps walking & driving navigation doesn't work properly in Korea due to local security laws.",
         detail: "Download 'Naver Map' or 'KakaoMap' before landing. Both support full English interfaces, real-time subway arrival times, and exact bus exit numbers.",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Naver Map Web", url: "https://map.naver.com/" },
+          { label: "KakaoMap Web", url: "https://map.kakao.com/" }
+        ]
       },
       {
         id: 2,
         category: "transport",
-        badge: "SMART MOVE",
-        title: "Get a T-money or WOWPASS Card at the Airport",
-        summary: "One tap pays for subways, buses, taxis, and convenience stores nationwide.",
-        detail: "Buy a T-money card at any airport convenience store (CU, GS25, 7-Eleven) and top it up with Korean Won (KRW) cash. If you want currency exchange + transit in one, get a WOWPASS.",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80"
+        badge: "TRANSIT CARD",
+        title: "Where to Buy T-money & WOWPASS at the Airport",
+        summary: "Tap once for subways, buses, and convenience stores. Check exact airport kiosk & store locations.",
+        detail: "Buy a T-money card at any airport convenience store (CU, GS25, 7-Eleven) and charge it with KRW cash. If you want currency exchange + transit + prepaid debit in one, use a WOWPASS machine.",
+        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Incheon Airport Floor Map & Locations",
+          items: [
+            { tag: "WOWPASS T1", place: "Terminal 1 · B1 Airport Railroad Gate & 1F Arrivals", desc: "Orange self-service kiosks near AREX All-Stop Train entrance & Gate 7/8 area." },
+            { tag: "WOWPASS T2", place: "Terminal 2 · B1 Transportation Center", desc: "Located right across from the AREX train ticket gates." },
+            { tag: "T-money", place: "1F Arrival Hall & B1 Convenience Stores (CU / GS25 / 7-Eleven)", desc: "Available 24/7 at counters and subway ticket vending machines (cash top-up)." }
+          ]
+        },
+        links: [
+          { label: "WOWPASS Official Locations", url: "https://www.wowpass.io/locations" },
+          { label: "T-money Official Guide", url: "https://pay.tmoney.co.kr/" },
+          { label: "Incheon Airport Map", url: "https://www.airport.kr/ap_en/1461/subview.do" }
+        ]
       },
       {
         id: 3,
@@ -44,11 +61,14 @@ const travelData = {
       {
         id: 4,
         category: "transport",
-        badge: "AIRPORT",
-        title: "Incheon Airport to Seoul: AREX vs. Limousine Bus",
-        summary: "Take the Express Train (43 mins to Seoul Station) or a comfy Airport Bus straight to your hotel.",
-        detail: "If your hotel is near a subway hub, take the AREX Express Train. If you have heavy luggage and want door-to-door drop-off in Myeongdong or Gangnam, take the Airport Limousine Bus.",
-        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+        badge: "AIRPORT RAIL",
+        title: "Incheon Airport to Seoul: AREX Express vs. All-Stop",
+        summary: "Bright, fast, and traffic-free rail connection from B1 Transportation Center to downtown Seoul.",
+        detail: "Follow 'Airport Railroad' signs to B1. Express Train reaches Seoul Station non-stop in 43 mins. All-Stop Train stops at Hongik Univ. (Hongdae) and connects to all Seoul Metro lines.",
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "AREX Express Timetable & Booking", url: "https://www.arex.or.kr/" }
+        ]
       },
       {
         id: 5,
@@ -80,11 +100,24 @@ const travelData = {
       {
         id: 8,
         category: "transport",
-        badge: "STEP 2 · BUS",
-        title: "Airport Limousine Bus: Door-to-Door Comfort with Luggage",
-        summary: "Direct buses to Myeongdong, Hongdae, and Gangnam with guaranteed seats and luggage storage.",
-        detail: "Buy a ticket at the 1F Arrival Hall ticket counter or kiosk by selecting your hotel area. Staff will load your suitcases underneath. Takes 60–90 mins depending on Seoul traffic.",
-        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+        badge: "STEP 2 · LIMOUSINE BUS",
+        title: "Airport Limousine Bus: Routes, Bus Numbers & Platforms",
+        summary: "Direct buses from 1F Arrival Platforms to Myeongdong, Hongdae, Gangnam, and regional cities.",
+        detail: "Buy a ticket at the 1F indoor ticket counter or outdoor kiosk, then step out to your numbered platform. Staff load your luggage underneath.",
+        image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Key Bus Numbers & T1 1F Boarding Gates",
+          items: [
+            { tag: "Bus 6001 / 6015", place: "Myeongdong · Euljiro · Dongdaemun", desc: "T1 1F Gate 5B / 11B · Runs every 15–20 mins" },
+            { tag: "Bus 6002", place: "Hongdae (Hongik Univ.) · Sinchon · Jongno", desc: "T1 1F Gate 5B · Direct to Hongdae main street" },
+            { tag: "Bus 6009 / 6000", place: "Gangnam Station · Garosugil · COEX", desc: "T1 1F Gate 4A / 7A · Express via Olympic Highway" },
+            { tag: "Intercity Bus", place: "Busan · Daegu · Daejeon · Gyeongju · Sokcho", desc: "T1 1F Gates 11–13 (Buy seat tickets at Bus Ticket Office)" }
+          ]
+        },
+        links: [
+          { label: "Incheon Airport Bus Guide", url: "https://www.airport.kr/ap_en/1504/subview.do" },
+          { label: "Intercity Bus Booking (Bustago)", url: "https://www.bustago.or.kr/" }
+        ]
       },
       {
         id: 9,
@@ -93,16 +126,27 @@ const travelData = {
         title: "AREX Airport Railroad: Express vs. All-Stop Train",
         summary: "Follow signs to B1 Transportation Center to beat Seoul rush-hour traffic.",
         detail: "Express Train (Orange): Non-stop to Seoul Station in 43 mins (reserved seat ticket required). All-Stop Train (Blue): Stops at Hongik Univ. (Hongdae) and connects to Seoul Metro lines—just tap your T-money card.",
-        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: 10,
         category: "transport",
         badge: "STEP 2 · CAR RENTAL",
-        title: "Renting a Car in Korea: Don't Forget Your Physical IDP",
-        summary: "Planning a road trip to Jeju or outside Seoul? Bring a valid International Driving Permit.",
-        detail: "Visit Lotte or SK Rent-a-Car desks in the 1F Arrival Hall. You MUST present three physical documents: your Passport, Home Driver's License, and a Geneva Convention International Driving Permit (IDP booklet). Digital copies are not accepted.",
-        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+        title: "Renting a Car at Incheon Airport: Desks, Map & IDP Rules",
+        summary: "Pick up your car at T1 1F or T2 B1. Physical International Driving Permit (IDP) is mandatory.",
+        detail: "Present three physical documents at the airport desk: Passport, Home Driver's License, and Geneva Convention International Driving Permit (IDP booklet). Digital copies are strictly rejected.",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Airport Rent-a-Car Desk Locations",
+          items: [
+            { tag: "Terminal 1", place: "1F Arrival Hall (Near Gate 13–14)", desc: "Lotte Rent-a-Car & SK Rent-a-Car counters inside the terminal." },
+            { tag: "Terminal 2", place: "B1 Transportation Center (East/West Side)", desc: "Located next to the bus/train waiting hall." }
+          ]
+        },
+        links: [
+          { label: "Lotte Rent-a-Car (English)", url: "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
+          { label: "SK Rent-a-Car (English)", url: "https://www.skcarrental.com/eng/" }
+        ]
       }
     ]
   },
@@ -110,8 +154,8 @@ const travelData = {
     badge: "한국 첫 방문 여행자를 위한 핸드북",
     heroTitle: "한국의 역동적인 에너지를 경험하세요",
     heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
-    searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 지도, 팁 문화)...",
-    readMore: "자세히 보기",
+    searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 와우패스, 리무진, 렌터카)...",
+    readMore: "상세 가이드 & 약도 보기",
     footer: "© 2026 Korisky Trip Guide. 한국 여행자를 위한 실전 가이드.",
     categories: [
       { id: "all", name: "전체 보기" },
@@ -128,16 +172,33 @@ const travelData = {
         title: "구글 맵 대신 네이버 지도 또는 카카오맵 사용",
         summary: "한국에서는 보안법상 구글 맵의 도보 및 내비게이션 길찾기 기능이 제한됩니다.",
         detail: "입국 전 'Naver Map' 또는 'KakaoMap'을 설치하세요. 영문 지원은 물론 실시간 지하철 도착 정보와 빠른 환승 출구 번호까지 정확히 안내합니다.",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "네이버 지도 열기", url: "https://map.naver.com/" },
+          { label: "카카오맵 열기", url: "https://map.kakao.com/" }
+        ]
       },
       {
         id: 2,
         category: "transport",
-        badge: "스마트 이동",
-        title: "공항 편의점에서 T-money 또는 WOWPASS 구매",
-        summary: "카드 한 장으로 전국 지하철, 버스, 택시, 편의점 결제가 모두 가능합니다.",
-        detail: "공항 내 CU, GS25, 세븐일레븐에서 교통카드를 구매해 원화 현금으로 충전하세요. 환전과 교통카드 기능을 함께 쓰려면 WOWPASS가 편리합니다.",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80"
+        badge: "교통카드",
+        title: "공항 내 T-money & WOWPASS 구매처 및 약도 안내",
+        summary: "카드 한 장으로 지하철·버스·편의점 결제 해결! 공항 내 정확한 구매·발급 위치를 확인하세요.",
+        detail: "공항 1층 입국장 및 지하 1층 편의점(CU, GS25, 세븐일레븐)에서 T-money를 구매해 현금 충전할 수 있습니다. 외화 환전과 교통카드 기능을 한 번에 쓰려면 WOWPASS 무인 발급기를 이용하세요.",
+        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "인천공항 층별 구매·발급 위치 약도",
+          items: [
+            { tag: "WOWPASS T1", place: "제1여객터미널 · B1 공항철도 개찰구 앞 & 1F 입국장", desc: "일반열차 개찰구 인근 및 1층 7~8번 게이트 주변 주황색 무인 키오스크" },
+            { tag: "WOWPASS T2", place: "제2여객터미널 · B1 교통센터", desc: "공항철도 개찰구 맞은편 교통센터 내 위치" },
+            { tag: "T-money", place: "1F 입국장 및 B1 편의점 (CU · GS25 · 세븐일레븐)", desc: "24시간 계산대 구매 가능 및 지하철역 내 교통카드 자판기에서 현금 충전" }
+          ]
+        },
+        links: [
+          { label: "WOWPASS 공식 발급처 지도", url: "https://www.wowpass.io/locations" },
+          { label: "T-money 공식 안내", url: "https://pay.tmoney.co.kr/" },
+          { label: "인천공항 층별 안내도", url: "https://www.airport.kr/ap_ko/1461/subview.do" }
+        ]
       },
       {
         id: 3,
@@ -151,11 +212,14 @@ const travelData = {
       {
         id: 4,
         category: "transport",
-        badge: "공항 이동",
-        title: "인천공항 → 서울 시내: 공항철도(AREX) vs 리무진 버스",
-        summary: "서울역까지 43분 직통열차 또는 숙소 앞까지 가는 공항버스를 선택하세요.",
-        detail: "지하철 환승이 편한 곳이라면 AREX 직통열차가 가장 빠릅니다. 캐리어가 많고 명동·강남 등 호텔 앞까지 편하게 가려면 공항 리무진 버스를 추천합니다.",
-        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+        badge: "공항철도",
+        title: "인천공항 → 서울 시내: 공항철도(AREX) 이용 가이드",
+        summary: "밝고 쾌적한 지하 1층 교통센터에서 교통체증 없이 서울역·홍대입구까지 한 번에 이동하세요.",
+        detail: "지하 1층 교통센터(Airport Railroad) 표지판을 따라 이동하세요. 직통열차는 서울역까지 무정차 43분, 일반열차는 홍대입구역·김포공항역 등에 정차하며 서울 지하철 전 노선으로 환승됩니다.",
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "공항철도(AREX) 시간표 및 예매", url: "https://www.arex.or.kr/" }
+        ]
       },
       {
         id: 5,
@@ -188,10 +252,23 @@ const travelData = {
         id: 8,
         category: "transport",
         badge: "2단계 · 리무진 버스",
-        title: "공항 리무진 버스: 무거운 캐리어를 들고 호텔 앞까지 편하게",
-        summary: "명동, 홍대, 강남 등 주요 호텔 인근까지 환승 없이 한 번에 이동할 수 있습니다.",
-        detail: "1층 입국장 내 매표소나 무인 발권기에서 목적지 티켓을 구매한 뒤 지정 게이트 밖 정류장으로 나갑니다. 기사님이 캐리어를 짐칸에 실어주며, 교통 상황에 따라 서울 시내까지 60~90분 정도 소요됩니다.",
-        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+        title: "인천공항 리무진 버스: 주요 도시별 노선·버스번호·승강장 안내",
+        summary: "1층 입국장 승강장에서 서울 주요 거점(명동·홍대·강남) 및 전국 주요 도시로 직행합니다.",
+        detail: "1층 입국장 내부 매표소 또는 외부 무인 발권기에서 목적지 좌석 티켓을 구매한 뒤 해당 승강장 번호로 나가세요. 기사님이 캐리어를 짐칸에 실어줍니다.",
+        image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "주요 행선지별 버스 번호 & 제1터미널 1F 승강장",
+          items: [
+            { tag: "6001 / 6015번", place: "서울 명동 · 을지로 · 동대문 방면", desc: "T1 1F 5B / 11B 승강장 · 약 15~20분 간격 운행" },
+            { tag: "6002번", place: "서울 홍대입구 · 신촌 · 종로 방면", desc: "T1 1F 5B 승강장 · 홍대 중심가 직통" },
+            { tag: "6009 / 6000번", place: "서울 강남역 · 가로수길 · 코엑스 방면", desc: "T1 1F 4A / 7A 승강장 · 올림픽대로 경유" },
+            { tag: "지방 시외버스", place: "부산 · 대구 · 대전 · 경주 · 속초 등 전국 도시", desc: "T1 1F 11~13번 게이트 승강장 (매표소 좌석 예매 필수)" }
+          ]
+        },
+        links: [
+          { label: "인천공항 버스 노선·승강장 조회", url: "https://www.airport.kr/ap_ko/1504/subview.do" },
+          { label: "시외버스 예매 (버스타고)", url: "https://www.bustago.or.kr/" }
+        ]
       },
       {
         id: 9,
@@ -200,16 +277,27 @@ const travelData = {
         title: "공항철도(AREX): 직통열차 vs 일반열차 선택 가이드",
         summary: "지하 1층 교통센터로 이동하면 교통체증 없이 정시에 서울 도심으로 들어갈 수 있습니다.",
         detail: "직통열차(주황색): 서울역까지 무정차 43분 소요(별도 지정석 티켓 구매). 일반열차(파란색): 홍대입구역·김포공항역 등에 정차하며 T-money 교통카드를 찍고 바로 탑승해 서울 지하철로 환승하기 좋습니다.",
-        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: 10,
         category: "transport",
         badge: "2단계 · 렌터카",
-        title: "한국 렌터카 이용 시 필수: 국제운전면허증(IDP) 실물 지참",
-        summary: "제주도나 지방 여행을 위해 공항에서 렌터카를 빌린다면 3가지 서류를 꼭 챙기세요.",
-        detail: "1층 입국장 내 롯데렌터카·SK렌터카 데스크에서 차량을 인수할 때 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자'가 모두 있어야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
-        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+        title: "인천공항 렌터카: 데스크 위치·공식 사이트·국제면허증 안내",
+        summary: "T1 1층 및 T2 지하 1층 데스크에서 차량 인수 가능! 실물 국제운전면허증(IDP) 지참 필수.",
+        detail: "차량 인수 시 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자' 3가지를 모두 제시해야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "인천공항 렌터카 안내 데스크 위치",
+          items: [
+            { tag: "제1여객터미널", place: "1F 입국장 동편 (13~14번 게이트 인근)", desc: "롯데렌터카 · SK렌터카 공항 지점 데스크 위치" },
+            { tag: "제2여객터미널", place: "B1 교통센터 (동편/서편 대합실 인근)", desc: "철도·버스 승차장 인근 렌터카 안내 부스" }
+          ]
+        },
+        links: [
+          { label: "롯데렌터카 공식 사이트", url: "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
+          { label: "SK렌터카 공식 사이트", url: "https://www.skcarrental.com/eng/" }
+        ]
       }
     ]
   },
@@ -217,8 +305,8 @@ const travelData = {
     badge: "Путеводитель для тех, кто в Корее впервые",
     heroTitle: "Почувствуйте пульс Кореи",
     heroSubtitle: "Главные советы по выживанию, полезные приложения и лайфхаки для первой поездки в Южную Корею.",
-    searchPlaceholder: "Поиск советов (например: метро, T-money, карта, чаевые)...",
-    readMore: "Подробнее",
+    searchPlaceholder: "Поиск советов (например: метро, T-money, WOWPASS, автобус, авто)...",
+    readMore: "Подробнее, схема и ссылки",
     footer: "© 2026 Korisky Trip Guide. Практический гид для путешественников по Южной Корее.",
     categories: [
       { id: "all", name: "Все советы" },
@@ -235,16 +323,33 @@ const travelData = {
         title: "Вместо Google Maps — Naver Map или KakaoMap",
         summary: "В Южной Корее навигация пешком и на авто в Google Maps работает ограниченно.",
         detail: "Скачайте 'Naver Map' или 'KakaoMap' до прилёта. В обоих есть английский интерфейс, расписание метро в реальном времени и точные номера выходов.",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Открыть Naver Map", url: "https://map.naver.com/" },
+          { label: "Открыть KakaoMap", url: "https://map.kakao.com/" }
+        ]
       },
       {
         id: 2,
         category: "transport",
-        badge: "УДОБНО",
-        title: "Карта T-money или WOWPASS в аэропорту",
-        summary: "Одна карта для оплаты метро, автобусов, такси и магазинов по всей стране.",
-        detail: "Купите карту T-money в круглосуточном магазине в аэропорту (CU, GS25, 7-Eleven) и пополните наличными вонами (KRW). Для совмещения обмена валюты и проезда подойдёт WOWPASS.",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80"
+        badge: "ТРАНСПОРТНАЯ КАРТА",
+        title: "Где купить T-money и WOWPASS в аэропорту Инчхон",
+        summary: "Единая карта для метро, автобусов и магазинов. Схема расположения киосков и магазинов в терминалах.",
+        detail: "Купите карту T-money в круглосуточном магазине (CU, GS25, 7-Eleven) и пополните наличными вонами (KRW). Для обмена валюты и проезда по одной карте используйте терминалы WOWPASS.",
+        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Схема точек покупки в аэропорту Инчхон",
+          items: [
+            { tag: "WOWPASS T1", place: "Терминал 1 · B1 вход в метро AREX и 1 этаж (зал прилёта)", desc: "Оранжевые киоски у турникетов обычного поезда AREX и рядом с выходами 7–8." },
+            { tag: "WOWPASS T2", place: "Терминал 2 · B1 Транспортный центр", desc: "Напротив турникетов аэроэкспресса AREX." },
+            { tag: "T-money", place: "Магазины CU, GS25, 7-Eleven на 1 и B1 этажах", desc: "Круглосуточная продажа на кассе и пополнение наличными в автоматах метро." }
+          ]
+        },
+        links: [
+          { label: "Карта киосков WOWPASS", url: "https://www.wowpass.io/locations" },
+          { label: "Официальный сайт T-money", url: "https://pay.tmoney.co.kr/" },
+          { label: "Схема терминалов Инчхона", url: "https://www.airport.kr/ap_en/1461/subview.do" }
+        ]
       },
       {
         id: 3,
@@ -258,11 +363,14 @@ const travelData = {
       {
         id: 4,
         category: "transport",
-        badge: "АЭРОПОРТ",
-        title: "Из Инчхона в Сеул: экспресс AREX или автобус-лимузин",
-        summary: "Экспресс-поезд до Сеульского вокзала за 43 минуты или автобус прямо до отеля.",
-        detail: "Если удобно пересаживаться на метро, выбирайте AREX Express. Если много багажа и нужен выезд ближе к отелю (например, в Мёндоне или Каннаме), удобнее автобус-лимузин.",
-        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+        badge: "АЭРОЭКСПРЕСС",
+        title: "Из Инчхона в Сеул: поездка на AREX без пробок",
+        summary: "Светлый и современный транспортный центр на этаже B1 с прямым выходом к поездам.",
+        detail: "Следуйте указателям 'Airport Railroad' на этаж B1. Экспресс идёт до Сеульского вокзала 43 минуты без остановок, обычная электричка удобна для пересадки на Хондэ.",
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Расписание и билеты AREX", url: "https://www.arex.or.kr/" }
+        ]
       },
       {
         id: 5,
@@ -294,11 +402,24 @@ const travelData = {
       {
         id: 8,
         category: "transport",
-        badge: "ШАГ 2 · АВТОБУС",
-        title: "Автобус-лимузин из аэропорта: с багажом прямо до отеля",
-        summary: "Прямые рейсы в Мёндон, Хондэ и Каннам с гарантированным местом и багажным отделением.",
-        detail: "Купите билет в кассе или терминале в зале прилёта (1 этаж), выбрав район вашего отеля. Водитель уберёт чемоданы в багажник. Поездка до Сеула занимает 60–90 минут в зависимости от пробок.",
-        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+        badge: "ШАГ 2 · АВТОБУС-ЛИМУЗИН",
+        title: "Автобусы из Инчхона: маршруты, номера и платформы посадки",
+        summary: "Прямые рейсы с 1 этажа в Мёндон, Хондэ, Каннам, а также в Пусан, Тэгу и другие города.",
+        detail: "Купите билет с указанием места в кассе или автомате на 1 этаже зала прилёта и выйдите к нужной платформе. Водитель поможет убрать багаж.",
+        image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Номера автобусов и платформы (Терминал 1, 1 этаж)",
+          items: [
+            { tag: "№ 6001 / 6015", place: "Мёндон · Ыльджиро · Тондэмун", desc: "T1 1 этаж, выходы 5B / 11B · интервал 15–20 мин" },
+            { tag: "№ 6002", place: "Хондэ (Hongik Univ.) · Синчхон · Чонно", desc: "T1 1 этаж, выход 5B · прямой рейс до района Хондэ" },
+            { tag: "№ 6009 / 6000", place: "Каннам · Каросугиль · COEX", desc: "T1 1 этаж, выходы 4A / 7A · быстрый маршрут" },
+            { tag: "Межгород", place: "Пусан · Тэгу · Тэджон · Кёнджу · Сокчо", desc: "T1 1 этаж, выходы 11–13 (билеты в междугородней кассе)" }
+          ]
+        },
+        links: [
+          { label: "Маршруты автобусов аэропорта", url: "https://www.airport.kr/ap_en/1504/subview.do" },
+          { label: "Междугородние автобусы (Bustago)", url: "https://www.bustago.or.kr/" }
+        ]
       },
       {
         id: 9,
@@ -307,16 +428,27 @@ const travelData = {
         title: "Аэроэкспресс AREX: прямой поезд или обычная электричка",
         summary: "Спуститесь на этаж B1 (Transportation Center), чтобы доехать в центр без пробок.",
         detail: "Экспресс (оранжевый): без остановок до Сеульского вокзала за 43 минуты (нужен отдельный билет с местом). Обычный поезд (синий): останавливается на станции Хондэ (Hongik Univ.) и удобен для пересадки на метро — оплата картой T-money.",
-        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: 10,
         category: "transport",
         badge: "ШАГ 2 · АРЕНДА АВТО",
-        title: "Аренда авто в Корее: обязательно возьмите бумажное МВУ",
-        summary: "Для поездок по стране или на Чеджу потребуются три оригинальных документа.",
-        detail: "Подойдите к стойкам Lotte или SK Rent-a-Car в зале прилёта (1 этаж). Для получения машины обязательны: загранпаспорт, национальные права и бумажная книжка Международного водительского удостоверения (МВУ Женевской конвенции). Фото или копии не принимаются.",
-        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+        title: "Аренда авто в Инчхоне: стойки, схема и ссылки на бронь",
+        summary: "Получение авто в T1 (1 этаж) и T2 (B1). Обязательно возьмите бумажное МВУ.",
+        detail: "На стойке в аэропорту потребуются три оригинала: загранпаспорт, национальные права и бумажная книжка Международного водительского удостоверения (МВУ Женевской конвенции).",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Расположение стоек проката авто в аэропорту",
+          items: [
+            { tag: "Терминал 1", place: "1 этаж, зал прилёта (рядом с выходами 13–14)", desc: "Стойки Lotte Rent-a-Car и SK Rent-a-Car внутри терминала." },
+            { tag: "Терминал 2", place: "B1 Транспортный центр (восточное/западное крыло)", desc: "Рядом с залом ожидания автобусов и поездов." }
+          ]
+        },
+        links: [
+          { label: "Lotte Rent-a-Car (Официальный сайт)", url: "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
+          { label: "SK Rent-a-Car (Официальный сайт)", url: "https://www.skcarrental.com/eng/" }
+        ]
       }
     ]
   }
