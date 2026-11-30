@@ -164,31 +164,6 @@ const travelData = {
         ]
       },
       {
-        id: 9,
-        category: "transport",
-        badge: "STEP 2 · TRAIN",
-        title: "AREX Airport Railroad: Express vs. All-Stop Comparison",
-        summary: "Compare Express (non-stop to Seoul Station) vs. All-Stop (14 stations including Hongdae).",
-        detail: "Head to B1 Transportation Center. Choose Express for fastest non-stop ride to Seoul Station (43m), or All-Stop to transfer at Gimpo Airport, DMC, or Hongdae with T-money.",
-        ctaLabel: "Station Comparison",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
-        comparison: {
-          heading: "Express vs. All-Stop Station Guide",
-          express: {
-            title: "Express Train (직통)",
-            tag: "43m · Non-stop",
-            meta: "Reserved seat · Orange logo",
-            stops: "Stops: Incheon Airport T1/T2 ↔ Seoul Station only."
-          },
-          allStop: {
-            title: "All-Stop Train (일반)",
-            tag: "~66m · 14 Stops",
-            meta: "T-money tap · Blue logo",
-            stops: "Stops: Incheon Airport T1/T2, Unseo, Geomam, Gyeyang, Gimpo Airport, Magongnaru, DMC, Hongik Univ. (Hongdae), Gongdeok, Seoul Station."
-          }
-        }
-      },
-      {
         id: 10,
         category: "transport",
         badge: "STEP 2 · CAR RENTAL",
@@ -376,31 +351,6 @@ const travelData = {
         ]
       },
       {
-        id: 9,
-        category: "transport",
-        badge: "2단계 · 공항철도",
-        title: "공항철도(AREX): 직통열차 vs 일반열차 정차역 비교",
-        summary: "직통열차(서울역 무정차)와 일반열차(김포공항·홍대입구 등 정차) 차이를 한눈에 비교하세요.",
-        detail: "지하 1층 교통센터로 이동하세요. 직통열차는 서울역까지 43분 논스톱이며, 일반열차는 홍대입구·김포공항 등 주요 역에 정차해 T-money로 환승하기 좋습니다.",
-        ctaLabel: "직통 vs 일반 비교 보기",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
-        comparison: {
-          heading: "직통열차 vs 일반열차 정차역 비교",
-          express: {
-            title: "직통열차 (Express)",
-            tag: "43분 · 무정차",
-            meta: "지정좌석제 · 주황색",
-            stops: "정차역: 인천공항 1·2터미널 ↔ 서울역 직행."
-          },
-          allStop: {
-            title: "일반열차 (All-Stop)",
-            tag: "약 66분 · 14개 역",
-            meta: "T-money 탑승 · 파란색",
-            stops: "정차역: 인천공항 1·2터미널, 운서, 검암, 계양, 김포공항, 마곡나루, 디지털미디어시티(DMC), 홍대입구, 공덕, 서울역 등."
-          }
-        }
-      },
-      {
         id: 10,
         category: "transport",
         badge: "2단계 · 렌터카",
@@ -586,31 +536,6 @@ const travelData = {
           { label: "Маршруты автобусов аэропорта", url: "https://www.airport.kr/ap_en/1504/subview.do" },
           { label: "Междугородние автобусы (Bustago)", url: "https://www.bustago.or.kr/" }
         ]
-      },
-      {
-        id: 9,
-        category: "transport",
-        badge: "ШАГ 2 · ПОЕЗД AREX",
-        title: "Аэроэкспресс AREX: сравнение маршрутов и остановок",
-        summary: "Сравните прямой экспресс до Сеульского вокзала и обычную электричку с остановками.",
-        detail: "Спуститесь на этаж B1 (Transportation Center). Экспресс идёт без остановок до Сеульского вокзала (43 мин), а обычная электричка останавливается на станциях Кимпхо, DMC и Хондэ.",
-        ctaLabel: "Сравнить станции",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
-        comparison: {
-          heading: "Остановки: экспресс vs обычная электричка",
-          express: {
-            title: "Экспресс (Express)",
-            tag: "43 мин · Без остановок",
-            meta: "Фиксированное место · Оранжевый",
-            stops: "Остановки: Инчхон T1/T2 ↔ Сеульский вокзал."
-          },
-          allStop: {
-            title: "Обычный поезд (All-Stop)",
-            tag: "~66 мин · 14 станций",
-            meta: "Оплата T-money · Синий",
-            stops: "Остановки: Инчхон T1/T2, Унсо, Комам, Кейян, Кимпхо (аэропорт), Магоннару, DMC, Хондэ (Hongik Univ.), Кондок, Сеульский вокзал."
-          }
-        }
       },
       {
         id: 10,
