@@ -5,19 +5,19 @@ const langLabels = {
   ru: "English"
 };
 
-// 1 단위당 KRW 기준 환율 (실시간 API 실패 시 폴백값)
 const FALLBACK_UNIT_TO_KRW = {
-  USD: 1328.05,
-  RUB: 16.11,
-  KZT: 2.885,
-  UZS: 0.11,
-  MNT: 0.37
+  USD: 1335.11,
+  RUB: 16.245,
+  KZT: 2.91,
+  UZS: 0.1119,
+  MNT: 0.3701
 };
 
 let unitToKrwRates = { ...FALLBACK_UNIT_TO_KRW };
 let fxUpdatedText = "";
 let fxIsFallback = true;
 
+let currentView = "tips"; // "tips" | "planner"
 let currentLang = "en";
 let currentCategory = "all";
 let searchQuery = "";
@@ -98,6 +98,38 @@ async function fetchLiveRates() {
     fxIsFallback = true;
     renderFxSection();
     renderBudgetCalculator();
+  }
+}
+
+function switchView(viewName, shouldScroll = true) {
+  currentView = viewName === "planner" ? "planner" : "tips";
+
+  const tipsSection = document.getElementById("tips-view");
+  const plannerSection = document.getElementById("planner-view");
+
+  if (tipsSection) {
+    tipsSection.classList.toggle("hidden", currentView !== "tips");
+  }
+  if (plannerSection) {
+    plannerSection.classList.toggle("hidden", currentView !== "planner");
+  }
+
+  document.querySelectorAll(".view-nav-btn").forEach((btn) => {
+    const active = btn.dataset.view === currentView;
+    btn.className = active
+      ? "view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-slate-900 text-white shadow-sm transition-all"
+      : "view-nav-btn px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-rose-600 transition-all";
+  });
+
+  if (shouldScroll) {
+    const targetEl = currentView === "planner" ? plannerSection : tipsSection;
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  if (window.AOS) {
+    window.AOS.refresh();
   }
 }
 
@@ -196,7 +228,7 @@ function renderItinerariesSection() {
       <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${itin.sectionTitle}</h2>
       <p class="text-sm text-slate-600 mt-1">${itin.sectionSubtitle}</p>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       ${itin.plans
         .map(
           (plan) => `
@@ -205,8 +237,8 @@ function renderItinerariesSection() {
               <span class="inline-block bg-rose-100 text-rose-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
                 ${plan.badge}
               </span>
-              <h3 class="text-xl font-bold text-slate-900 mb-2">${plan.title}</h3>
-              <p class="text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">${plan.title}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
               <div class="space-y-2 border-t border-stone-100 pt-3">
                 ${plan.days
                   .slice(0, 2)
@@ -372,6 +404,23 @@ function renderBudgetCalculator() {
               </select>
             </div>
           </div>
+
+          <div class="bg-[#FAF8F5] border border-stone-200/80 rounded-2xl p-4">
+            <div class="text-xs sm:text-sm font-extrabold text-slate-900 mb-1">${b.taxiSectionTitle}</div>
+            <p class="text-[11px] text-slate-500 mb-3">${b.taxiNote}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+              ${(b.taxiFares || [])
+                .map(
+                  (tf) => `
+                  <div class="bg-white border border-stone-200/90 rounded-xl p-3">
+                    <div class="font-bold text-slate-700">${tf.region}</div>
+                    <div class="text-sm font-black text-rose-600 mt-1">${tf.fare}</div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
         </div>
 
         <div class="bg-[#FAF8F5] border border-stone-200 rounded-2xl p-5 flex flex-col justify-between">
@@ -442,6 +491,11 @@ function renderPage() {
   if (heroTitleEl) heroTitleEl.textContent = data.heroTitle;
   if (heroSubtitleEl) heroSubtitleEl.textContent = data.heroSubtitle;
   if (searchInput) searchInput.placeholder = data.searchPlaceholder;
+
+  const navTipsEl = document.getElementById("nav-btn-tips");
+  const navPlannerEl = document.getElementById("nav-btn-planner");
+  if (navTipsEl && data.navTips) navTipsEl.textContent = data.navTips;
+  if (navPlannerEl && data.navPlanner) navPlannerEl.textContent = data.navPlanner;
 
   if (langToggleBtn) {
     langToggleBtn.textContent = langLabels[currentLang] || "한국어";
@@ -528,6 +582,7 @@ function renderPage() {
   renderFxSection();
   renderItinerariesSection();
   renderBudgetCalculator();
+  switchView(currentView, false);
 
   if (window.AOS) {
     window.AOS.refresh();
