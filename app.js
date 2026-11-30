@@ -143,6 +143,11 @@ function switchView(viewName, shouldScroll = false) {
   }
 }
 
+function computeConvertedKrw() {
+  const convRate = unitToKrwRates[selectedFxCurrency] || FALLBACK_UNIT_TO_KRW[selectedFxCurrency] || 1;
+  return (Number(converterAmount) || 0) * convRate;
+}
+
 function renderFxSection() {
   const fxWrap = document.getElementById("fx-section");
   const data = travelData[currentLang] || travelData.en;
@@ -150,8 +155,7 @@ function renderFxSection() {
 
   const fx = data.fx;
   const codes = ["USD", "RUB", "KZT", "UZS", "MNT"];
-  const convRate = unitToKrwRates[selectedFxCurrency] || FALLBACK_UNIT_TO_KRW[selectedFxCurrency] || 1;
-  const convertedKrw = (Number(converterAmount) || 0) * convRate;
+  const convertedKrw = computeConvertedKrw();
 
   fxWrap.innerHTML = `
     <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-7 shadow-sm">
@@ -200,15 +204,17 @@ function renderFxSection() {
               .join("")}
           </select>
           <input
+            id="fx-converter-input"
             type="number"
             min="0"
+            step="any"
             value="${converterAmount}"
             placeholder="${fx.amountPlaceholder}"
             oninput="updateConverterAmount(this.value)"
             class="w-32 sm:w-40 px-3.5 py-2 rounded-xl bg-white border border-stone-300 text-sm font-bold text-slate-900 focus:outline-none focus:border-rose-500"
           />
           <span class="text-slate-400 font-bold">→</span>
-          <span class="text-base sm:text-lg font-black text-rose-600">${formatKrw(convertedKrw)}</span>
+          <span id="fx-converter-result" class="text-base sm:text-lg font-black text-rose-600">${formatKrw(convertedKrw)}</span>
         </div>
       </div>
     </div>
@@ -224,7 +230,10 @@ function selectFxCurrency(code) {
 
 function updateConverterAmount(val) {
   converterAmount = val === "" ? 0 : Math.max(0, Number(val) || 0);
-  renderFxSection();
+  const resultEl = document.getElementById("fx-converter-result");
+  if (resultEl) {
+    resultEl.textContent = formatKrw(computeConvertedKrw());
+  }
 }
 
 function renderItinerariesSection() {
@@ -234,63 +243,65 @@ function renderItinerariesSection() {
 
   const itin = data.itineraries;
   itinWrap.innerHTML = `
-    <div class="mb-6 text-center sm:text-left">
-      <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${itin.sectionTitle}</h2>
-      <p class="text-sm text-slate-600 mt-1">${itin.sectionSubtitle}</p>
-    </div>
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      ${itin.plans
-        .map(
-          (plan) => `
-          <div class="bg-white border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
-            <div>
-              <div class="relative h-40 overflow-hidden bg-stone-100">
-                <img
-                  src="${plan.image || "./images/city-seoul.png"}"
-                  alt="${plan.title}"
-                  class="w-full h-full object-cover"
-                  loading="lazy"
-                />
-                <span class="absolute top-3 left-3 bg-white/95 text-rose-700 border border-rose-200 text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
-                  ${plan.badge}
-                </span>
-              </div>
-              <div class="p-5">
-                <h3 class="text-lg font-bold text-slate-900 mb-1.5">${plan.title}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
-                <div class="space-y-2 border-t border-stone-100 pt-3">
-                  ${plan.days
-                    .slice(0, 2)
-                    .map(
-                      (d) => `
-                      <div class="text-xs text-slate-700 flex items-center gap-2">
-                        <img
-                          src="${d.image || plan.image || "./images/city-seoul.png"}"
-                          alt="${d.day}"
-                          class="w-8 h-8 rounded-lg object-cover shrink-0 border border-stone-200"
-                          loading="lazy"
-                        />
-                        <div class="min-w-0">
-                          <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
-                          <span class="font-semibold truncate">${d.title}</span>
-                        </div>
-                      </div>
-                    `
-                    )
-                    .join("")}
+    <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
+      <div class="mb-6 text-center sm:text-left">
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${itin.sectionTitle}</h2>
+        <p class="text-sm text-slate-600 mt-1">${itin.sectionSubtitle}</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        ${itin.plans
+          .map(
+            (plan) => `
+            <div class="bg-[#FAF8F5] border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+              <div>
+                <div class="relative h-40 overflow-hidden bg-stone-100">
+                  <img
+                    src="${plan.image || "./images/city-seoul.png"}"
+                    alt="${plan.title}"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                  <span class="absolute top-3 left-3 bg-white/95 text-rose-700 border border-rose-200 text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                    ${plan.badge}
+                  </span>
                 </div>
-                <button
-                  type="button"
-                  onclick="openItineraryModal('${plan.id}')"
-                  class="mt-5 w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors">
-                  ${itin.openBtn} →
-                </button>
+                <div class="p-5">
+                  <h3 class="text-lg font-bold text-slate-900 mb-1.5">${plan.title}</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
+                  <div class="space-y-2 border-t border-stone-200/70 pt-3">
+                    ${plan.days
+                      .slice(0, 2)
+                      .map(
+                        (d) => `
+                        <div class="text-xs text-slate-700 flex items-center gap-2">
+                          <img
+                            src="${d.image || plan.image || "./images/city-seoul.png"}"
+                            alt="${d.day}"
+                            class="w-8 h-8 rounded-lg object-cover shrink-0 border border-stone-200"
+                            loading="lazy"
+                          />
+                          <div class="min-w-0">
+                            <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
+                            <span class="font-semibold truncate">${d.title}</span>
+                          </div>
+                        </div>
+                      `
+                      )
+                      .join("")}
+                  </div>
+                  <button
+                    type="button"
+                    onclick="openItineraryModal('${plan.id}')"
+                    class="mt-5 w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors">
+                    ${itin.openBtn} →
+                  </button>
+                </div>
               </div>
             </div>
-          </div>
-        `
-        )
-        .join("")}
+          `
+          )
+          .join("")}
+      </div>
     </div>
   `;
 }
@@ -350,12 +361,12 @@ function openItineraryModal(planId) {
 }
 
 function renderDestinationsSection() {
-  const destWrap = document.getElementById("destinations-view");
+  const destHeaderWrap = document.getElementById("destinations-header-section");
   const data = travelData[currentLang] || travelData.en;
-  if (!destWrap || !data?.destinations) return;
+  if (!destHeaderWrap || !data?.destinations) return;
 
   const dest = data.destinations;
-  destWrap.innerHTML = `
+  destHeaderWrap.innerHTML = `
     <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
       <div class="mb-6 text-center sm:text-left">
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${dest.sectionTitle}</h2>
@@ -661,8 +672,8 @@ function renderPage() {
   }
 
   renderFxSection();
-  renderItinerariesSection();
   renderDestinationsSection();
+  renderItinerariesSection();
   renderBudgetCalculator();
   switchView(currentView, false);
 
