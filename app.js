@@ -124,10 +124,64 @@ function openModal(tipId) {
   const data = travelData[currentLang] || travelData.en;
   const tip = data.tips.find((t) => t.id === tipId);
   if (!tip) return;
+
   modalImg.src = tip.image;
   modalBadge.textContent = tip.badge;
   modalTitle.textContent = tip.title;
   modalDetail.textContent = tip.detail;
+
+  const extraBox = document.getElementById("modal-extra");
+  const linksBox = document.getElementById("modal-links");
+
+  // 약도 / 위치 / 버스 리스트 렌더링
+  if (tip.locationGuide) {
+    extraBox.innerHTML = `
+      <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4">
+        <div class="flex items-center gap-2 text-rose-400 font-bold text-xs uppercase tracking-wider mb-2">
+          <span>📍 ${tip.locationGuide.heading}</span>
+        </div>
+        <div class="space-y-2 text-xs sm:text-sm text-slate-300">
+          ${tip.locationGuide.items
+            .map(
+              (item) => `
+            <div class="flex items-start gap-2.5 bg-slate-900/80 p-2.5 rounded-xl border border-slate-800/80">
+              <span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 font-bold text-xs shrink-0">${item.tag}</span>
+              <div>
+                <div class="font-semibold text-white">${item.place}</div>
+                <div class="text-slate-400 text-xs mt-0.5">${item.desc}</div>
+              </div>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </div>
+    `;
+    extraBox.classList.remove("hidden");
+  } else {
+    extraBox.innerHTML = "";
+    extraBox.classList.add("hidden");
+  }
+
+  // 공식 사이트 / 지도 링크 버튼 렌더링
+  if (tip.links && tip.links.length > 0) {
+    linksBox.innerHTML = tip.links
+      .map(
+        (link) => `
+        <a href="${link.url}" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-rose-600 text-white border border-slate-700 hover:border-rose-500 transition-colors">
+          <span>${link.label}</span>
+          <span>↗</span>
+        </a>
+      `
+      )
+      .join("");
+    linksBox.classList.remove("hidden");
+  } else {
+    linksBox.innerHTML = "";
+    linksBox.classList.add("hidden");
+  }
+
   modal.classList.remove("hidden");
   modal.classList.add("flex");
 }
