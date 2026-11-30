@@ -47,6 +47,19 @@ function getDefaultReadMoreLabel(lang) {
   return "Read Full Guide";
 }
 
+function getCloseButtonLabel(lang) {
+  if (lang === "ko") return "닫기";
+  if (lang === "ru") return "Закрыть";
+  return "Close";
+}
+
+function syncModalCloseButtonLabel() {
+  const closeBtn = document.getElementById("modal-close-btn");
+  if (closeBtn) {
+    closeBtn.textContent = getCloseButtonLabel(currentLang);
+  }
+}
+
 function formatKrw(num) {
   return "₩" + Math.round(num).toLocaleString("en-US");
 }
@@ -388,6 +401,7 @@ function openItineraryModal(planId) {
     linksBox.classList.add("hidden");
   }
 
+  syncModalCloseButtonLabel();
   modal.classList.remove("hidden");
   modal.classList.add("flex");
 }
@@ -663,6 +677,7 @@ function renderPage() {
   renderFxSection();
   renderItinerariesSection();
   renderBudgetCalculator();
+  syncModalCloseButtonLabel();
   switchView(currentView, false);
 
   if (window.AOS) {
@@ -770,6 +785,7 @@ function openModal(tipId) {
     linksBox.classList.add("hidden");
   }
 
+  syncModalCloseButtonLabel();
   modal.classList.remove("hidden");
   modal.classList.add("flex");
 }
@@ -778,6 +794,12 @@ function closeModal() {
   modal.classList.add("hidden");
   modal.classList.remove("flex");
 }
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && modal && !modal.classList.contains("hidden")) {
+    closeModal();
+  }
+});
 
 if (searchInput) {
   searchInput.addEventListener("input", (e) => {
