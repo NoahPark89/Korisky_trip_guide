@@ -242,6 +242,9 @@ function renderItinerariesSection() {
   if (!itinWrap || !data?.itineraries) return;
 
   const itin = data.itineraries;
+  const transitLabel = itin.transitLabel || "Public Transit";
+  const fareLabel = itin.fareLabel || "Est. One-Way Fare";
+
   itinWrap.innerHTML = `
     <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
       <div class="mb-6 text-center sm:text-left">
@@ -268,22 +271,34 @@ function renderItinerariesSection() {
                 <div class="p-5">
                   <h3 class="text-lg font-bold text-slate-900 mb-1.5">${plan.title}</h3>
                   <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
-                  <div class="space-y-2 border-t border-stone-200/70 pt-3">
+                  <div class="space-y-2.5 border-t border-stone-200/70 pt-3">
                     ${plan.days
                       .slice(0, 2)
                       .map(
                         (d) => `
-                        <div class="text-xs text-slate-700 flex items-center gap-2">
-                          <img
-                            src="${d.image || plan.image || "./images/city-seoul.png"}"
-                            alt="${d.day}"
-                            class="w-8 h-8 rounded-lg object-cover shrink-0 border border-stone-200"
-                            loading="lazy"
-                          />
-                          <div class="min-w-0">
-                            <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
-                            <span class="font-semibold truncate">${d.title}</span>
+                        <div class="text-xs text-slate-700 bg-white/80 rounded-xl p-2 border border-stone-200/60">
+                          <div class="flex items-center gap-2">
+                            <img
+                              src="${d.image || plan.image || "./images/city-seoul.png"}"
+                              alt="${d.day}"
+                              class="w-8 h-8 rounded-lg object-cover shrink-0 border border-stone-200"
+                              loading="lazy"
+                            />
+                            <div class="min-w-0">
+                              <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
+                              <span class="font-semibold text-slate-900">${d.title}</span>
+                            </div>
                           </div>
+                          ${
+                            d.transit
+                              ? `<div class="mt-1.5 text-[11px] text-slate-600 leading-snug"><span class="font-bold text-sky-700">${transitLabel}:</span> ${d.transit}</div>`
+                              : ""
+                          }
+                          ${
+                            d.oneWayFare
+                              ? `<div class="mt-1 text-[11px] font-bold text-rose-700">${fareLabel}: ${d.oneWayFare}</div>`
+                              : ""
+                          }
                         </div>
                       `
                       )
@@ -322,6 +337,9 @@ function openItineraryModal(planId) {
   const extraBox = document.getElementById("modal-extra");
   const linksBox = document.getElementById("modal-links");
 
+  const transitLabel = data?.itineraries?.transitLabel || "Public Transit";
+  const fareLabel = data?.itineraries?.fareLabel || "Est. One-Way Fare";
+
   if (extraBox) {
     extraBox.innerHTML = `
       <div class="space-y-2.5">
@@ -340,7 +358,21 @@ function openItineraryModal(planId) {
                   <span class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[11px] font-extrabold">${d.day}</span>
                   <span class="font-bold text-slate-900 text-xs sm:text-sm">${d.title}</span>
                 </div>
-                <p class="text-xs text-slate-600 leading-relaxed">${d.detail}</p>
+                <p class="text-xs text-slate-600 leading-relaxed mb-2">${d.detail}</p>
+                ${
+                  d.transit
+                    ? `<div class="text-[11px] text-slate-700 bg-white border border-stone-200/80 rounded-xl px-2.5 py-1.5 mb-1">
+                        <span class="font-extrabold text-sky-700">${transitLabel}:</span> ${d.transit}
+                      </div>`
+                    : ""
+                }
+                ${
+                  d.oneWayFare
+                    ? `<div class="text-[11px] text-rose-700 font-bold bg-rose-50 border border-rose-200/80 rounded-xl px-2.5 py-1 inline-block">
+                        ${fareLabel}: ${d.oneWayFare}
+                      </div>`
+                    : ""
+                }
               </div>
             </div>
           `
@@ -358,49 +390,6 @@ function openItineraryModal(planId) {
 
   modal.classList.remove("hidden");
   modal.classList.add("flex");
-}
-
-function renderDestinationsSection() {
-  const destHeaderWrap = document.getElementById("destinations-header-section");
-  const data = travelData[currentLang] || travelData.en;
-  if (!destHeaderWrap || !data?.destinations) return;
-
-  const dest = data.destinations;
-  destHeaderWrap.innerHTML = `
-    <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
-      <div class="mb-6 text-center sm:text-left">
-        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${dest.sectionTitle}</h2>
-        <p class="text-sm text-slate-600 mt-1">${dest.sectionSubtitle}</p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        ${(dest.spots || [])
-          .map(
-            (sp) => `
-            <article class="bg-[#FAF8F5] border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
-              <div class="relative h-40 overflow-hidden bg-stone-100">
-                <img
-                  src="${sp.image || "./images/city-seoul.png"}"
-                  alt="${sp.region}"
-                  class="w-full h-full object-cover"
-                  loading="lazy"
-                />
-                <span class="absolute top-3 left-3 bg-slate-900/85 text-white text-[11px] font-extrabold px-2.5 py-1 rounded-full">
-                  ${sp.region}
-                </span>
-              </div>
-              <div class="p-4 flex-1 flex flex-col justify-between">
-                <div>
-                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 mb-1.5">${sp.title}</h3>
-                  <p class="text-xs text-slate-600 leading-relaxed">${sp.desc}</p>
-                </div>
-              </div>
-            </article>
-          `
-          )
-          .join("")}
-      </div>
-    </div>
-  `;
 }
 
 function renderBudgetCalculator() {
@@ -672,7 +661,6 @@ function renderPage() {
   }
 
   renderFxSection();
-  renderDestinationsSection();
   renderItinerariesSection();
   renderBudgetCalculator();
   switchView(currentView, false);
