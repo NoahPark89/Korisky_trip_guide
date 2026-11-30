@@ -17,7 +17,7 @@ let unitToKrwRates = { ...FALLBACK_UNIT_TO_KRW };
 let fxUpdatedText = "";
 let fxIsFallback = true;
 
-let currentView = "tips"; // "tips" | "planner"
+let currentView = "tips"; // "tips" | "planner" | "destinations"
 let currentLang = "en";
 let currentCategory = "all";
 let searchQuery = "";
@@ -102,10 +102,12 @@ async function fetchLiveRates() {
 }
 
 function switchView(viewName, shouldScroll = false) {
-  currentView = viewName === "planner" ? "planner" : "tips";
+  const validViews = ["tips", "planner", "destinations"];
+  currentView = validViews.includes(viewName) ? viewName : "tips";
 
   const tipsSection = document.getElementById("tips-view");
   const plannerSection = document.getElementById("planner-view");
+  const destinationsSection = document.getElementById("destinations-view");
 
   if (tipsSection) {
     tipsSection.classList.toggle("hidden", currentView !== "tips");
@@ -113,16 +115,24 @@ function switchView(viewName, shouldScroll = false) {
   if (plannerSection) {
     plannerSection.classList.toggle("hidden", currentView !== "planner");
   }
+  if (destinationsSection) {
+    destinationsSection.classList.toggle("hidden", currentView !== "destinations");
+  }
 
   document.querySelectorAll(".view-nav-btn").forEach((btn) => {
     const active = btn.dataset.view === currentView;
     btn.className = active
-      ? "view-nav-btn group flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-black bg-gradient-to-r from-rose-600 to-rose-500 text-white shadow-md shadow-rose-500/25 scale-[1.02] transition-all duration-300"
-      : "view-nav-btn group flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-bold bg-[#FAF8F5] text-slate-700 hover:bg-rose-50/80 hover:text-rose-600 border border-stone-200/80 transition-all duration-300";
+      ? "view-nav-btn group flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-black bg-gradient-to-r from-rose-600 to-rose-500 text-white shadow-md shadow-rose-500/25 scale-[1.02] transition-all duration-300"
+      : "view-nav-btn group flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-bold bg-[#FAF8F5] text-slate-700 hover:bg-rose-50/80 hover:text-rose-600 border border-stone-200/80 transition-all duration-300";
   });
 
   if (shouldScroll) {
-    const targetEl = currentView === "planner" ? plannerSection : tipsSection;
+    const targetMap = {
+      tips: tipsSection,
+      planner: plannerSection,
+      destinations: destinationsSection
+    };
+    const targetEl = targetMap[currentView];
     if (targetEl) {
       targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
     }
@@ -232,33 +242,51 @@ function renderItinerariesSection() {
       ${itin.plans
         .map(
           (plan) => `
-          <div class="bg-white border border-stone-200/90 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div class="bg-white border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
             <div>
-              <span class="inline-block bg-rose-100 text-rose-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
-                ${plan.badge}
-              </span>
-              <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">${plan.title}</h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
-              <div class="space-y-2 border-t border-stone-100 pt-3">
-                ${plan.days
-                  .slice(0, 2)
-                  .map(
-                    (d) => `
-                    <div class="text-xs text-slate-700 flex items-start gap-2">
-                      <span class="font-extrabold text-rose-600 shrink-0">${d.day}</span>
-                      <span class="font-semibold">${d.title}</span>
-                    </div>
-                  `
-                  )
-                  .join("")}
+              <div class="relative h-40 overflow-hidden bg-stone-100">
+                <img
+                  src="${plan.image || "./images/city-seoul.png"}"
+                  alt="${plan.title}"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+                <span class="absolute top-3 left-3 bg-white/95 text-rose-700 border border-rose-200 text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">
+                  ${plan.badge}
+                </span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-slate-900 mb-1.5">${plan.title}</h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
+                <div class="space-y-2 border-t border-stone-100 pt-3">
+                  ${plan.days
+                    .slice(0, 2)
+                    .map(
+                      (d) => `
+                      <div class="text-xs text-slate-700 flex items-center gap-2">
+                        <img
+                          src="${d.image || plan.image || "./images/city-seoul.png"}"
+                          alt="${d.day}"
+                          class="w-8 h-8 rounded-lg object-cover shrink-0 border border-stone-200"
+                          loading="lazy"
+                        />
+                        <div class="min-w-0">
+                          <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
+                          <span class="font-semibold truncate">${d.title}</span>
+                        </div>
+                      </div>
+                    `
+                    )
+                    .join("")}
+                </div>
+                <button
+                  type="button"
+                  onclick="openItineraryModal('${plan.id}')"
+                  class="mt-5 w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors">
+                  ${itin.openBtn} →
+                </button>
               </div>
             </div>
-            <button
-              type="button"
-              onclick="openItineraryModal('${plan.id}')"
-              class="mt-5 w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors">
-              ${itin.openBtn} →
-            </button>
           </div>
         `
         )
@@ -273,7 +301,7 @@ function openItineraryModal(planId) {
   if (!plan || !modal) return;
 
   if (modalImg) {
-    modalImg.src = "./images/tip-map.png";
+    modalImg.src = plan.image || "./images/city-seoul.png";
     modalImg.alt = plan.title;
   }
   if (modalBadge) modalBadge.textContent = plan.badge;
@@ -289,12 +317,20 @@ function openItineraryModal(planId) {
         ${plan.days
           .map(
             (d) => `
-            <div class="bg-stone-50 border border-stone-200 rounded-2xl p-3.5">
-              <div class="flex items-center gap-2 mb-1">
-                <span class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-xs font-extrabold">${d.day}</span>
-                <span class="font-bold text-slate-900 text-sm">${d.title}</span>
+            <div class="bg-stone-50 border border-stone-200 rounded-2xl p-3 flex items-start gap-3">
+              <img
+                src="${d.image || plan.image || "./images/city-seoul.png"}"
+                alt="${d.day}"
+                class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover shrink-0 border border-stone-200 bg-white"
+                loading="lazy"
+              />
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-2 mb-1 flex-wrap">
+                  <span class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[11px] font-extrabold">${d.day}</span>
+                  <span class="font-bold text-slate-900 text-xs sm:text-sm">${d.title}</span>
+                </div>
+                <p class="text-xs text-slate-600 leading-relaxed">${d.detail}</p>
               </div>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${d.detail}</p>
             </div>
           `
           )
@@ -311,6 +347,49 @@ function openItineraryModal(planId) {
 
   modal.classList.remove("hidden");
   modal.classList.add("flex");
+}
+
+function renderDestinationsSection() {
+  const destWrap = document.getElementById("destinations-view");
+  const data = travelData[currentLang] || travelData.en;
+  if (!destWrap || !data?.destinations) return;
+
+  const dest = data.destinations;
+  destWrap.innerHTML = `
+    <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
+      <div class="mb-6 text-center sm:text-left">
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${dest.sectionTitle}</h2>
+        <p class="text-sm text-slate-600 mt-1">${dest.sectionSubtitle}</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        ${(dest.spots || [])
+          .map(
+            (sp) => `
+            <article class="bg-[#FAF8F5] border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="relative h-40 overflow-hidden bg-stone-100">
+                <img
+                  src="${sp.image || "./images/city-seoul.png"}"
+                  alt="${sp.region}"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+                <span class="absolute top-3 left-3 bg-slate-900/85 text-white text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                  ${sp.region}
+                </span>
+              </div>
+              <div class="p-4 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 mb-1.5">${sp.title}</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed">${sp.desc}</p>
+                </div>
+              </div>
+            </article>
+          `
+          )
+          .join("")}
+      </div>
+    </div>
+  `;
 }
 
 function renderBudgetCalculator() {
@@ -494,8 +573,10 @@ function renderPage() {
 
   const navTipsLabelEl = document.querySelector("#nav-btn-tips .view-nav-label");
   const navPlannerLabelEl = document.querySelector("#nav-btn-planner .view-nav-label");
+  const navDestLabelEl = document.querySelector("#nav-btn-destinations .view-nav-label");
   if (navTipsLabelEl && data.navTips) navTipsLabelEl.textContent = data.navTips;
   if (navPlannerLabelEl && data.navPlanner) navPlannerLabelEl.textContent = data.navPlanner;
+  if (navDestLabelEl && data.navDestinations) navDestLabelEl.textContent = data.navDestinations;
 
   if (langToggleBtn) {
     langToggleBtn.textContent = langLabels[currentLang] || "한국어";
@@ -581,6 +662,7 @@ function renderPage() {
 
   renderFxSection();
   renderItinerariesSection();
+  renderDestinationsSection();
   renderBudgetCalculator();
   switchView(currentView, false);
 
