@@ -68,6 +68,43 @@ const travelData = {
         detail: "Call 1330 (no area code needed) anytime for English, Japanese, or Chinese support. For emergencies: Police is 112, Fire & Ambulance is 119.",
         image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
       }
+      {
+        id: 7,
+        category: "emergency",
+        badge: "STEP 1 · AIRPORT",
+        title: "First Stop at Incheon Airport: eSIM, USIM, or Pocket Wi-Fi",
+        summary: "Get connected before leaving the terminal—airport Wi-Fi stops once you step outside.",
+        detail: "1) eSIM (Fastest): Buy online before flying, connect to free Airport Wi-Fi, scan the QR code, and turn on Data Roaming. 2) Physical USIM: Show your passport at SKT/KT/LG U+ booths in the 1F Arrival Hall for instant installation. 3) Pocket Wi-Fi: Best for groups, though you must carry, charge, and return the router at departure.",
+        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 8,
+        category: "transport",
+        badge: "STEP 2 · BUS",
+        title: "Airport Limousine Bus: Door-to-Door Comfort with Luggage",
+        summary: "Direct buses to Myeongdong, Hongdae, and Gangnam with guaranteed seats and luggage storage.",
+        detail: "Buy a ticket at the 1F Arrival Hall ticket counter or kiosk by selecting your hotel area. Staff will load your suitcases underneath. Takes 60–90 mins depending on Seoul traffic.",
+        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 9,
+        category: "transport",
+        badge: "STEP 2 · TRAIN",
+        title: "AREX Airport Railroad: Express vs. All-Stop Train",
+        summary: "Follow signs to B1 Transportation Center to beat Seoul rush-hour traffic.",
+        detail: "Express Train (Orange): Non-stop to Seoul Station in 43 mins (reserved seat ticket required). All-Stop Train (Blue): Stops at Hongik Univ. (Hongdae) and connects to Seoul Metro lines—just tap your T-money card.",
+        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 10,
+        category: "transport",
+        badge: "STEP 2 · CAR RENTAL",
+        title: "Renting a Car in Korea: Don't Forget Your Physical IDP",
+        summary: "Planning a road trip to Jeju or outside Seoul? Bring a valid International Driving Permit.",
+        detail: "Visit Lotte or SK Rent-a-Car desks in the 1F Arrival Hall. You MUST present three physical documents: your Passport, Home Driver's License, and a Geneva Convention International Driving Permit (IDP booklet). Digital copies are not accepted.",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+      }
+      
     ]
   },
   ko: {
@@ -139,6 +176,44 @@ const travelData = {
         detail: "언어 소통이 어렵거나 길을 잃었을 때 국번 없이 1330으로 전화하세요. 긴급 신고는 경찰 112, 화재 및 구급차는 119입니다.",
         image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
       }
+// [한국어 - ko.tips 배열 끝에 추가]
+      {
+        id: 7,
+        category: "emergency",
+        badge: "1단계 · 공항 통신",
+        title: "입국장 첫 번째 미션: eSIM, 유심(USIM), 포켓와이파이 개통",
+        summary: "공항 건물을 나서는 순간 무료 와이파이가 끊기므로 이동 전에 반드시 통신을 연결하세요.",
+        detail: "1) eSIM(추천): 출국 전 온라인 구매 후 공항 무료 Wi-Fi에서 QR코드를 스캔하면 1분 만에 개통됩니다. 2) 실물 유심: 1층 입국장 통신사(SKT·KT·LG U+) 부스에 여권을 제시하면 직원이 바로 교체해 줍니다. 3) 포켓와이파이: 여럿이 함께 쓰기 좋지만 출국 시 공항 부스에 반드시 반납해야 합니다.",
+        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 8,
+        category: "transport",
+        badge: "2단계 · 리무진 버스",
+        title: "공항 리무진 버스: 무거운 캐리어를 들고 호텔 앞까지 편하게",
+        summary: "명동, 홍대, 강남 등 주요 호텔 인근까지 환승 없이 한 번에 이동할 수 있습니다.",
+        detail: "1층 입국장 내 매표소나 무인 발권기에서 목적지 티켓을 구매한 뒤 지정 게이트 밖 정류장으로 나갑니다. 기사님이 캐리어를 짐칸에 실어주며, 교통 상황에 따라 서울 시내까지 60~90분 정도 소요됩니다.",
+        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 9,
+        category: "transport",
+        badge: "2단계 · 공항철도",
+        title: "공항철도(AREX): 직통열차 vs 일반열차 선택 가이드",
+        summary: "지하 1층 교통센터로 이동하면 교통체증 없이 정시에 서울 도심으로 들어갈 수 있습니다.",
+        detail: "직통열차(주황색): 서울역까지 무정차 43분 소요(별도 지정석 티켓 구매). 일반열차(파란색): 홍대입구역·김포공항역 등에 정차하며 T-money 교통카드를 찍고 바로 탑승해 서울 지하철로 환승하기 좋습니다.",
+        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 10,
+        category: "transport",
+        badge: "2단계 · 렌터카",
+        title: "한국 렌터카 이용 시 필수: 국제운전면허증(IDP) 실물 지참",
+        summary: "제주도나 지방 여행을 위해 공항에서 렌터카를 빌린다면 3가지 서류를 꼭 챙기세요.",
+        detail: "1층 입국장 내 롯데렌터카·SK렌터카 데스크에서 차량을 인수할 때 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자'가 모두 있어야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+      }
+      
     ]
   },
   ru: {
@@ -210,6 +285,44 @@ const travelData = {
         detail: "Звоните 1330 без кода города в любое время. В экстренных случаях: полиция — 112, пожарная и скорая помощь — 119.",
         image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
       }
+// [러시아어 - ru.tips 배열 끝에 추가]
+      {
+        id: 7,
+        category: "emergency",
+        badge: "ШАГ 1 · СВЯЗЬ В АЭРОПОРТУ",
+        title: "Первым делом в Инчхоне: eSIM, SIM-карта или Pocket Wi-Fi",
+        summary: "Бесплатный Wi-Fi работает только внутри терминала — подключите связь до выхода из аэропорта.",
+        detail: "1) eSIM (быстрее всего): купите онлайн до вылета, подключитесь к Wi-Fi аэропорта, отсканируйте QR-код и включите роуминг данных. 2) Физическая SIM-карта: покажите паспорт на стойках SKT, KT или LG U+ в зале прилёта (1 этаж) — сотрудник сам установит карту. 3) Pocket Wi-Fi: выгодно для компании, но роутер нужно заряжать и сдать в аэропорту при вылете.",
+        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 8,
+        category: "transport",
+        badge: "ШАГ 2 · АВТОБУС",
+        title: "Автобус-лимузин из аэропорта: с багажом прямо до отеля",
+        summary: "Прямые рейсы в Мёндон, Хондэ и Каннам с гарантированным местом и багажным отделением.",
+        detail: "Купите билет в кассе или терминале в зале прилёта (1 этаж), выбрав район вашего отеля. Водитель уберёт чемоданы в багажник. Поездка до Сеула занимает 60–90 минут в зависимости от пробок.",
+        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 9,
+        category: "transport",
+        badge: "ШАГ 2 · ПОЕЗД AREX",
+        title: "Аэроэкспресс AREX: прямой поезд или обычная электричка",
+        summary: "Спуститесь на этаж B1 (Transportation Center), чтобы доехать в центр без пробок.",
+        detail: "Экспресс (оранжевый): без остановок до Сеульского вокзала за 43 минуты (нужен отдельный билет с местом). Обычный поезд (синий): останавливается на станции Хондэ (Hongik Univ.) и удобен для пересадки на метро — оплата картой T-money.",
+        image: "https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 10,
+        category: "transport",
+        badge: "ШАГ 2 · АРЕНДА АВТО",
+        title: "Аренда авто в Корее: обязательно возьмите бумажное МВУ",
+        summary: "Для поездок по стране или на Чеджу потребуются три оригинальных документа.",
+        detail: "Подойдите к стойкам Lotte или SK Rent-a-Car в зале прилёта (1 этаж). Для получения машины обязательны: загранпаспорт, национальные права и бумажная книжка Международного водительского удостоверения (МВУ Женевской конвенции). Фото или копии не принимаются.",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80"
+      }
+      
     ]
   }
 };
