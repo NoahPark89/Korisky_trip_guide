@@ -1,8 +1,8 @@
-const langOrder = ["en", "ko", "ru"];
+const langOrder = ["ru", "ko", "en"];
 const langLabels = {
-  en: "한국어",   // en -> ko로 전환
-  ko: "Русский",  // ko -> ru로 전환
-  ru: "English"   // ru -> en로 전환
+  en: "한국어",
+  ko: "Русский",
+  ru: "English"
 };
 
 let currentLang = "en";
@@ -21,7 +21,7 @@ const modalTitle = document.getElementById("modal-title");
 const modalDetail = document.getElementById("modal-detail");
 const closeModalBtn = document.getElementById("close-modal");
 
-function getReadMoreLabel(lang) {
+function getDefaultReadMoreLabel(lang) {
   if (travelData?.[lang]?.readMore) return travelData[lang].readMore;
   if (lang === "ko") return "자세히 보기";
   if (lang === "ru") return "Подробнее";
@@ -55,8 +55,8 @@ function renderPage() {
         onclick="selectCategory('${cat.id}')"
         class="px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
           currentCategory === cat.id
-            ? "bg-rose-600 text-white shadow-lg shadow-rose-500/30 scale-105"
-            : "bg-slate-800/80 text-slate-300 hover:bg-slate-700 hover:text-white border border-slate-700"
+            ? "bg-rose-600 text-white shadow-md shadow-rose-500/25 scale-105"
+            : "bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-600 border border-stone-200 shadow-sm"
         }">
         ${cat.name}
       </button>
@@ -73,7 +73,7 @@ function renderPage() {
     return matchesCat && matchesSearch;
   });
 
-  const readMoreText = getReadMoreLabel(currentLang);
+  const defaultReadMore = getDefaultReadMoreLabel(currentLang);
 
   tipsGrid.innerHTML = filteredTips
     .map(
@@ -82,7 +82,7 @@ function renderPage() {
         onclick="openModal(${tip.id})"
         data-aos="fade-up" 
         data-aos-delay="${index * 80}"
-        class="group cursor-pointer bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden shadow-xl hover:shadow-rose-500/10 hover:border-rose-500/50 transition-all duration-300 flex flex-col">
+        class="group cursor-pointer bg-white border border-stone-200/90 rounded-2xl overflow-hidden shadow-md hover:shadow-xl hover:border-rose-300 transition-all duration-300 flex flex-col">
         <div class="relative h-56 overflow-hidden">
           <img 
             src="${tip.image}" 
@@ -90,22 +90,22 @@ function renderPage() {
             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
             loading="lazy"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
-          <span class="absolute top-4 left-4 bg-rose-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+          <span class="absolute top-4 left-4 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider shadow-sm">
             ${tip.badge}
           </span>
         </div>
         <div class="p-6 flex-1 flex flex-col justify-between">
           <div>
-            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-rose-400 transition-colors">
+            <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-rose-600 transition-colors">
               ${tip.title}
             </h3>
-            <p class="text-slate-400 text-sm leading-relaxed">
+            <p class="text-slate-600 text-sm leading-relaxed">
               ${tip.summary}
             </p>
           </div>
-          <div class="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-rose-400">
-            <span>${readMoreText}</span>
+          <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-rose-600">
+            <span>${tip.ctaLabel || defaultReadMore}</span>
             <span class="transform group-hover:translate-x-1 transition-transform">→</span>
           </div>
         </div>
@@ -133,22 +133,51 @@ function openModal(tipId) {
   const extraBox = document.getElementById("modal-extra");
   const linksBox = document.getElementById("modal-links");
 
-  // 약도 / 위치 / 버스 리스트 렌더링
+  let extraHtml = "";
+
+  if (tip.comparison) {
+    extraHtml += `
+      <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4">
+        <div class="text-rose-600 font-bold text-xs uppercase tracking-wider mb-3">
+          🚆 ${tip.comparison.heading}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-extrabold text-amber-900 text-sm">${tip.comparison.express.title}</span>
+              <span class="px-2 py-0.5 rounded bg-amber-200/80 text-amber-900 font-bold">${tip.comparison.express.tag}</span>
+            </div>
+            <p class="text-slate-700 font-medium mb-2">${tip.comparison.express.meta}</p>
+            <div class="text-slate-600 leading-relaxed">${tip.comparison.express.stops}</div>
+          </div>
+          <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-extrabold text-sky-900 text-sm">${tip.comparison.allStop.title}</span>
+              <span class="px-2 py-0.5 rounded bg-sky-200/80 text-sky-900 font-bold">${tip.comparison.allStop.tag}</span>
+            </div>
+            <p class="text-slate-700 font-medium mb-2">${tip.comparison.allStop.meta}</p>
+            <div class="text-slate-600 leading-relaxed">${tip.comparison.allStop.stops}</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
   if (tip.locationGuide) {
-    extraBox.innerHTML = `
-      <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4">
-        <div class="flex items-center gap-2 text-rose-400 font-bold text-xs uppercase tracking-wider mb-2">
+    extraHtml += `
+      <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4">
+        <div class="flex items-center gap-2 text-rose-600 font-bold text-xs uppercase tracking-wider mb-2">
           <span>📍 ${tip.locationGuide.heading}</span>
         </div>
-        <div class="space-y-2 text-xs sm:text-sm text-slate-300">
+        <div class="space-y-2 text-xs sm:text-sm text-slate-700">
           ${tip.locationGuide.items
             .map(
               (item) => `
-            <div class="flex items-start gap-2.5 bg-slate-900/80 p-2.5 rounded-xl border border-slate-800/80">
-              <span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 font-bold text-xs shrink-0">${item.tag}</span>
+            <div class="flex items-start gap-2.5 bg-white p-2.5 rounded-xl border border-stone-200/80">
+              <span class="px-2 py-0.5 rounded bg-rose-100 text-rose-700 font-bold text-xs shrink-0">${item.tag}</span>
               <div>
-                <div class="font-semibold text-white">${item.place}</div>
-                <div class="text-slate-400 text-xs mt-0.5">${item.desc}</div>
+                <div class="font-bold text-slate-900">${item.place}</div>
+                <div class="text-slate-600 text-xs mt-0.5">${item.desc}</div>
               </div>
             </div>
           `
@@ -157,19 +186,22 @@ function openModal(tipId) {
         </div>
       </div>
     `;
+  }
+
+  if (extraHtml) {
+    extraBox.innerHTML = extraHtml;
     extraBox.classList.remove("hidden");
   } else {
     extraBox.innerHTML = "";
     extraBox.classList.add("hidden");
   }
 
-  // 공식 사이트 / 지도 링크 버튼 렌더링
   if (tip.links && tip.links.length > 0) {
     linksBox.innerHTML = tip.links
       .map(
         (link) => `
         <a href="${link.url}" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-rose-600 text-white border border-slate-700 hover:border-rose-500 transition-colors">
+           class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-stone-100 hover:bg-rose-600 text-slate-800 hover:text-white border border-stone-300 hover:border-rose-600 transition-colors">
           <span>${link.label}</span>
           <span>↗</span>
         </a>
