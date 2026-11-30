@@ -3,8 +3,8 @@ const travelData = {
     badge: "South Korea First-Timer's Handbook",
     heroTitle: "Experience the Pulse of Korea",
     heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
-    searchPlaceholder: "Search tips (e.g., Subway, T-money, WOWPASS, Bus, Rent)...",
-    readMore: "Read Full Guide & Map",
+    searchPlaceholder: "Search tips (e.g., Subway, T-money, Uber, Papago, AREX)...",
+    readMore: "Read Full Guide",
     footer: "© 2026 Korisky Trip Guide. Built for travelers exploring South Korea.",
     categories: [
       { id: "all", name: "All Tips" },
@@ -21,6 +21,7 @@ const travelData = {
         title: "Ditch Google Maps — Use Naver or KakaoMap",
         summary: "Google Maps walking & driving navigation doesn't work properly in Korea due to local security laws.",
         detail: "Download 'Naver Map' or 'KakaoMap' before landing. Both support full English interfaces, real-time subway arrival times, and exact bus exit numbers.",
+        ctaLabel: "Open Guide & Maps",
         image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
         links: [
           { label: "Naver Map Web", url: "https://map.naver.com/" },
@@ -34,6 +35,7 @@ const travelData = {
         title: "Where to Buy T-money & WOWPASS at the Airport",
         summary: "Tap once for subways, buses, and convenience stores. Check exact airport kiosk & store locations.",
         detail: "Buy a T-money card at any airport convenience store (CU, GS25, 7-Eleven) and charge it with KRW cash. If you want currency exchange + transit + prepaid debit in one, use a WOWPASS machine.",
+        ctaLabel: "View Map & Locations",
         image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "Incheon Airport Floor Map & Locations",
@@ -56,6 +58,7 @@ const travelData = {
         title: "No Tipping & Press the Table Call Bell",
         summary: "Tipping is not practiced in Korea, and side dishes (Banchan) are freely refillable.",
         detail: "Look for a small button on the corner of your restaurant table to call staff. Water and extra side dishes are often self-service—just look for the 'Self (셀프)' bar.",
+        ctaLabel: "Read Etiquette Tip",
         image: "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80"
       },
       {
@@ -64,20 +67,42 @@ const travelData = {
         badge: "AIRPORT RAIL",
         title: "Incheon Airport to Seoul: AREX Express vs. All-Stop",
         summary: "Bright, fast, and traffic-free rail connection from B1 Transportation Center to downtown Seoul.",
-        detail: "Follow 'Airport Railroad' signs to B1. Express Train reaches Seoul Station non-stop in 43 mins. All-Stop Train stops at Hongik Univ. (Hongdae) and connects to all Seoul Metro lines.",
+        detail: "Follow 'Airport Railroad' signs to B1. Express Train runs non-stop to Seoul Station in 43 mins, while All-Stop Train stops at major stations including Gimpo Airport, Hongdae, DMC, and Seoul Station.",
+        ctaLabel: "Compare Trains & Info",
         image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        comparison: {
+          heading: "Express Train vs. All-Stop Train Stations",
+          express: {
+            title: "Express Train (직통)",
+            tag: "43m · Non-stop",
+            meta: "Reserved seat · Orange logo",
+            stops: "Stops: Incheon Airport T1/T2 ↔ Seoul Station only (No intermediate stops)."
+          },
+          allStop: {
+            title: "All-Stop Train (일반)",
+            tag: "~66m · 14 Stops",
+            meta: "T-money tap · Blue logo",
+            stops: "Stops: Incheon Airport T1/T2, Unseo, Geomam, Gyeyang, Gimpo Airport, Magongnaru, Digital Media City (DMC), Hongik Univ. (Hongdae), Gongdeok, Seoul Station."
+          }
+        },
         links: [
-          { label: "AREX Express Timetable & Booking", url: "https://www.arex.or.kr/" }
+          { label: "AREX Official Website", url: "https://www.arex.or.kr/" }
         ]
       },
       {
         id: 5,
         category: "apps",
         badge: "TAXI & TRANSLATE",
-        title: "Install Papago & Kakao T Before Arrival",
-        summary: "Papago translates Korean menus via camera; Kakao T hails taxis without language barriers.",
-        detail: "Use Papago's 'Image' mode to scan Korean restaurant menus instantly. Link your international credit card or choose 'Pay to Driver' in Kakao T to call a cab anywhere.",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80"
+        title: "Install Papago, Kakao T & Uber Before Arrival",
+        summary: "Papago translates menus; Kakao T and Uber (partnered with UT in Korea) help you catch taxis easily.",
+        detail: "Use Papago's 'Image' mode to scan Korean restaurant menus instantly. In Korea, Uber operates with local taxis and supports foreign accounts/cards smoothly alongside Kakao T.",
+        ctaLabel: "App Links & Ride Tips",
+        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Naver Papago", url: "https://papago.naver.com/" },
+          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
+        ]
       },
       {
         id: 6,
@@ -86,16 +111,34 @@ const travelData = {
         title: "Dial 1330 for 24/7 Tourist Helpline & Translation",
         summary: "Free multilingual travel assistance, interpretation, and tourist police support.",
         detail: "Call 1330 (no area code needed) anytime for English, Japanese, or Chinese support. For emergencies: Police is 112, Fire & Ambulance is 119.",
-        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
+        ctaLabel: "Helpline & Visit Korea",
+        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Visit Korea (Official Tourism)", url: "https://english.visitkorea.or.kr/" }
+        ]
       },
       {
         id: 7,
         category: "emergency",
         badge: "STEP 1 · AIRPORT",
         title: "First Stop at Incheon Airport: eSIM, USIM, or Pocket Wi-Fi",
-        summary: "Get connected before leaving the terminal—airport Wi-Fi stops once you step outside.",
-        detail: "1) eSIM (Fastest): Buy online before flying, connect to free Airport Wi-Fi, scan the QR code, and turn on Data Roaming. 2) Physical USIM: Show your passport at SKT/KT/LG U+ booths in the 1F Arrival Hall for instant installation. 3) Pocket Wi-Fi: Best for groups, though you must carry, charge, and return the router at departure.",
-        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+        summary: "SKT, KT, and LG U+ counters operate at the airport. Check booth locations & support numbers.",
+        detail: "1) eSIM (Fastest): Buy online before flying and scan QR via Airport Wi-Fi. 2) Physical USIM: Visit SKT, KT, or LG U+ booths with your passport. 3) Pocket Wi-Fi: Good for groups; return before departure.",
+        ctaLabel: "Carrier Map & Contacts",
+        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Incheon Airport Carrier Booths & Contacts",
+          items: [
+            { tag: "SK Telecom", place: "T1 1F Arrivals (Gate 2–3 & 12–13) / T2 1F", desc: "Roaming Customer Center: +82-2-6343-9000" },
+            { tag: "KT Roaming", place: "T1 1F Arrivals (Gate 4–5 & 9–10) / T2 1F", desc: "Roaming Customer Center: +82-2-2190-0901" },
+            { tag: "LG U+", place: "T1 1F Arrivals (Gate 6–8 & 10–11) / T2 1F", desc: "Roaming Customer Center: +82-1544-0010" }
+          ]
+        },
+        links: [
+          { label: "SKT Roaming", url: "https://www.skroaming.com/" },
+          { label: "KT Roaming", url: "https://roaming.kt.com/" },
+          { label: "LG U+ Roaming", url: "https://www.lguplus.com/ib-roaming/eng/pc/main" }
+        ]
       },
       {
         id: 8,
@@ -104,6 +147,7 @@ const travelData = {
         title: "Airport Limousine Bus: Routes, Bus Numbers & Platforms",
         summary: "Direct buses from 1F Arrival Platforms to Myeongdong, Hongdae, Gangnam, and regional cities.",
         detail: "Buy a ticket at the 1F indoor ticket counter or outdoor kiosk, then step out to your numbered platform. Staff load your luggage underneath.",
+        ctaLabel: "Bus Numbers & Map",
         image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "Key Bus Numbers & T1 1F Boarding Gates",
@@ -123,10 +167,26 @@ const travelData = {
         id: 9,
         category: "transport",
         badge: "STEP 2 · TRAIN",
-        title: "AREX Airport Railroad: Express vs. All-Stop Train",
-        summary: "Follow signs to B1 Transportation Center to beat Seoul rush-hour traffic.",
-        detail: "Express Train (Orange): Non-stop to Seoul Station in 43 mins (reserved seat ticket required). All-Stop Train (Blue): Stops at Hongik Univ. (Hongdae) and connects to Seoul Metro lines—just tap your T-money card.",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
+        title: "AREX Airport Railroad: Express vs. All-Stop Comparison",
+        summary: "Compare Express (non-stop to Seoul Station) vs. All-Stop (14 stations including Hongdae).",
+        detail: "Head to B1 Transportation Center. Choose Express for fastest non-stop ride to Seoul Station (43m), or All-Stop to transfer at Gimpo Airport, DMC, or Hongdae with T-money.",
+        ctaLabel: "Station Comparison",
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        comparison: {
+          heading: "Express vs. All-Stop Station Guide",
+          express: {
+            title: "Express Train (직통)",
+            tag: "43m · Non-stop",
+            meta: "Reserved seat · Orange logo",
+            stops: "Stops: Incheon Airport T1/T2 ↔ Seoul Station only."
+          },
+          allStop: {
+            title: "All-Stop Train (일반)",
+            tag: "~66m · 14 Stops",
+            meta: "T-money tap · Blue logo",
+            stops: "Stops: Incheon Airport T1/T2, Unseo, Geomam, Gyeyang, Gimpo Airport, Magongnaru, DMC, Hongik Univ. (Hongdae), Gongdeok, Seoul Station."
+          }
+        }
       },
       {
         id: 10,
@@ -135,6 +195,7 @@ const travelData = {
         title: "Renting a Car at Incheon Airport: Desks, Map & IDP Rules",
         summary: "Pick up your car at T1 1F or T2 B1. Physical International Driving Permit (IDP) is mandatory.",
         detail: "Present three physical documents at the airport desk: Passport, Home Driver's License, and Geneva Convention International Driving Permit (IDP booklet). Digital copies are strictly rejected.",
+        ctaLabel: "Rental Desks & Booking",
         image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "Airport Rent-a-Car Desk Locations",
@@ -154,8 +215,8 @@ const travelData = {
     badge: "한국 첫 방문 여행자를 위한 핸드북",
     heroTitle: "한국의 역동적인 에너지를 경험하세요",
     heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
-    searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 와우패스, 리무진, 렌터카)...",
-    readMore: "상세 가이드 & 약도 보기",
+    searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 우버, 파파고, 공항철도)...",
+    readMore: "자세히 보기",
     footer: "© 2026 Korisky Trip Guide. 한국 여행자를 위한 실전 가이드.",
     categories: [
       { id: "all", name: "전체 보기" },
@@ -172,6 +233,7 @@ const travelData = {
         title: "구글 맵 대신 네이버 지도 또는 카카오맵 사용",
         summary: "한국에서는 보안법상 구글 맵의 도보 및 내비게이션 길찾기 기능이 제한됩니다.",
         detail: "입국 전 'Naver Map' 또는 'KakaoMap'을 설치하세요. 영문 지원은 물론 실시간 지하철 도착 정보와 빠른 환승 출구 번호까지 정확히 안내합니다.",
+        ctaLabel: "지도 링크 보기",
         image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
         links: [
           { label: "네이버 지도 열기", url: "https://map.naver.com/" },
@@ -185,6 +247,7 @@ const travelData = {
         title: "공항 내 T-money & WOWPASS 구매처 및 약도 안내",
         summary: "카드 한 장으로 지하철·버스·편의점 결제 해결! 공항 내 정확한 구매·발급 위치를 확인하세요.",
         detail: "공항 1층 입국장 및 지하 1층 편의점(CU, GS25, 세븐일레븐)에서 T-money를 구매해 현금 충전할 수 있습니다. 외화 환전과 교통카드 기능을 한 번에 쓰려면 WOWPASS 무인 발급기를 이용하세요.",
+        ctaLabel: "약도 & 위치 보기",
         image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "인천공항 층별 구매·발급 위치 약도",
@@ -207,28 +270,51 @@ const travelData = {
         title: "팁(Tip) 문화 없음 & 테이블 호출 벨 활용",
         summary: "한국 식당에는 팁 문화가 없으며, 기본 반찬은 대부분 무료로 리필됩니다.",
         detail: "직원을 부를 땐 테이블 모서리의 호출 벨을 누르세요. 물과 추가 반찬은 '셀프(Self)' 코너에서 직접 가져다 먹는 경우가 많습니다.",
+        ctaLabel: "에티켓 상세 보기",
         image: "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: 4,
         category: "transport",
         badge: "공항철도",
-        title: "인천공항 → 서울 시내: 공항철도(AREX) 이용 가이드",
-        summary: "밝고 쾌적한 지하 1층 교통센터에서 교통체증 없이 서울역·홍대입구까지 한 번에 이동하세요.",
-        detail: "지하 1층 교통센터(Airport Railroad) 표지판을 따라 이동하세요. 직통열차는 서울역까지 무정차 43분, 일반열차는 홍대입구역·김포공항역 등에 정차하며 서울 지하철 전 노선으로 환승됩니다.",
+        title: "인천공항 → 서울 시내: 공항철도(AREX) 직통 vs 일반",
+        summary: "밝고 쾌적한 지하 1층 교통센터에서 직통열차와 일반열차 정차역을 비교해 보세요.",
+        detail: "지하 1층 교통센터(Airport Railroad) 표지판을 따라 이동하세요. 직통열차는 서울역까지 무정차 43분, 일반열차는 김포공항·홍대입구·디지털미디어시티(DMC) 등 주요 역에 정차합니다.",
+        ctaLabel: "정차역 비교 보기",
         image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        comparison: {
+          heading: "직통열차 vs 일반열차 정차역 비교",
+          express: {
+            title: "직통열차 (Express)",
+            tag: "43분 · 무정차",
+            meta: "지정좌석제 · 주황색",
+            stops: "정차역: 인천공항 1·2터미널 ↔ 서울역 직행 (중간 정차 없음)."
+          },
+          allStop: {
+            title: "일반열차 (All-Stop)",
+            tag: "약 66분 · 14개 역",
+            meta: "T-money 탑승 · 파란색",
+            stops: "정차역: 인천공항 1·2터미널, 운서, 검암, 계양, 김포공항, 마곡나루, 디지털미디어시티(DMC), 홍대입구, 공덕, 서울역 등."
+          }
+        },
         links: [
-          { label: "공항철도(AREX) 시간표 및 예매", url: "https://www.arex.or.kr/" }
+          { label: "공항철도(AREX) 공식 사이트", url: "https://www.arex.or.kr/" }
         ]
       },
       {
         id: 5,
         category: "apps",
         badge: "번역 & 택시",
-        title: "파파고(Papago) & 카카오 T 사전 설치",
-        summary: "파파고 카메라로 한국어 메뉴판을 번역하고, 카카오 T로 목적지를 쉽게 입력하세요.",
-        detail: "식당 메뉴판은 파파고 '이미지' 번역 기능으로 스캔하면 바로 읽을 수 있습니다. 택시는 카카오 T에서 '직접 결제'를 선택하면 해외 카드 등록 없이도 호출 가능합니다.",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80"
+        title: "파파고, 카카오 T & 외국인 우버(Uber) 활용",
+        summary: "파파고로 메뉴를 번역하고, 카카오 T나 해외 계정·카드로도 편한 Uber로 택시를 호출하세요.",
+        detail: "식당 메뉴판은 파파고 '이미지' 번역 기능으로 바로 읽을 수 있습니다. 한국에서는 Uber가 국내 택시 서비스와 연동되어 외국인 여행자도 해외 계정·카드로 택시 호출이 가능합니다.",
+        ctaLabel: "파파고·카카오T·우버 링크",
+        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "네이버 파파고(Papago)", url: "https://papago.naver.com/" },
+          { label: "카카오 T", url: "https://www.kakaomobility.com/" },
+          { label: "우버 코리아(Uber Korea)", url: "https://www.uber.com/kr/ko/" }
+        ]
       },
       {
         id: 6,
@@ -237,24 +323,43 @@ const travelData = {
         title: "관광통역안내전화 1330 활용하기",
         summary: "24시간 무료 다국어 통역, 관광 안내, 불편 신고 서비스를 제공합니다.",
         detail: "언어 소통이 어렵거나 길을 잃었을 때 국번 없이 1330으로 전화하세요. 긴급 신고는 경찰 112, 화재 및 구급차는 119입니다.",
-        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
+        ctaLabel: "관광청 사이트 이동",
+        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "한국관광공사(Visit Korea 다국어)", url: "https://english.visitkorea.or.kr/" }
+        ]
       },
       {
         id: 7,
         category: "emergency",
         badge: "1단계 · 공항 통신",
-        title: "입국장 첫 번째 미션: eSIM, 유심(USIM), 포켓와이파이 개통",
-        summary: "공항 건물을 나서는 순간 무료 와이파이가 끊기므로 이동 전에 반드시 통신을 연결하세요.",
-        detail: "1) eSIM(추천): 출국 전 온라인 구매 후 공항 무료 Wi-Fi에서 QR코드를 스캔하면 1분 만에 개통됩니다. 2) 실물 유심: 1층 입국장 통신사(SKT·KT·LG U+) 부스에 여권을 제시하면 직원이 바로 교체해 줍니다. 3) 포켓와이파이: 여럿이 함께 쓰기 좋지만 출국 시 공항 부스에 반드시 반납해야 합니다.",
-        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+        title: "입국장 첫 번째 미션: eSIM, 유심(USIM), 포켓와이파이",
+        summary: "인천공항 입국장에 상주하는 SKT·KT·LG U+ 위치 약도와 고객센터 연락처를 확인하세요.",
+        detail: "1) eSIM: 출국 전 온라인 구매 후 공항 와이파이에서 QR 등록. 2) 실물 유심: 입국장 SKT·KT·LG U+ 부스에 여권 제시. 3) 포켓와이파이: 여럿이 쓰기 좋으며 출국 시 반납.",
+        ctaLabel: "통신사 약도 & 연락처",
+        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "인천공항 통신사(SKT·KT·LG U+) 위치 및 연락처",
+          items: [
+            { tag: "SK Telecom", place: "T1 1F 입국장(2~3번, 12~13번 출구 인근) / T2 1F", desc: "로밍 고객센터: +82-2-6343-9000" },
+            { tag: "KT 로밍", place: "T1 1F 입국장(4~5번, 9~10번 출구 인근) / T2 1F", desc: "로밍 고객센터: +82-2-2190-0901" },
+            { tag: "LG U+", place: "T1 1F 입국장(6~8번, 10~11번 출구 인근) / T2 1F", desc: "로밍 고객센터: +82-1544-0010" }
+          ]
+        },
+        links: [
+          { label: "SKT 로밍", url: "https://www.skroaming.com/" },
+          { label: "KT 로밍", url: "https://roaming.kt.com/" },
+          { label: "LG U+ 로밍", url: "https://www.lguplus.com/ib-roaming/eng/pc/main" }
+        ]
       },
       {
         id: 8,
         category: "transport",
         badge: "2단계 · 리무진 버스",
-        title: "인천공항 리무진 버스: 주요 도시별 노선·버스번호·승강장 안내",
+        title: "인천공항 리무진 버스: 주요 도시별 노선·버스번호·승강장",
         summary: "1층 입국장 승강장에서 서울 주요 거점(명동·홍대·강남) 및 전국 주요 도시로 직행합니다.",
         detail: "1층 입국장 내부 매표소 또는 외부 무인 발권기에서 목적지 좌석 티켓을 구매한 뒤 해당 승강장 번호로 나가세요. 기사님이 캐리어를 짐칸에 실어줍니다.",
+        ctaLabel: "버스번호 & 승강장 보기",
         image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "주요 행선지별 버스 번호 & 제1터미널 1F 승강장",
@@ -274,18 +379,35 @@ const travelData = {
         id: 9,
         category: "transport",
         badge: "2단계 · 공항철도",
-        title: "공항철도(AREX): 직통열차 vs 일반열차 선택 가이드",
-        summary: "지하 1층 교통센터로 이동하면 교통체증 없이 정시에 서울 도심으로 들어갈 수 있습니다.",
-        detail: "직통열차(주황색): 서울역까지 무정차 43분 소요(별도 지정석 티켓 구매). 일반열차(파란색): 홍대입구역·김포공항역 등에 정차하며 T-money 교통카드를 찍고 바로 탑승해 서울 지하철로 환승하기 좋습니다.",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
+        title: "공항철도(AREX): 직통열차 vs 일반열차 정차역 비교",
+        summary: "직통열차(서울역 무정차)와 일반열차(김포공항·홍대입구 등 정차) 차이를 한눈에 비교하세요.",
+        detail: "지하 1층 교통센터로 이동하세요. 직통열차는 서울역까지 43분 논스톱이며, 일반열차는 홍대입구·김포공항 등 주요 역에 정차해 T-money로 환승하기 좋습니다.",
+        ctaLabel: "직통 vs 일반 비교 보기",
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        comparison: {
+          heading: "직통열차 vs 일반열차 정차역 비교",
+          express: {
+            title: "직통열차 (Express)",
+            tag: "43분 · 무정차",
+            meta: "지정좌석제 · 주황색",
+            stops: "정차역: 인천공항 1·2터미널 ↔ 서울역 직행."
+          },
+          allStop: {
+            title: "일반열차 (All-Stop)",
+            tag: "약 66분 · 14개 역",
+            meta: "T-money 탑승 · 파란색",
+            stops: "정차역: 인천공항 1·2터미널, 운서, 검암, 계양, 김포공항, 마곡나루, 디지털미디어시티(DMC), 홍대입구, 공덕, 서울역 등."
+          }
+        }
       },
       {
         id: 10,
         category: "transport",
         badge: "2단계 · 렌터카",
-        title: "인천공항 렌터카: 데스크 위치·공식 사이트·국제면허증 안내",
+        title: "인천공항 렌터카: 데스크 위치·공식 사이트·국제면허증",
         summary: "T1 1층 및 T2 지하 1층 데스크에서 차량 인수 가능! 실물 국제운전면허증(IDP) 지참 필수.",
         detail: "차량 인수 시 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자' 3가지를 모두 제시해야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
+        ctaLabel: "렌터카 위치 & 예약",
         image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "인천공항 렌터카 안내 데스크 위치",
@@ -305,8 +427,8 @@ const travelData = {
     badge: "Путеводитель для тех, кто в Корее впервые",
     heroTitle: "Почувствуйте пульс Кореи",
     heroSubtitle: "Главные советы по выживанию, полезные приложения и лайфхаки для первой поездки в Южную Корею.",
-    searchPlaceholder: "Поиск советов (например: метро, T-money, WOWPASS, автобус, авто)...",
-    readMore: "Подробнее, схема и ссылки",
+    searchPlaceholder: "Поиск советов (например: метро, T-money, Uber, Papago, AREX)...",
+    readMore: "Подробнее",
     footer: "© 2026 Korisky Trip Guide. Практический гид для путешественников по Южной Корее.",
     categories: [
       { id: "all", name: "Все советы" },
@@ -323,6 +445,7 @@ const travelData = {
         title: "Вместо Google Maps — Naver Map или KakaoMap",
         summary: "В Южной Корее навигация пешком и на авто в Google Maps работает ограниченно.",
         detail: "Скачайте 'Naver Map' или 'KakaoMap' до прилёта. В обоих есть английский интерфейс, расписание метро в реальном времени и точные номера выходов.",
+        ctaLabel: "Ссылки на карты",
         image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
         links: [
           { label: "Открыть Naver Map", url: "https://map.naver.com/" },
@@ -336,6 +459,7 @@ const travelData = {
         title: "Где купить T-money и WOWPASS в аэропорту Инчхон",
         summary: "Единая карта для метро, автобусов и магазинов. Схема расположения киосков и магазинов в терминалах.",
         detail: "Купите карту T-money в круглосуточном магазине (CU, GS25, 7-Eleven) и пополните наличными вонами (KRW). Для обмена валюты и проезда по одной карте используйте терминалы WOWPASS.",
+        ctaLabel: "Схема и точки продаж",
         image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "Схема точек покупки в аэропорту Инчхон",
@@ -358,28 +482,51 @@ const travelData = {
         title: "Без чаевых и кнопка вызова официанта на столе",
         summary: "В Корее не принято оставлять чаевые, а закуски (панчхан) часто бесплатные.",
         detail: "Чтобы позвать персонал, нажмите кнопку на краю стола. Вода и добавка закусок во многих местах самообслуживанием — ищите стойку 'Self (셀프)'.",
+        ctaLabel: "Читать правило этикета",
         image: "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: 4,
         category: "transport",
         badge: "АЭРОЭКСПРЕСС",
-        title: "Из Инчхона в Сеул: поездка на AREX без пробок",
-        summary: "Светлый и современный транспортный центр на этаже B1 с прямым выходом к поездам.",
-        detail: "Следуйте указателям 'Airport Railroad' на этаж B1. Экспресс идёт до Сеульского вокзала 43 минуты без остановок, обычная электричка удобна для пересадки на Хондэ.",
+        title: "Из Инчхона в Сеул: экспресс AREX или электричка",
+        summary: "Светлый транспортный центр на этаже B1: сравните остановки экспресса и обычного поезда.",
+        detail: "Спуститесь на этаж B1 к указателям 'Airport Railroad'. Экспресс идёт до Сеульского вокзала 43 минуты без остановок, а обычная электричка останавливается на крупных станциях.",
+        ctaLabel: "Сравнение поездов",
         image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        comparison: {
+          heading: "Остановки: экспресс vs обычная электричка",
+          express: {
+            title: "Экспресс (Express)",
+            tag: "43 мин · Без остановок",
+            meta: "Фиксированное место · Оранжевый",
+            stops: "Остановки: Инчхон T1/T2 ↔ Сеульский вокзал (без промежуточных станций)."
+          },
+          allStop: {
+            title: "Обычный поезд (All-Stop)",
+            tag: "~66 мин · 14 станций",
+            meta: "Оплата T-money · Синий",
+            stops: "Остановки: Инчхон T1/T2, Унсо, Комам, Кейян, Кимпхо (аэропорт), Магоннару, DMC, Хондэ (Hongik Univ.), Кондок, Сеульский вокзал."
+          }
+        },
         links: [
-          { label: "Расписание и билеты AREX", url: "https://www.arex.or.kr/" }
+          { label: "Сайт AREX", url: "https://www.arex.or.kr/" }
         ]
       },
       {
         id: 5,
         category: "apps",
         badge: "ПЕРЕВОД И ТАКСИ",
-        title: "Установите Papago и Kakao T заранее",
-        summary: "Papago переводит меню через камеру, а Kakao T помогает вызвать такси.",
-        detail: "Наведите камеру в режиме 'Image' в Papago на корейское меню для мгновенного перевода. В Kakao T можно выбрать оплату водителю или привязать карту для вызова машины.",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80"
+        title: "Установите Papago, Kakao T и Uber заранее",
+        summary: "Papago переводит меню; для вызова такси в Корее также работает Uber с иностранными аккаунтами.",
+        detail: "Используйте режим 'Image' в Papago для перевода меню. В Южной Корее Uber работает совместно с местными такси и удобно поддерживает зарубежные аккаунты и карты.",
+        ctaLabel: "Ссылки на приложения",
+        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Naver Papago", url: "https://papago.naver.com/" },
+          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
+        ]
       },
       {
         id: 6,
@@ -388,16 +535,34 @@ const travelData = {
         title: "Горячая линия для туристов 1330 — круглосуточно",
         summary: "Бесплатная многоязычная справочная, помощь с переводом и поддержка туристов.",
         detail: "Звоните 1330 без кода города в любое время. В экстренных случаях: полиция — 112, пожарная и скорая помощь — 119.",
-        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80"
+        ctaLabel: "Сайт туризма Кореи",
+        image: "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=80",
+        links: [
+          { label: "Visit Korea (Официальный портал)", url: "https://english.visitkorea.or.kr/" }
+        ]
       },
       {
         id: 7,
         category: "emergency",
         badge: "ШАГ 1 · СВЯЗЬ В АЭРОПОРТУ",
         title: "Первым делом в Инчхоне: eSIM, SIM-карта или Pocket Wi-Fi",
-        summary: "Бесплатный Wi-Fi работает только внутри терминала — подключите связь до выхода из аэропорта.",
-        detail: "1) eSIM (быстрее всего): купите онлайн до вылета, подключитесь к Wi-Fi аэропорта, отсканируйте QR-код и включите роуминг данных. 2) Физическая SIM-карта: покажите паспорт на стойках SKT, KT или LG U+ в зале прилёта (1 этаж) — сотрудник сам установит карту. 3) Pocket Wi-Fi: выгодно для компании, но роутер нужно заряжать и сдать в аэропорту при вылете.",
-        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+        summary: "Стойки SKT, KT и LG U+ в аэропорту: расположение в залах и контакты поддержки.",
+        detail: "1) eSIM: купите онлайн и отсканируйте QR по Wi-Fi аэропорта. 2) Физическая SIM: обратитесь на стойки SKT, KT или LG U+ с паспортом. 3) Pocket Wi-Fi: удобно для группы, сдаётся при вылете.",
+        ctaLabel: "Схема связей и контакты",
+        image: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80",
+        locationGuide: {
+          heading: "Стойки операторов и контакты в аэропорту Инчхон",
+          items: [
+            { tag: "SK Telecom", place: "T1 1 этаж (рядом с выходами 2–3 и 12–13) / T2 1 этаж", desc: "Поддержка роуминга: +82-2-6343-9000" },
+            { tag: "KT Roaming", place: "T1 1 этаж (рядом с выходами 4–5 и 9–10) / T2 1 этаж", desc: "Поддержка роуминга: +82-2-2190-0901" },
+            { tag: "LG U+", place: "T1 1 этаж (рядом с выходами 6–8 и 10–11) / T2 1 этаж", desc: "Поддержка роуминга: +82-1544-0010" }
+          ]
+        },
+        links: [
+          { label: "Роуминг SKT", url: "https://www.skroaming.com/" },
+          { label: "Роуминг KT", url: "https://roaming.kt.com/" },
+          { label: "Роуминг LG U+", url: "https://www.lguplus.com/ib-roaming/eng/pc/main" }
+        ]
       },
       {
         id: 8,
@@ -406,6 +571,7 @@ const travelData = {
         title: "Автобусы из Инчхона: маршруты, номера и платформы посадки",
         summary: "Прямые рейсы с 1 этажа в Мёндон, Хондэ, Каннам, а также в Пусан, Тэгу и другие города.",
         detail: "Купите билет с указанием места в кассе или автомате на 1 этаже зала прилёта и выйдите к нужной платформе. Водитель поможет убрать багаж.",
+        ctaLabel: "Номера и платформы",
         image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "Номера автобусов и платформы (Терминал 1, 1 этаж)",
@@ -425,10 +591,26 @@ const travelData = {
         id: 9,
         category: "transport",
         badge: "ШАГ 2 · ПОЕЗД AREX",
-        title: "Аэроэкспресс AREX: прямой поезд или обычная электричка",
-        summary: "Спуститесь на этаж B1 (Transportation Center), чтобы доехать в центр без пробок.",
-        detail: "Экспресс (оранжевый): без остановок до Сеульского вокзала за 43 минуты (нужен отдельный билет с местом). Обычный поезд (синий): останавливается на станции Хондэ (Hongik Univ.) и удобен для пересадки на метро — оплата картой T-money.",
-        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
+        title: "Аэроэкспресс AREX: сравнение маршрутов и остановок",
+        summary: "Сравните прямой экспресс до Сеульского вокзала и обычную электричку с остановками.",
+        detail: "Спуститесь на этаж B1 (Transportation Center). Экспресс идёт без остановок до Сеульского вокзала (43 мин), а обычная электричка останавливается на станциях Кимпхо, DMC и Хондэ.",
+        ctaLabel: "Сравнить станции",
+        image: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80",
+        comparison: {
+          heading: "Остановки: экспресс vs обычная электричка",
+          express: {
+            title: "Экспресс (Express)",
+            tag: "43 мин · Без остановок",
+            meta: "Фиксированное место · Оранжевый",
+            stops: "Остановки: Инчхон T1/T2 ↔ Сеульский вокзал."
+          },
+          allStop: {
+            title: "Обычный поезд (All-Stop)",
+            tag: "~66 мин · 14 станций",
+            meta: "Оплата T-money · Синий",
+            stops: "Остановки: Инчхон T1/T2, Унсо, Комам, Кейян, Кимпхо (аэропорт), Магоннару, DMC, Хондэ (Hongik Univ.), Кондок, Сеульский вокзал."
+          }
+        }
       },
       {
         id: 10,
@@ -437,6 +619,7 @@ const travelData = {
         title: "Аренда авто в Инчхоне: стойки, схема и ссылки на бронь",
         summary: "Получение авто в T1 (1 этаж) и T2 (B1). Обязательно возьмите бумажное МВУ.",
         detail: "На стойке в аэропорту потребуются три оригинала: загранпаспорт, национальные права и бумажная книжка Международного водительского удостоверения (МВУ Женевской конвенции).",
+        ctaLabel: "Стойки проката и бронь",
         image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
         locationGuide: {
           heading: "Расположение стоек проката авто в аэропорту",
