@@ -2,7 +2,7 @@ const travelData = {
   en: {
     badge: "South Korea First-Timer's Handbook",
     heroTitle: "Experience the Pulse of Korea",
-    heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
+    heroSubtitle: "Essential survival tips, itineraries, live KRW rates, and smart budget hacks for your first trip.",
     searchPlaceholder: "Search tips (e.g., Subway, T-money, Uber, Papago, AREX)...",
     readMore: "Read Full Guide",
     footer: "© 2026 Korisky Trip Guide. Built for travelers exploring South Korea.",
@@ -184,12 +184,86 @@ const travelData = {
           { label: "SK Rent-a-Car (English)", url: "https://www.skcarrental.com/eng/" }
         ]
       }
-    ]
+    ],
+    fx: {
+      title: "Live Exchange Rates → KRW",
+      subtitle: "Real-time mid-market reference rates for travelers",
+      converterLabel: "Quick KRW Converter",
+      amountPlaceholder: "Enter amount",
+      updatedPrefix: "Updated:",
+      fallbackNote: "Reference rate (offline fallback)",
+      currencies: {
+        USD: "US Dollar (USD)",
+        RUB: "Russian Ruble (RUB)",
+        KZT: "Kazakhstani Tenge (KZT)",
+        UZS: "Uzbekistani Som (UZS)",
+        MNT: "Mongolian Tugrik (MNT)"
+      }
+    },
+    itineraries: {
+      sectionTitle: "Recommended Itineraries",
+      sectionSubtitle: "Click any plan to view the full day-by-day route and practical tips.",
+      openBtn: "View Day-by-Day Plan",
+      plans: [
+        {
+          id: "seoul-4d",
+          badge: "3N 4D · FIRST-TIMER",
+          title: "Seoul Essential 4-Day Highlights",
+          summary: "Royal palaces, Hanok alleys, Namsan views, Hongdae street culture, and Myeongdong food.",
+          days: [
+            { day: "Day 1", title: "Arrival, T-money & Myeongdong Night Market", detail: "Arrive at Incheon Airport → Pick up eSIM/T-money → Ride AREX or Limousine Bus to Seoul → Check in & explore Myeongdong street food." },
+            { day: "Day 2", title: "Gyeongbokgung Palace, Bukchon & Insadong", detail: "Morning palace visit → Walk through Bukchon Hanok Village & Ikseon-dong → Afternoon tea & crafts in Insadong." },
+            { day: "Day 3", title: "Hongdae Youth Vibe & Han River / Namsan", detail: "Cafe hopping & indie shops in Hongdae → Sunset walk along the Han River or N Seoul Tower view." },
+            { day: "Day 4", title: "Seongsu Trend Street & Airport Departure", detail: "Last-minute shopping & cafes in Seongsu-dong → Head back to Incheon Airport via AREX/Limousine Bus." }
+          ]
+        },
+        {
+          id: "seoul-busan-6d",
+          badge: "5N 6D · KTX + COAST",
+          title: "Seoul + Busan Coastal 6-Day Route",
+          summary: "Combine Seoul city landmarks with Busan's beaches, Gamcheon village, and seafood.",
+          days: [
+            { day: "Day 1–2", title: "Seoul Palaces, Bukchon & Myeongdong", detail: "Cover Gyeongbokgung, Namsan, and Seoul's top food streets before taking high-speed KTX south." },
+            { day: "Day 3", title: "KTX to Busan · Haeundae & Blue Line Park", detail: "Ride KTX (~2.5 hrs) to Busan → Coastal capsule/train ride along Haeundae & Cheongsapo." },
+            { day: "Day 4", title: "Gamcheon Culture Village & Jagalchi Market", detail: "Colorful hillside alleys in Gamcheon → Fresh seafood & street snacks near BIFF Square / Jagalchi." },
+            { day: "Day 5–6", title: "Return to Seoul & Departure", detail: "Morning sea view at Gwangalli → Return to Seoul or depart smoothly for your flight." }
+          ]
+        }
+      ]
+    },
+    budget: {
+      sectionTitle: "Korea Prices & Smart Budget Calculator",
+      sectionSubtitle: "Estimate your trip cost by days, travel style, and airport transfer.",
+      daysLabel: "Trip Duration (Days)",
+      styleLabel: "Daily Travel Style",
+      transferLabel: "Airport Transfer (Round-Trip)",
+      currencyLabel: "Display Currency",
+      styles: {
+        budget: { label: "Value / Backpacker", perDayKrw: 85000, desc: "Street food, casual diners, subway, self-service cafes" },
+        standard: { label: "Standard Comfort", perDayKrw: 155000, desc: "Restaurants, cafes, attraction tickets, occasional taxi" },
+        comfort: { label: "Relaxed / Plus", perDayKrw: 260000, desc: "BBQ/fine dining, extra shopping, taxis & tours" }
+      },
+      transfers: {
+        allstop: { label: "AREX All-Stop (Round-Trip)", krw: 9500 },
+        express: { label: "AREX Express (Round-Trip)", krw: 22000 },
+        bus: { label: "Airport Limousine Bus (Round-Trip)", krw: 34000 }
+      },
+      estimatedTotalKrw: "Estimated Total (KRW)",
+      perDayAvg: "Daily activity/food/transit",
+      transferCostLabel: "Airport transfer",
+      priceBenchmarksTitle: "Typical Local Prices (Reference)",
+      benchmarks: [
+        { item: "Subway / City Bus Base Fare", price: "~₩1,400–₩1,550" },
+        { item: "Casual Meal / Kimbap / Bibimbap", price: "₩8,000–₩13,000" },
+        { item: "Cafe Americano / Latte", price: "₩4,500–₩6,500" },
+        { item: "Korean BBQ Dinner (per person)", price: "₩18,000–₩30,000" }
+      ]
+    }
   },
   ko: {
     badge: "한국 첫 방문 여행자를 위한 핸드북",
     heroTitle: "한국의 역동적인 에너지를 경험하세요",
-    heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
+    heroSubtitle: "필수 생존 팁, 추천 일정, 실시간 환율, 예상 여행 경비 계산기까지 한눈에 확인하세요.",
     searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 우버, 파파고, 공항철도)...",
     readMore: "자세히 보기",
     footer: "© 2026 Korisky Trip Guide. 한국 여행자를 위한 실전 가이드.",
@@ -371,12 +445,86 @@ const travelData = {
           { label: "SK렌터카 공식 사이트", url: "https://www.skcarrental.com/eng/" }
         ]
       }
-    ]
+    ],
+    fx: {
+      title: "실시간 환율 → KRW (원화)",
+      subtitle: "주요 통화별 1단위 기준 원화 환산 및 빠른 계산기",
+      converterLabel: "원화 빠른 환산기",
+      amountPlaceholder: "금액 입력",
+      updatedPrefix: "업데이트:",
+      fallbackNote: "기준 환율 (네트워크 지연 시 대체값)",
+      currencies: {
+        USD: "미국 달러 (USD)",
+        RUB: "러시아 루블 (RUB)",
+        KZT: "카자흐스탄 텡게 (KZT)",
+        UZS: "우즈베키스탄 숨 (UZS)",
+        MNT: "몽골 투그릭 (MNT)"
+      }
+    },
+    itineraries: {
+      sectionTitle: "추천 여행 일정",
+      sectionSubtitle: "카드를 누르면 일차별 상세 코스와 이동 팁을 자세히 볼 수 있습니다.",
+      openBtn: "일차별 상세 보기",
+      plans: [
+        {
+          id: "seoul-4d",
+          badge: "3박 4일 · 입문 코스",
+          title: "서울 핵심 3박 4일 베스트 일정",
+          summary: "고궁과 한옥 골목, 남산·한강 뷰, 홍대 문화와 명동 먹거리까지 알차게 도는 기본 코스.",
+          days: [
+            { day: "1일차", title: "인천공항 입국 · 교통카드 수령 · 명동 야시장", detail: "공항 도착 → 유심/eSIM 및 티머니 준비 → 공항철도/리무진으로 서울 이동 → 숙소 체크인 후 명동 거리 탐방." },
+            { day: "2일차", title: "경복궁 · 북촌한옥마을 · 인사동/익선동", detail: "오전 경복궁 관람 → 북촌 한옥 골목 및 익선동 카페 투어 → 인사동 쌈지길·전통찻집 산책." },
+            { day: "3일차", title: "홍대 감성거리 · 한강 공원 또는 남산 뷰", detail: "홍대 소품샵·맛집 투어 → 저녁 한강 산책 또는 N서울타워 야경 감상." },
+            { day: "4일차", title: "성수동 트렌드 투어 · 공항 이동 및 출국", detail: "성수동 카페·팝업 구경 후 공항철도/리무진 버스로 인천공항 이동." }
+          ]
+        },
+        {
+          id: "seoul-busan-6d",
+          badge: "5박 6일 · KTX + 바다",
+          title: "서울 + 부산 5박 6일 추천 일정",
+          summary: "서울 도심 핵심과 KTX로 잇는 부산 해변·감천문화마을·해산물 코스를 함께 즐기는 일정.",
+          days: [
+            { day: "1~2일차", title: "서울 고궁 · 북촌 · 명동·홍대 핵심 투어", detail: "서울 주요 명소와 로컬 미식을 먼저 즐긴 뒤 KTX로 부산 이동." },
+            { day: "3일차", title: "부산 도착 · 해운대 & 블루라인파크 해변열차", detail: "KTX(약 2시간 30분)로 부산 이동 → 해운대·미포~청사포 해변 열차 탑승." },
+            { day: "4일차", title: "감천문화마을 & 자갈치·남포동 먹거리", detail: "알록달록한 감천문화마을 골목 산책 → 자갈치시장·BIFF광장 인근 맛집 투어." },
+            { day: "5~6일차", title: "광안리 오션뷰 · 귀경 및 출국", detail: "광안리 해변 산책 및 카페 휴식 → 서울 복귀 또는 항공 일정에 맞춰 공항 이동." }
+          ]
+        }
+      ]
+    },
+    budget: {
+      sectionTitle: "한국 여행 물가 & 예산 계산기",
+      sectionSubtitle: "여행 일수, 여행 스타일, 공항 이동 수단을 고르면 예상 경비를 자동 계산합니다.",
+      daysLabel: "여행 일수 (일)",
+      styleLabel: "1일 여행 스타일",
+      transferLabel: "공항 이동 (왕복 기준)",
+      currencyLabel: "환산 통화 선택",
+      styles: {
+        budget: { label: "가성비 알뜰형", perDayKrw: 85000, desc: "분식·백반·스트리트 푸드 위주, 지하철·버스 중심" },
+        standard: { label: "표준 균형형", perDayKrw: 155000, desc: "일반 식당·카페·입장료·택시 일부 활용" },
+        comfort: { label: "여유 프리미엄형", perDayKrw: 260000, desc: "고기·외식 비중 높음, 쇼핑·택시·투어 여유 있게" }
+      },
+      transfers: {
+        allstop: { label: "공항철도 일반열차 (왕복)", krw: 9500 },
+        express: { label: "공항철도 직통열차 (왕복)", krw: 22000 },
+        bus: { label: "공항 리무진 버스 (왕복)", krw: 34000 }
+      },
+      estimatedTotalKrw: "예상 총 경비 (원화)",
+      perDayAvg: "일차별 식비·교통·관광",
+      transferCostLabel: "공항 왕복 이동비",
+      priceBenchmarksTitle: "참고용 현지 평균 물가",
+      benchmarks: [
+        { item: "지하철 / 시내버스 기본요금", price: "약 1,400~1,550원" },
+        { item: "분식·김밥·백반 한 끼", price: "8,000~13,000원" },
+        { item: "카페 아메리카노 / 라떼", price: "4,500~6,500원" },
+        { item: "삼겹살·고기 외식 (1인 기준)", price: "18,000~30,000원" }
+      ]
+    }
   },
   ru: {
     badge: "Путеводитель для тех, кто в Корее впервые",
     heroTitle: "Почувствуйте пульс Кореи",
-    heroSubtitle: "Главные советы по выживанию, полезные приложения и лайфхаки для первой поездки в Южную Корею.",
+    heroSubtitle: "Советы, маршруты, курсы валют к KRW в реальном времени и калькулятор бюджета поездки.",
     searchPlaceholder: "Поиск советов (например: метро, T-money, Uber, Papago, AREX)...",
     readMore: "Подробнее",
     footer: "© 2026 Korisky Trip Guide. Практический гид для путешественников по Южной Корее.",
@@ -558,6 +706,80 @@ const travelData = {
           { label: "SK Rent-a-Car (Официальный сайт)", url: "https://www.skcarrental.com/eng/" }
         ]
       }
-    ]
+    ],
+    fx: {
+      title: "Курсы валют к KRW (онлайн)",
+      subtitle: "Актуальные ориентиры для пересчёта в корейские воны",
+      converterLabel: "Быстрый конвертер в KRW",
+      amountPlaceholder: "Введите сумму",
+      updatedPrefix: "Обновлено:",
+      fallbackNote: "Базовый курс (резерв при офлайне)",
+      currencies: {
+        USD: "Доллар США (USD)",
+        RUB: "Российский рубль (RUB)",
+        KZT: "Казахстанский тенге (KZT)",
+        UZS: "Узбекский сум (UZS)",
+        MNT: "Монгольский тугрик (MNT)"
+      }
+    },
+    itineraries: {
+      sectionTitle: "Рекомендуемые маршруты",
+      sectionSubtitle: "Нажмите на карточку, чтобы открыть подробный план по дням.",
+      openBtn: "Открыть план по дням",
+      plans: [
+        {
+          id: "seoul-4d",
+          badge: "3 НОЧИ / 4 ДНЯ",
+          title: "Базовый маршрут по Сеулу за 4 дня",
+          summary: "Дворцы, ханоки, виды на город, атмосфера Хондэ и уличная еда Мёндона.",
+          days: [
+            { day: "День 1", title: "Прилёт, карта проезда и вечер в Мёндоне", detail: "Прилёт в Инчхон → связь и карта T-money → поезд AREX или автобус в Сеул → прогулка и еда в Мёндоне." },
+            { day: "День 2", title: "Кёнбоккун, Букчон и Инсадон", detail: "Утром дворец Кёнбоккун → деревня ханоков Букчон и улочки Иксондон → чайные и сувениры в Инсадоне." },
+            { day: "День 3", title: "Хондэ и река Хан / башня Намсан", detail: "Кафе и магазины в Хондэ → закат у реки Хан или панорама с башни N Seoul Tower." },
+            { day: "День 4", title: "Сонсудон и выезд в аэропорт", detail: "Современные кофейни и шоурумы в Сонсудоне → трансфер в аэропорт Инчхон." }
+          ]
+        },
+        {
+          id: "seoul-busan-6d",
+          badge: "5 НОЧЕЙ / 6 ДНЕЙ",
+          title: "Сеул + Пусан за 6 дней на KTX",
+          summary: "Сочетание столичного ритма Сеула и морского побережья Пусана.",
+          days: [
+            { day: "Дни 1–2", title: "Главные места Сеула", detail: "Дворцы, смотровые площадки и гастрономия Сеула перед поездкой на скоростном поезде KTX." },
+            { day: "День 3", title: "Переезд в Пусан · Хэундэ и береговой поезд", detail: "Поезд KTX (~2,5 ч) до Пусана → прогулка и прибрежный поезд в районе Хэундэ / Чхонсапхо." },
+            { day: "День 4", title: "Деревня Камчхон и рынок Чагальчхи", detail: "Разноцветные улочки деревни Камчхон → морепродукты и уличная еда у рынка Чагальчхи." },
+            { day: "Дни 5–6", title: "Кваналли, возвращение и вылет", detail: "Виды на мост Кваналли → возвращение в Сеул или выезд в аэропорт." }
+          ]
+        }
+      ]
+    },
+    budget: {
+      sectionTitle: "Цены в Корее и калькулятор бюджета",
+      sectionSubtitle: "Выберите дни, темп поездки и трансфер из аэропорта для расчёта.",
+      daysLabel: "Дней в поездке",
+      styleLabel: "Стиль поездки (в день)",
+      transferLabel: "Трансфер из аэропорта (туда-обратно)",
+      currencyLabel: "Валюта пересчёта",
+      styles: {
+        budget: { label: "Эконом", perDayKrw: 85000, desc: "Уличная еда, простые кафе, метро и автобусы" },
+        standard: { label: "Стандарт", perDayKrw: 155000, desc: "Рестораны, кофейни, билеты, иногда такси" },
+        comfort: { label: "Комфорт", perDayKrw: 260000, desc: "BBQ и рестораны, больше покупок и такси" }
+      },
+      transfers: {
+        allstop: { label: "Обычный поезд AREX (туда-обратно)", krw: 9500 },
+        express: { label: "Экспресс AREX (туда-обратно)", krw: 22000 },
+        bus: { label: "Автобус-лимузин (туда-обратно)", krw: 34000 }
+      },
+      estimatedTotalKrw: "Итого примерно (KRW)",
+      perDayAvg: "Расходы по дням",
+      transferCostLabel: "Трансфер (туда-обратно)",
+      priceBenchmarksTitle: "Ориентировочные цены в Корее",
+      benchmarks: [
+        { item: "Проезд в метро / автобусе", price: "~₩1,400–₩1,550" },
+        { item: "Обед в простом кафе / кимпаб", price: "₩8,000–₩13,000" },
+        { item: "Кофе (американо / латте)", price: "₩4,500–₩6,500" },
+        { item: "Ужин с корейским BBQ (на человека)", price: "₩18,000–₩30,000" }
+      ]
+    }
   }
 };
