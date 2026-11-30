@@ -1,4 +1,4 @@
-const langOrder = ["ru", "ko", "en"];
+const langOrder = ["en", "ko", "ru"];
 const langLabels = {
   en: "한국어",
   ko: "Русский",
@@ -37,10 +37,17 @@ function renderPage() {
   const data = travelData[currentLang] || travelData.en;
 
   document.documentElement.lang = currentLang;
-  document.getElementById("hero-title").textContent = data.heroTitle;
-  document.getElementById("hero-subtitle").textContent = data.heroSubtitle;
-  searchInput.placeholder = data.searchPlaceholder;
-  langToggleBtn.textContent = langLabels[currentLang] || "한국어";
+  const heroTitleEl = document.getElementById("hero-title");
+  const heroSubtitleEl = document.getElementById("hero-subtitle");
+  if (heroTitleEl) heroTitleEl.textContent = data.heroTitle;
+  if (heroSubtitleEl) heroSubtitleEl.textContent = data.heroSubtitle;
+  if (searchInput) searchInput.placeholder = data.searchPlaceholder;
+
+  // 단일 토글 버튼이 있을 때만 텍스트 갱신 (3개 버튼 방식일 때는 updateLangButtons로 처리)
+  if (langToggleBtn) {
+    langToggleBtn.textContent = langLabels[currentLang] || "한국어";
+  }
+  updateLangButtons();
 
   const heroBadge = document.getElementById("hero-badge");
   if (heroBadge && data.badge) heroBadge.textContent = data.badge;
@@ -48,21 +55,23 @@ function renderPage() {
   const footerText = document.getElementById("footer-text");
   if (footerText && data.footer) footerText.textContent = data.footer;
 
-  categoryContainer.innerHTML = data.categories
-    .map(
-      (cat) => `
-      <button 
-        onclick="selectCategory('${cat.id}')"
-        class="px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
-          currentCategory === cat.id
-            ? "bg-rose-600 text-white shadow-md shadow-rose-500/25 scale-105"
-            : "bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-600 border border-stone-200 shadow-sm"
-        }">
-        ${cat.name}
-      </button>
-    `
-    )
-    .join("");
+  if (categoryContainer) {
+    categoryContainer.innerHTML = data.categories
+      .map(
+        (cat) => `
+        <button 
+          onclick="selectCategory('${cat.id}')"
+          class="px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
+            currentCategory === cat.id
+              ? "bg-rose-600 text-white shadow-md shadow-rose-500/25 scale-105"
+              : "bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-600 border border-stone-200 shadow-sm"
+          }">
+          ${cat.name}
+        </button>
+      `
+      )
+      .join("");
+  }
 
   const filteredTips = data.tips.filter((tip) => {
     const matchesCat = currentCategory === "all" || tip.category === currentCategory;
@@ -75,44 +84,46 @@ function renderPage() {
 
   const defaultReadMore = getDefaultReadMoreLabel(currentLang);
 
-  tipsGrid.innerHTML = filteredTips
-    .map(
-      (tip, index) => `
-      <article 
-        onclick="openModal(${tip.id})"
-        data-aos="fade-up" 
-        data-aos-delay="${index * 80}"
-        class="group cursor-pointer bg-white border border-stone-200/90 rounded-2xl overflow-hidden shadow-md hover:shadow-xl hover:border-rose-300 transition-all duration-300 flex flex-col">
-        <div class="relative h-56 overflow-hidden">
-          <img 
-            src="${tip.image}" 
-            alt="${tip.title}" 
-            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
-            loading="lazy"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-          <span class="absolute top-4 left-4 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider shadow-sm">
-            ${tip.badge}
-          </span>
-        </div>
-        <div class="p-6 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-rose-600 transition-colors">
-              ${tip.title}
-            </h3>
-            <p class="text-slate-600 text-sm leading-relaxed">
-              ${tip.summary}
-            </p>
+  if (tipsGrid) {
+    tipsGrid.innerHTML = filteredTips
+      .map(
+        (tip, index) => `
+        <article 
+          onclick="openModal(${tip.id})"
+          data-aos="fade-up" 
+          data-aos-delay="${index * 80}"
+          class="group cursor-pointer bg-white border border-stone-200/90 rounded-2xl overflow-hidden shadow-md hover:shadow-xl hover:border-rose-300 transition-all duration-300 flex flex-col">
+          <div class="relative h-56 overflow-hidden">
+            <img 
+              src="${tip.image}" 
+              alt="${tip.title}" 
+              class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+            <span class="absolute top-4 left-4 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider shadow-sm">
+              ${tip.badge}
+            </span>
           </div>
-          <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-rose-600">
-            <span>${tip.ctaLabel || defaultReadMore}</span>
-            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-rose-600 transition-colors">
+                ${tip.title}
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                ${tip.summary}
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-rose-600">
+              <span>${tip.ctaLabel || defaultReadMore}</span>
+              <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+            </div>
           </div>
-        </div>
-      </article>
-    `
-    )
-    .join("");
+        </article>
+      `
+      )
+      .join("");
+  }
 }
 
 function selectCategory(catId) {
@@ -223,13 +234,23 @@ function closeModal() {
   modal.classList.remove("flex");
 }
 
-searchInput.addEventListener("input", (e) => {
-  searchQuery = e.target.value;
-  renderPage();
-});
+if (searchInput) {
+  searchInput.addEventListener("input", (e) => {
+    searchQuery = e.target.value;
+    renderPage();
+  });
+}
+
+if (langToggleBtn) {
+  langToggleBtn.addEventListener("click", () => {
+    const nextIndex = (langOrder.indexOf(currentLang) + 1) % langOrder.length;
+    currentLang = langOrder[nextIndex];
+    renderPage();
+  });
+}
 
 function setLanguage(lang) {
-  if (!travelData[lang]) return;
+  if (!travelData?.[lang]) return;
   currentLang = lang;
   renderPage();
 }
@@ -245,9 +266,13 @@ function updateLangButtons() {
   });
 }
 
-closeModalBtn.addEventListener("click", closeModal);
-modal.addEventListener("click", (e) => {
-  if (e.target === modal) closeModal();
-});
+if (closeModalBtn) {
+  closeModalBtn.addEventListener("click", closeModal);
+}
+if (modal) {
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+}
 
 renderPage();
