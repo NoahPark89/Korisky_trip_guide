@@ -1,3 +1,10 @@
+const langOrder = ["ru", "ko", "en"];
+const langLabels = {
+  en: "한국어",   // 누르면 다음 언어(ko)로 이동
+  ko: "Русский",  // 누르면 다음 언어(ru)로 이동
+  ru: "English"   // 누르면 다음 언어(en)로 이동
+};
+
 let currentLang = "en";
 let currentCategory = "all";
 let searchQuery = "";
@@ -7,7 +14,6 @@ const categoryContainer = document.getElementById("category-buttons");
 const searchInput = document.getElementById("search-input");
 const langToggleBtn = document.getElementById("lang-toggle");
 
-// 모달 요소
 const modal = document.getElementById("tip-modal");
 const modalImg = document.getElementById("modal-img");
 const modalBadge = document.getElementById("modal-badge");
@@ -15,16 +21,22 @@ const modalTitle = document.getElementById("modal-title");
 const modalDetail = document.getElementById("modal-detail");
 const closeModalBtn = document.getElementById("close-modal");
 
-function renderPage() {
-  const data = travelData[currentLang];
+function getReadMoreLabel(lang) {
+  if (travelData[lang]?.readMore) return travelData[lang].readMore;
+  if (lang === "ko") return "자세히 보기";
+  if (lang === "ru") return "Подробнее";
+  return "Read Full Guide";
+}
 
-  // 히어로 텍스트 & 검색창 업데이트
+function renderPage() {
+  const data = travelData[currentLang] || travelData.en;
+
+  document.documentElement.lang = currentLang;
   document.getElementById("hero-title").textContent = data.heroTitle;
   document.getElementById("hero-subtitle").textContent = data.heroSubtitle;
   searchInput.placeholder = data.searchPlaceholder;
-  langToggleBtn.textContent = currentLang === "en" ? "한국어" : "English";
+  langToggleBtn.textContent = langLabels[currentLang];
 
-  // 카테고리 버튼 렌더링
   categoryContainer.innerHTML = data.categories
     .map(
       (cat) => `
@@ -41,7 +53,6 @@ function renderPage() {
     )
     .join("");
 
-  // 필터링된 카드 렌더링
   const filteredTips = data.tips.filter((tip) => {
     const matchesCat = currentCategory === "all" || tip.category === currentCategory;
     const matchesSearch =
@@ -50,6 +61,8 @@ function renderPage() {
       tip.detail.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesCat && matchesSearch;
   });
+
+  const readMoreText = getReadMoreLabel(currentLang);
 
   tipsGrid.innerHTML = filteredTips
     .map(
@@ -81,7 +94,7 @@ function renderPage() {
             </p>
           </div>
           <div class="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-rose-400">
-            <span>${currentLang === "en" ? "Read Full Guide" : "자세히 보기"}</span>
+            <span>${readMoreText}</span>
             <span class="transform group-hover:translate-x-1 transition-transform">→</span>
           </div>
         </div>
@@ -97,7 +110,8 @@ function selectCategory(catId) {
 }
 
 function openModal(tipId) {
-  const tip = travelData[currentLang].tips.find((t) => t.id === tipId);
+  const data = travelData[currentLang] || travelData.en;
+  const tip = data.tips.find((t) => t.id === tipId);
   if (!tip) return;
   modalImg.src = tip.image;
   modalBadge.textContent = tip.badge;
@@ -112,14 +126,14 @@ function closeModal() {
   modal.classList.remove("flex");
 }
 
-// 이벤트 리스너
 searchInput.addEventListener("input", (e) => {
   searchQuery = e.target.value;
   renderPage();
 });
 
 langToggleBtn.addEventListener("click", () => {
-  currentLang = currentLang === "en" ? "ko" : "en";
+  const nextIndex = (langOrder.indexOf(currentLang) + 1) % langOrder.length;
+  currentLang = langOrder[nextIndex];
   renderPage();
 });
 
@@ -128,5 +142,4 @@ modal.addEventListener("click", (e) => {
   if (e.target === modal) closeModal();
 });
 
-// 초기 실행
 renderPage();
