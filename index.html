@@ -143,7 +143,7 @@
     <div class="bg-white border border-stone-200 rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl my-8">
       <div class="relative h-56 sm:h-64">
         <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
-        <button type="button" id="close-modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-rose-600 hover:text-white flex items-center justify-center font-bold shadow-md transition-colors">
+        <button type="button" id="close-modal" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-rose-600 hover:text-white flex items-center justify-center font-bold shadow-md transition-colors">
           ✕
         </button>
       </div>
@@ -153,6 +153,17 @@
         <p id="modal-detail" class="text-slate-600 leading-relaxed text-sm sm:text-base mb-5"></p>
         <div id="modal-extra" class="hidden space-y-4 mb-5"></div>
         <div id="modal-links" class="hidden flex flex-wrap gap-2.5 pt-4 border-t border-stone-200"></div>
+
+        <!-- 팝업 하단 '닫기' 버튼 -->
+        <div class="mt-6 pt-4 border-t border-stone-200">
+          <button
+            id="modal-close-btn"
+            type="button"
+            onclick="closeModal()"
+            class="w-full py-3 px-4 rounded-2xl bg-slate-900 hover:bg-rose-600 active:scale-[0.99] text-white text-sm font-extrabold transition-all shadow-sm">
+            Close
+          </button>
+        </div>
       </div>
     </div>
   </div>
