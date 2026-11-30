@@ -73,19 +73,26 @@
     <div id="tips-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
   </main>
 
-  <!-- 상세 보기 팝업 모달 -->
-  <div id="tip-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-    <div class="bg-slate-900 border border-slate-700 rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl animate-fade-in">
-      <div class="relative h-64">
+ <!-- 상세 보기 팝업 모달 (약도/위치/링크/버스표 지원) -->
+  <div id="tip-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-slate-900 border border-slate-700 rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl my-8">
+      <div class="relative h-56 sm:h-64">
         <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
-        <button id="close-modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/60 text-white hover:bg-rose-600 flex items-center justify-center font-bold transition-colors">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+        <button id="close-modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/70 text-white hover:bg-rose-600 flex items-center justify-center font-bold transition-colors">
           ✕
         </button>
       </div>
-      <div class="p-7">
-        <span id="modal-badge" class="inline-block bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-3"></span>
-        <h2 id="modal-title" class="text-2xl font-bold text-white mb-4"></h2>
-        <p id="modal-detail" class="text-slate-300 leading-relaxed text-base"></p>
+      <div class="p-6 sm:p-7 -mt-6 relative">
+        <span id="modal-badge" class="inline-block bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 shadow-md"></span>
+        <h2 id="modal-title" class="text-2xl font-bold text-white mb-3"></h2>
+        <p id="modal-detail" class="text-slate-300 leading-relaxed text-sm sm:text-base mb-5"></p>
+
+        <!-- 직관적 위치 / 약도 / 버스 노선표 영역 -->
+        <div id="modal-extra" class="hidden space-y-4 mb-5"></div>
+
+        <!-- 공식 사이트 / 지도 바로가기 버튼 영역 -->
+        <div id="modal-links" class="hidden flex flex-wrap gap-2.5 pt-4 border-t border-slate-800"></div>
       </div>
     </div>
   </div>
