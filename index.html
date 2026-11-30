@@ -70,7 +70,7 @@
   </section>
 
   <main class="max-w-6xl mx-auto px-5 py-10">
-    <!-- 중앙 상단: 여행 팁 / 환율·일정·예산 / (우측) 지역별 추천 여행지 탭 -->
+    <!-- 중앙 상단: 여행 팁 / 환율·일정·예산 / 지역별 추천 여행지 탭 -->
     <div class="flex justify-center mb-8">
       <div class="inline-flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 p-2 rounded-3xl bg-white/95 border border-stone-200/90 shadow-md">
         <button
@@ -127,15 +127,17 @@
       <div id="tips-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
     </div>
 
-    <!-- 섹션 2: 실시간 환율 · 지역별 추천 일정 · 물가/택시요금/예산 계산기 -->
+    <!-- 섹션 2: 실시간 환율 · 물가/택시요금/예산 계산기 뷰 -->
     <div id="planner-view" class="hidden space-y-14 scroll-mt-20">
       <section id="fx-section"></section>
-      <section id="itinerary-section"></section>
       <section id="budget-section"></section>
     </div>
 
-    <!-- 섹션 3: 우측 탭 전용 '지역별 추천 여행지' 섹션 -->
-    <div id="destinations-view" class="hidden scroll-mt-20"></div>
+    <!-- 섹션 3: 지역별 추천 여행지 & 지역별 추천 여행 일정 뷰 -->
+    <div id="destinations-view" class="hidden space-y-12 scroll-mt-20">
+      <section id="destinations-header-section"></section>
+      <section id="itinerary-section"></section>
+    </div>
   </main>
 
   <div id="tip-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4 overflow-y-auto">
@@ -161,8 +163,8 @@
   </footer>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="data.js?v=7"></script>
-  <script src="app.js?v=7"></script>
+  <script src="data.js?v=8"></script>
+  <script src="app.js?v=8"></script>
   <script>
     AOS.init({ once: true, duration: 600 });
   </script>
