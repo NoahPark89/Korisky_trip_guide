@@ -830,6 +830,33 @@ function openModal(tipId) {
     `;
   }
 
+  if (tip.phraseSheet) {
+    extraHtml += `
+      <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4">
+        <div class="flex items-center gap-2 text-rose-600 font-bold text-xs uppercase tracking-wider mb-3">
+          <span>💬 ${tip.phraseSheet.heading}</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+          ${tip.phraseSheet.items
+            .map(
+              (p) => `
+            <div class="bg-white p-3 rounded-xl border border-stone-200/80 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded bg-rose-100 text-rose-700 font-bold text-[11px]">${p.scene}</span>
+                <span class="text-[11px] font-semibold text-slate-400">${p.pron}</span>
+              </div>
+              <div class="text-base font-black text-slate-900">${p.kr}</div>
+              <div class="text-xs font-bold text-sky-700">${p.meaning}</div>
+              <p class="text-[11px] text-slate-600 leading-relaxed pt-0.5">${p.tip}</p>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </div>
+    `;
+  }
+
   if (extraHtml) {
     extraBox.innerHTML = extraHtml;
     extraBox.classList.remove("hidden");
