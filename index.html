@@ -178,7 +178,7 @@
   </main>
 
   <div id="tip-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4 overflow-y-auto">
-    <div class="bg-white border border-stone-200 rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl my-8">
+    <div class="bg-white border border-stone-200 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl my-8">
       <div class="relative h-56 sm:h-64">
         <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
         <button type="button" id="close-modal" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-rose-600 hover:text-white flex items-center justify-center font-bold shadow-md transition-colors">
@@ -206,6 +206,23 @@
     </div>
   </div>
 
+  <!-- 일차별 GIF / 이미지 클릭 확대 라이트박스 (다시 클릭 시 닫힘) -->
+  <div
+    id="photo-lightbox"
+    onclick="closePhotoLightbox()"
+    class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4 cursor-zoom-out">
+    <div class="max-w-3xl w-full flex flex-col items-center gap-3">
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        onclick="event.stopPropagation(); closePhotoLightbox();"
+        class="max-h-[82vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl border border-white/20 cursor-zoom-out"
+      />
+      <p id="lightbox-caption" class="text-xs sm:text-sm font-semibold text-white/90 text-center"></p>
+    </div>
+  </div>
+
   <footer class="bg-white border-t border-stone-200 py-10 px-5 text-center text-slate-500 text-sm">
     <div class="max-w-4xl mx-auto space-y-2">
       <p id="footer-text">© 2026 Korisky Trip Guide. Personal travel guide for South Korea.</p>
@@ -226,8 +243,8 @@
   </footer>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="data.js?v=14"></script>
-  <script src="app.js?v=14"></script>
+  <script src="data.js?v=16"></script>
+  <script src="app.js?v=16"></script>
   <script>
     AOS.init({ once: true, duration: 600 });
   </script>
