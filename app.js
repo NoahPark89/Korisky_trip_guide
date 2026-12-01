@@ -1,17 +1,43 @@
-const langOrder = ["en", "ko", "ru"];
+const langOrder = ["en", "ko", "ja", "th", "es", "ar", "ru"];
 const langLabels = {
   en: "한국어",
-  ko: "Русский",
+  ko: "日本語",
+  ja: "ไทย",
+  th: "Español",
+  es: "العربية",
+  ar: "Русский",
   ru: "English"
 };
 
 const FALLBACK_UNIT_TO_KRW = {
-  USD: 1335.11,
-  RUB: 16.245,
-  KZT: 2.91,
-  UZS: 0.1119,
-  MNT: 0.3701
+  USD: 1385.0,
+  EUR: 1505.0,
+  JPY: 9.15,
+  THB: 40.5,
+  MXN: 72.0,
+  BRL: 240.0,
+  SAR: 369.3,
+  AED: 377.1,
+  RUB: 14.5,
+  KZT: 2.82,
+  UZS: 0.108,
+  MNT: 0.405
 };
+
+const FX_CODES = [
+  "USD",
+  "EUR",
+  "JPY",
+  "THB",
+  "MXN",
+  "BRL",
+  "SAR",
+  "AED",
+  "RUB",
+  "KZT",
+  "UZS",
+  "MNT"
+];
 
 let unitToKrwRates = { ...FALLBACK_UNIT_TO_KRW };
 let fxUpdatedText = "";
@@ -43,12 +69,20 @@ const closeModalBtn = document.getElementById("close-modal");
 function getDefaultReadMoreLabel(lang) {
   if (travelData?.[lang]?.readMore) return travelData[lang].readMore;
   if (lang === "ko") return "자세히 보기";
+  if (lang === "ja") return "詳細を見る";
+  if (lang === "th") return "ดูรายละเอียด";
+  if (lang === "es") return "Leer guía completa";
+  if (lang === "ar") return "اقرأ الدليل الكامل";
   if (lang === "ru") return "Подробнее";
   return "Read Full Guide";
 }
 
 function getCloseButtonLabel(lang) {
   if (lang === "ko") return "닫기";
+  if (lang === "ja") return "閉じる";
+  if (lang === "th") return "ปิด";
+  if (lang === "es") return "Cerrar";
+  if (lang === "ar") return "إغلاق";
   if (lang === "ru") return "Закрыть";
   return "Close";
 }
@@ -67,7 +101,7 @@ function formatKrw(num) {
 function formatForeignAmount(krwAmount, code) {
   const rate = unitToKrwRates[code] || FALLBACK_UNIT_TO_KRW[code] || 1;
   const val = krwAmount / rate;
-  if (code === "UZS" || code === "MNT" || code === "KZT") {
+  if (code === "JPY" || code === "UZS" || code === "MNT" || code === "KZT") {
     return `${Math.round(val).toLocaleString("en-US")} ${code}`;
   }
   return `${val.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${code}`;
@@ -92,9 +126,8 @@ async function fetchLiveRates() {
     const krwPerUnitMap = json?.rates;
     if (!krwPerUnitMap) throw new Error("Invalid FX payload");
 
-    const codes = ["USD", "RUB", "KZT", "UZS", "MNT"];
     const nextRates = { ...FALLBACK_UNIT_TO_KRW };
-    codes.forEach((code) => {
+    FX_CODES.forEach((code) => {
       const perKrw = krwPerUnitMap[code];
       if (typeof perKrw === "number" && perKrw > 0) {
         nextRates[code] = 1 / perKrw;
@@ -167,7 +200,6 @@ function renderFxSection() {
   if (!fxWrap || !data?.fx) return;
 
   const fx = data.fx;
-  const codes = ["USD", "RUB", "KZT", "UZS", "MNT"];
   const convertedKrw = computeConvertedKrw();
 
   fxWrap.innerHTML = `
@@ -182,8 +214,8 @@ function renderFxSection() {
         </div>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-6">
-        ${codes
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mb-6">
+        ${FX_CODES
           .map((code) => {
             const isSelected = selectedFxCurrency === code;
             return `
@@ -195,7 +227,7 @@ function renderFxSection() {
                     ? "bg-rose-50/90 border-rose-400 shadow-sm"
                     : "bg-[#FAF8F5] border-stone-200 hover:border-rose-300"
                 }">
-                <div class="text-[11px] font-bold text-slate-500 truncate">${fx.currencies[code]}</div>
+                <div class="text-[11px] font-bold text-slate-500 truncate">${fx.currencies?.[code] || code}</div>
                 <div class="text-sm sm:text-base font-black text-slate-900 mt-1">${formatUnitRateLabel(code)}</div>
               </button>
             `;
@@ -209,7 +241,7 @@ function renderFxSection() {
           <select
             onchange="selectFxCurrency(this.value)"
             class="px-3 py-2 rounded-xl bg-white border border-stone-300 text-xs sm:text-sm font-bold text-slate-800 focus:outline-none focus:border-rose-500">
-            ${codes
+            ${FX_CODES
               .map(
                 (code) =>
                   `<option value="${code}" ${selectedFxCurrency === code ? "selected" : ""}>${code}</option>`
@@ -488,10 +520,10 @@ function renderBudgetCalculator() {
               <select
                 onchange="selectFxCurrency(this.value)"
                 class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF8F5] border border-stone-300 text-xs sm:text-sm font-bold text-slate-800 focus:outline-none focus:border-rose-500">
-                ${["USD", "RUB", "KZT", "UZS", "MNT"]
+                ${FX_CODES
                   .map(
                     (code) =>
-                      `<option value="${code}" ${selectedFxCurrency === code ? "selected" : ""}>${data.fx.currencies[code]}</option>`
+                      `<option value="${code}" ${selectedFxCurrency === code ? "selected" : ""}>${data.fx.currencies?.[code] || code}</option>`
                   )
                   .join("")}
               </select>
@@ -579,6 +611,8 @@ function renderPage() {
   const data = travelData[currentLang] || travelData.en;
 
   document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+
   const heroTitleEl = document.getElementById("hero-title");
   const heroSubtitleEl = document.getElementById("hero-subtitle");
   if (heroTitleEl) heroTitleEl.textContent = data.heroTitle;
@@ -826,9 +860,9 @@ function updateLangButtons() {
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     const isActive = btn.dataset.lang === currentLang;
     if (isActive) {
-      btn.className = "lang-btn px-3 py-1 rounded-full text-xs font-bold bg-rose-600 text-white shadow-sm transition-all";
+      btn.className = "lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold bg-rose-600 text-white shadow-sm transition-all whitespace-nowrap";
     } else {
-      btn.className = "lang-btn px-3 py-1 rounded-full text-xs font-bold text-slate-600 hover:text-rose-600 transition-all";
+      btn.className = "lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold text-slate-600 hover:text-rose-600 transition-all whitespace-nowrap";
     }
   });
 }
