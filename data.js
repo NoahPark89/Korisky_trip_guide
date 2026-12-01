@@ -227,10 +227,10 @@ const travelData = {
           summary: "Gyeongbokgung Palace, Bukchon Hanok Village, Namsan/Han River, Hongdae, and Myeongdong.",
           image: "./images/city-seoul.png",
           days: [
-            { day: "Day 1", title: "Arrival, T-money & Myeongdong", detail: "Arrive at Incheon Airport → Pick up eSIM/T-money → Ride AREX or Limousine Bus into Seoul → Explore Myeongdong street food.", transit: "AREX All-Stop / Airport Limousine Bus (6001, 6015) + Subway Line 4 (Myeongdong Stn.)", oneWayFare: "~₩4,750 (AREX+Subway) / ~₩17,000 (Bus)", image: "./images/tip-bus.png" },
-            { day: "Day 2", title: "Gyeongbokgung, Bukchon & Insadong", detail: "Morning palace visit → Stroll Bukchon Hanok Village & Ikseon-dong → Tea & crafts in Insadong.", transit: "Subway Line 3 (Gyeongbokgung Stn. / Anguk Stn.) or Seoul City Bus (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-seoul.png" },
-            { day: "Day 3", title: "Hongdae & Han River / Namsan", detail: "Cafes and indie shops in Hongdae → Sunset along the Han River or N Seoul Tower.", transit: "Subway Line 2 (Hongik Univ. Stn.) + Line 4 (Myeongdong Stn.) or City Bus (01A/01B Namsan)", oneWayFare: "~₩1,550–₩1,650", image: "./images/tip-map.png" },
-            { day: "Day 4", title: "Seongsu & Airport Departure", detail: "Cafes and trend shops in Seongsu-dong → Head back to Incheon Airport.", transit: "Subway Line 2 (Seongsu Stn.) → AREX or Airport Limousine Bus to Incheon Airport", oneWayFare: "~₩4,750–₩17,000", image: "./images/tip-arex.png" }
+            { day: "Day 1", title: "Arrival, T-money & Myeongdong", detail: "Arrive at Incheon Airport → Pick up eSIM/T-money → Ride AREX or Limousine Bus into Seoul → Explore Myeongdong street food.", transit: "AREX All-Stop / Airport Limousine Bus (6001, 6015) + Subway Line 4 (Myeongdong Stn.)", oneWayFare: "~₩4,750 (AREX+Subway) / ~₩17,000 (Bus)", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "Day 2", title: "Gyeongbokgung, Bukchon & Insadong", detail: "Morning palace visit → Stroll Bukchon Hanok Village & Ikseon-dong → Tea & crafts in Insadong.", transit: "Subway Line 3 (Gyeongbokgung Stn. / Anguk Stn.) or Seoul City Bus (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "Day 3", title: "Hongdae & Han River / Namsan", detail: "Cafes and indie shops in Hongdae → Sunset along the Han River or N Seoul Tower.", transit: "Subway Line 2 (Hongik Univ. Stn.) + Line 4 (Myeongdong Stn.) or City Bus (01A/01B Namsan)", oneWayFare: "~₩1,550–₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "Day 4", title: "Seongsu & Airport Departure", detail: "Cafes and trend shops in Seongsu-dong → Head back to Incheon Airport.", transit: "Subway Line 2 (Seongsu Stn.) → AREX or Airport Limousine Bus to Incheon Airport", oneWayFare: "~₩4,750–₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -240,9 +240,9 @@ const travelData = {
           summary: "Haeundae Blue Line coastal train, Gamcheon Culture Village, Jagalchi seafood, and Gwangalli.",
           image: "./images/city-busan.png",
           days: [
-            { day: "Day 1", title: "Arrival & Haeundae / Blue Line", detail: "Arrive via KTX or flight → Head to Haeundae & Mipo/Cheongsapo coastal area.", transit: "KTX (Seoul Stn. → Busan Stn.) + Busan Subway Line 2 (Haeundae Stn.) or Bus 1003", oneWayFare: "KTX ~₩54,400 / Local Metro & Bus ~₩1,500–₩2,100", image: "./images/city-busan.png" },
-            { day: "Day 2", title: "Gamcheon Village & Jagalchi Market", detail: "Colorful hillside alleys in Gamcheon Culture Village → Fresh seafood & snacks at Jagalchi / BIFF Square.", transit: "Busan Subway Line 1 (Jagalchi Stn.) + Local Bus (Saha 1-1, Seo-gu 2, 2-2)", oneWayFare: "~₩1,500–₩1,600", image: "./images/tip-food.png" },
-            { day: "Day 3", title: "Gwangalli Bridge View & Departure", detail: "Morning ocean cafe at Gwangalli Beach → Depart via Busan Station or Gimhae Airport.", transit: "Busan Subway Line 2 (Gwangan Stn.) or Busan-Gimhae Light Rail", oneWayFare: "~₩1,500–₩2,100", image: "./images/city-busan.png" }
+            { day: "Day 1", title: "Arrival & Haeundae / Blue Line", detail: "Arrive via KTX or flight → Head to Haeundae & Mipo/Cheongsapo coastal area.", transit: "KTX (Seoul Stn. → Busan Stn.) + Busan Subway Line 2 (Haeundae Stn.) or Bus 1003", oneWayFare: "KTX ~₩54,400 / Local Metro & Bus ~₩1,500–₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "Day 2", title: "Gamcheon Village & Jagalchi Market", detail: "Colorful hillside alleys in Gamcheon Culture Village → Fresh seafood & snacks at Jagalchi / BIFF Square.", transit: "Busan Subway Line 1 (Jagalchi Stn.) + Local Bus (Saha 1-1, Seo-gu 2, 2-2)", oneWayFare: "~₩1,500–₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "Day 3", title: "Gwangalli Bridge View & Departure", detail: "Morning ocean cafe at Gwangalli Beach → Depart via Busan Station or Gimhae Airport.", transit: "Busan Subway Line 2 (Gwangan Stn.) or Busan-Gimhae Light Rail", oneWayFare: "~₩1,500–₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -252,9 +252,9 @@ const travelData = {
           summary: "Crisp East Sea beaches, Seorak mountain scenery, Sokcho Jungang Market, and coastal routes.",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "Day 1", title: "Sokcho Beach, Yeonggeumjeong & Jungang Market", detail: "East Sea ocean breeze at Sokcho Beach → Sunset view at Yeonggeumjeong → Fried chicken & squid sundae at Jungang Market.", transit: "Intercity/Express Bus to Sokcho + Sokcho City Bus (7, 7-1, 9, 9-1)", oneWayFare: "Sokcho City Bus ~₩1,530 (Card) / ~₩1,700 (Cash)", image: "./images/city-gangwon.png" },
-            { day: "Day 2", title: "Seoraksan National Park & East Coast", detail: "Scenic mountain trails or cable car at Seoraksan → Ride coastal buses along the East Sea.", transit: "Sokcho City Bus (7 or 7-1 toward Seoraksan / East Coast routes)", oneWayFare: "~₩1,530–₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "Day 3", title: "East Sea Sunrise & Return", detail: "Morning walk by the East Sea waves and coastal cafe → Return via intercity bus or train.", transit: "Sokcho City Bus (7, 7-1) → Intercity Bus Terminal", oneWayFare: "~₩1,530 (City Bus)", image: "./images/city-gangwon.png" }
+            { day: "Day 1", title: "Sokcho Beach, Yeonggeumjeong & Jungang Market", detail: "East Sea ocean breeze at Sokcho Beach → Sunset view at Yeonggeumjeong → Fried chicken & squid sundae at Jungang Market.", transit: "Intercity/Express Bus to Sokcho + Sokcho City Bus (7, 7-1, 9, 9-1)", oneWayFare: "Sokcho City Bus ~₩1,530 (Card) / ~₩1,700 (Cash)", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "Day 2", title: "Seoraksan National Park & East Coast", detail: "Scenic mountain trails or cable car at Seoraksan → Ride coastal buses along the East Sea.", transit: "Sokcho City Bus (7 or 7-1 toward Seoraksan / East Coast routes)", oneWayFare: "~₩1,530–₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "Day 3", title: "East Sea Sunrise & Return", detail: "Morning walk by the East Sea waves and coastal cafe → Return via intercity bus or train.", transit: "Sokcho City Bus (7, 7-1) → Intercity Bus Terminal", oneWayFare: "~₩1,530 (City Bus)", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -264,10 +264,10 @@ const travelData = {
           summary: "Seongsan Ilchulbong, Udo or East/West coast cafes, hallabong citrus treats, and black pork BBQ.",
           image: "./images/city-jeju.png",
           days: [
-            { day: "Day 1", title: "Jeju Arrival & Coastal Walk", detail: "Fly into Jeju (CJU) → Coastal cafe & ocean walk along Jeju City coast.", transit: "Jeju City Bus (200-series / 300-series) or Airport Limousine (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/city-jeju.png" },
-            { day: "Day 2", title: "Seongsan Ilchulbong & East Jeju", detail: "Sunrise peak & crater walk at Seongsan Ilchulbong → Seopjikoji & east coast.", transit: "Jeju Trunk/Express Bus (111, 210-series toward Seongsan)", oneWayFare: "~₩1,150–₩3,000", image: "./images/city-jeju.png" },
-            { day: "Day 3", title: "Hallasan / Oreum & West Jeju", detail: "Volcanic oreum or Osulloc tea fields → Sunset cafes & black pork dinner.", transit: "Jeju Bus (150-series / 250-series / Airport Bus 600)", oneWayFare: "~₩1,150–₩4,500", image: "./images/tip-food.png" },
-            { day: "Day 4", title: "Dongmun Market & Flight Out", detail: "Local snacks & souvenirs at Dongmun Traditional Market → Head to Jeju Airport.", transit: "Jeju City Bus from Dongmun Market to Jeju Airport (CJU)", oneWayFare: "~₩1,150 (Card) / ~₩1,200 (Cash)", image: "./images/city-jeju.png" }
+            { day: "Day 1", title: "Jeju Arrival & Coastal Walk", detail: "Fly into Jeju (CJU) → Coastal cafe & ocean walk along Jeju City coast.", transit: "Jeju City Bus (200-series / 300-series) or Airport Limousine (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "Day 2", title: "Seongsan Ilchulbong & East Jeju", detail: "Sunrise peak & crater walk at Seongsan Ilchulbong → Seopjikoji & east coast.", transit: "Jeju Trunk/Express Bus (111, 210-series toward Seongsan)", oneWayFare: "~₩1,150–₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "Day 3", title: "Hallasan / Oreum & West Jeju", detail: "Volcanic oreum or Osulloc tea fields → Sunset cafes & black pork dinner.", transit: "Jeju Bus (150-series / 250-series / Airport Bus 600)", oneWayFare: "~₩1,150–₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "Day 4", title: "Dongmun Market & Flight Out", detail: "Local snacks & souvenirs at Dongmun Traditional Market → Head to Jeju Airport.", transit: "Jeju City Bus from Dongmun Market to Jeju Airport (CJU)", oneWayFare: "~₩1,150 (Card) / ~₩1,200 (Cash)", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -277,8 +277,8 @@ const travelData = {
           summary: "Easy access near the airport: Chinatown & Jajangmyeon, Songdo Central Park, and Wolmido.",
           image: "./images/city-incheon.png",
           days: [
-            { day: "Day 1", title: "Incheon Chinatown & Songdo Central Park", detail: "Explore Incheon Chinatown & Songwol-dong Fairy Tale Village → Evening walk at Songdo Central Park.", transit: "Seoul Subway Line 1 (Incheon Stn.) + Incheon Subway Line 1 (Central Park Stn.) or Bus", oneWayFare: "~₩1,400–₩1,650", image: "./images/city-incheon.png" },
-            { day: "Day 2", title: "Wolmido / Yeongjong Seaside & Airport", detail: "Seaside walk & seafood lunch → Smooth transfer to Incheon International Airport.", transit: "Incheon Bus (2, 15, 45) + AREX or Airport Bus to Incheon Airport", oneWayFare: "~₩1,500–₩4,500", image: "./images/tip-arex.png" }
+            { day: "Day 1", title: "Incheon Chinatown & Songdo Central Park", detail: "Explore Incheon Chinatown & Songwol-dong Fairy Tale Village → Evening walk at Songdo Central Park.", transit: "Seoul Subway Line 1 (Incheon Stn.) + Incheon Subway Line 1 (Central Park Stn.) or Bus", oneWayFare: "~₩1,400–₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "Day 2", title: "Wolmido / Yeongjong Seaside & Airport", detail: "Seaside walk & seafood lunch → Smooth transfer to Incheon International Airport.", transit: "Incheon Bus (2, 15, 45) + AREX or Airport Bus to Incheon Airport", oneWayFare: "~₩1,500–₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -288,9 +288,9 @@ const travelData = {
           summary: "Famous across Korea for rich culinary tradition, Jeonju Hanok Village, Gyeonggijeon, and Nambu Market.",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "Day 1", title: "Jeonju Hanok Village & Bibimbap Feast", detail: "Stroll traditional hanok roofs in Jeonju Hanok Village → Enjoy authentic Jeonju bibimbap and local dishes.", transit: "Jeonju City Bus from Jeonju Station (Bus 119) or Bus Terminal (Bus 79) to Hanok Village", oneWayFare: "~₩1,650 (Card) / ~₩1,700 (Cash)", image: "./images/city-jeolla.png" },
-            { day: "Day 2", title: "Gyeonggijeon, Omokdae & Nambu Market", detail: "Visit Gyeonggijeon Shrine & Jeondong Cathedral → View the village from Omokdae → Night market at Nambu Market.", transit: "Jeonju City Bus (79, 119, 508, etc.) or Local Taxi", oneWayFare: "Bus ~₩1,650 / Taxi ~₩7,000–₩8,000", image: "./images/tip-food.png" },
-            { day: "Day 3", title: "Jeolla Gourmet Finale & Return", detail: "Morning traditional tea & local specialty shopping → Return to Seoul or travel onward.", transit: "Jeonju City Bus (79, 119) → Jeonju Station / Intercity Terminal", oneWayFare: "~₩1,650 (Card)", image: "./images/city-jeolla.png" }
+            { day: "Day 1", title: "Jeonju Hanok Village & Bibimbap Feast", detail: "Stroll traditional hanok roofs in Jeonju Hanok Village → Enjoy authentic Jeonju bibimbap and local dishes.", transit: "Jeonju City Bus from Jeonju Station (Bus 119) or Bus Terminal (Bus 79) to Hanok Village", oneWayFare: "~₩1,650 (Card) / ~₩1,700 (Cash)", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "Day 2", title: "Gyeonggijeon, Omokdae & Nambu Market", detail: "Visit Gyeonggijeon Shrine & Jeondong Cathedral → View the village from Omokdae → Night market at Nambu Market.", transit: "Jeonju City Bus (79, 119, 508, etc.) or Local Taxi", oneWayFare: "Bus ~₩1,650 / Taxi ~₩7,000–₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "Day 3", title: "Jeolla Gourmet Finale & Return", detail: "Morning traditional tea & local specialty shopping → Return to Seoul or travel onward.", transit: "Jeonju City Bus (79, 119) → Jeonju Station / Intercity Terminal", oneWayFare: "~₩1,650 (Card)", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -300,8 +300,8 @@ const travelData = {
           summary: "Central KTX hub known for iconic bakery Sungsimdang, Jungang Market, and Daecheongho / Expo spots.",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "Day 1", title: "Sungsimdang Bread Tour & Jungang Market", detail: "Visit Daejeon's famous bakery Sungsimdang → Taste local kalguksu / dubu-duruchigi near Jungang Market.", transit: "Daejeon Subway Line 1 (Jungangno Stn. / Daejeon Stn.) or Daejeon City Bus", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-daejeon.png" },
-            { day: "Day 2", title: "Hanbat Arboretum / Daecheongho & Departure", detail: "Relaxing morning walk in city parks or Daecheongho → Easy KTX/train departure.", transit: "Daejeon City Bus (101, 311, 606, etc.) + Daejeon Subway Line 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/tip-map.png" }
+            { day: "Day 1", title: "Sungsimdang Bread Tour & Jungang Market", detail: "Visit Daejeon's famous bakery Sungsimdang → Taste local kalguksu / dubu-duruchigi near Jungang Market.", transit: "Daejeon Subway Line 1 (Jungangno Stn. / Daejeon Stn.) or Daejeon City Bus", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "Day 2", title: "Hanbat Arboretum / Daecheongho & Departure", detail: "Relaxing morning walk in city parks or Daecheongho → Easy KTX/train departure.", transit: "Daejeon City Bus (101, 311, 606, etc.) + Daejeon Subway Line 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
@@ -576,10 +576,10 @@ const travelData = {
           summary: "경복궁·북촌한옥마을·인사동, 남산/한강 뷰, 홍대 문화와 명동 먹거리까지 도는 기본 코스.",
           image: "./images/city-seoul.png",
           days: [
-            { day: "1일차", title: "인천공항 입국 · 교통카드 · 명동 거리", detail: "공항 도착 → 유심/eSIM·티머니 준비 → 공항철도/리무진으로 서울 이동 → 명동 먹거리 탐방.", transit: "공항철도(AREX) 일반열차 또는 공항리무진 버스(6001, 6015번) + 지하철 4호선 명동역", oneWayFare: "공항철도+지하철 약 ₩4,750 / 리무진 약 ₩17,000", image: "./images/tip-bus.png" },
-            { day: "2일차", title: "경복궁 · 북촌한옥마을 · 인사동/익선동", detail: "오전 경복궁 관람 → 북촌 한옥 골목 및 익선동 카페 투어 → 인사동 찻집·소품 산책.", transit: "지하철 3호선(경복궁역·안국역) 또는 서울시내버스(109, 171, 272번)", oneWayFare: "약 ₩1,400~₩1,550", image: "./images/city-seoul.png" },
-            { day: "3일차", title: "홍대 감성거리 · 한강 또는 N서울타워", detail: "홍대 소품샵·맛집 투어 → 한강 공원 산책 또는 N서울타워 야경 감상.", transit: "지하철 2호선(홍대입구역) + 4호선(명동역) 또는 남산순환버스(01A·01B번)", oneWayFare: "약 ₩1,550~₩1,650", image: "./images/tip-map.png" },
-            { day: "4일차", title: "성수동 투어 · 공항 이동 및 출국", detail: "성수동 카페·팝업 구경 후 공항철도/리무진 버스로 인천공항 이동.", transit: "지하철 2호선(성수역) → 공항철도(AREX) 또는 공항리무진 버스", oneWayFare: "약 ₩4,750~₩17,000", image: "./images/tip-arex.png" }
+            { day: "1일차", title: "인천공항 입국 · 교통카드 · 명동 거리", detail: "공항 도착 → 유심/eSIM·티머니 준비 → 공항철도/리무진으로 서울 이동 → 명동 먹거리 탐방.", transit: "공항철도(AREX) 일반열차 또는 공항리무진 버스(6001, 6015번) + 지하철 4호선 명동역", oneWayFare: "공항철도+지하철 약 ₩4,750 / 리무진 약 ₩17,000", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "2일차", title: "경복궁 · 북촌한옥마을 · 인사동/익선동", detail: "오전 경복궁 관람 → 북촌 한옥 골목 및 익선동 카페 투어 → 인사동 찻집·소품 산책.", transit: "지하철 3호선(경복궁역·안국역) 또는 서울시내버스(109, 171, 272번)", oneWayFare: "약 ₩1,400~₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "3일차", title: "홍대 감성거리 · 한강 또는 N서울타워", detail: "홍대 소품샵·맛집 투어 → 한강 공원 산책 또는 N서울타워 야경 감상.", transit: "지하철 2호선(홍대입구역) + 4호선(명동역) 또는 남산순환버스(01A·01B번)", oneWayFare: "약 ₩1,550~₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "4일차", title: "성수동 투어 · 공항 이동 및 출국", detail: "성수동 카페·팝업 구경 후 공항철도/리무진 버스로 인천공항 이동.", transit: "지하철 2호선(성수역) → 공항철도(AREX) 또는 공항리무진 버스", oneWayFare: "약 ₩4,750~₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -589,9 +589,9 @@ const travelData = {
           summary: "해운대 블루라인파크 해변열차, 감천문화마을, 자갈치시장 해산물, 광안리 야경 코스.",
           image: "./images/city-busan.png",
           days: [
-            { day: "1일차", title: "부산 이동 · 해운대 & 블루라인파크", detail: "KTX 또는 항공으로 부산 이동 → 미포~청사포 해변열차 및 해운대 산책.", transit: "KTX(서울역→부산역) + 부산지하철 2호선(해운대역) 또는 급행버스(1003번)", oneWayFare: "KTX 일반실 편도 약 ₩54,400 / 시내 지하철·버스 약 ₩1,500~₩2,100", image: "./images/city-busan.png" },
-            { day: "2일차", title: "감천문화마을 & 자갈치·BIFF광장", detail: "알록달록한 감천문화마을 골목 투어 → 자갈치시장 회·해산물과 남포동 먹거리.", transit: "부산지하철 1호선(자갈치역) + 마을버스(사하1-1, 서구2, 2-2번)", oneWayFare: "약 ₩1,500~₩1,600", image: "./images/tip-food.png" },
-            { day: "3일차", title: "광안리 오션뷰 · 귀경 및 출국", detail: "광안대교가 보이는 해변 카페 휴식 → 부산역 KTX 또는 김해공항 이동.", transit: "부산지하철 2호선(광안역) 또는 부산김해경전철", oneWayFare: "약 ₩1,500~₩2,100", image: "./images/city-busan.png" }
+            { day: "1일차", title: "부산 이동 · 해운대 & 블루라인파크", detail: "KTX 또는 항공으로 부산 이동 → 미포~청사포 해변열차 및 해운대 산책.", transit: "KTX(서울역→부산역) + 부산지하철 2호선(해운대역) 또는 급행버스(1003번)", oneWayFare: "KTX 일반실 편도 약 ₩54,400 / 시내 지하철·버스 약 ₩1,500~₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "2일차", title: "감천문화마을 & 자갈치·BIFF광장", detail: "알록달록한 감천문화마을 골목 투어 → 자갈치시장 회·해산물과 남포동 먹거리.", transit: "부산지하철 1호선(자갈치역) + 마을버스(사하1-1, 서구2, 2-2번)", oneWayFare: "약 ₩1,500~₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "3일차", title: "광안리 오션뷰 · 귀경 및 출국", detail: "광안대교가 보이는 해변 카페 휴식 → 부산역 KTX 또는 김해공항 이동.", transit: "부산지하철 2호선(광안역) 또는 부산김해경전철", oneWayFare: "약 ₩1,500~₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -601,9 +601,9 @@ const travelData = {
           summary: "시원한 동해안 바다와 속초중앙시장, 설악산 풍경, 해안 이동을 즐기는 강원도 코스.",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "1일차", title: "속초해변 · 영금정 · 속초중앙시장", detail: "탁 트인 동해안 속초해변 산책 → 영금정 바다 전망 → 속초중앙시장 닭강정·오징어순대 투어.", transit: "시외/고속버스로 속초 이동 + 속초시내버스(7, 7-1, 9, 9-1번)", oneWayFare: "속초 시내버스 카드 약 ₩1,530 (현금 ₩1,700)", image: "./images/city-gangwon.png" },
-            { day: "2일차", title: "설악산 국립공원 & 동해안 해안 이동", detail: "설악산 권금성 케이블카 또는 산책 코스 → 동해안 해변 노선 이동.", transit: "속초시내버스(7번 또는 7-1번 설악산·동해안 방면)", oneWayFare: "약 ₩1,530~₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "3일차", title: "동해 바다 산책 · 귀경", detail: "동해안 오션뷰 카페에서 여유로운 아침 → 버스터미널로 이동 후 귀경.", transit: "속초시내버스(7, 7-1번) → 속초시외/고속버스터미널", oneWayFare: "카드 약 ₩1,530", image: "./images/city-gangwon.png" }
+            { day: "1일차", title: "속초해변 · 영금정 · 속초중앙시장", detail: "탁 트인 동해안 속초해변 산책 → 영금정 바다 전망 → 속초중앙시장 닭강정·오징어순대 투어.", transit: "시외/고속버스로 속초 이동 + 속초시내버스(7, 7-1, 9, 9-1번)", oneWayFare: "속초 시내버스 카드 약 ₩1,530 (현금 ₩1,700)", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "2일차", title: "설악산 국립공원 & 동해안 해안 이동", detail: "설악산 권금성 케이블카 또는 산책 코스 → 동해안 해변 노선 이동.", transit: "속초시내버스(7번 또는 7-1번 설악산·동해안 방면)", oneWayFare: "약 ₩1,530~₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "3일차", title: "동해 바다 산책 · 귀경", detail: "동해안 오션뷰 카페에서 여유로운 아침 → 버스터미널로 이동 후 귀경.", transit: "속초시내버스(7, 7-1번) → 속초시외/고속버스터미널", oneWayFare: "카드 약 ₩1,530", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -613,10 +613,10 @@ const travelData = {
           summary: "성산일출봉, 오름·해변 카페, 흑돼지와 감귤 디저트까지 즐기는 제주 핵심 코스.",
           image: "./images/city-jeju.png",
           days: [
-            { day: "1일차", title: "제주 도착 & 해안 산책", detail: "제주공항 도착 → 해안 카페와 바다 산책.", transit: "제주공항 출발 시내버스(200번대·300번대) 또는 공항리무진버스(600, 800번)", oneWayFare: "일반버스 카드 약 ₩1,150 / 공항버스 약 ₩1,300~₩5,500", image: "./images/city-jeju.png" },
-            { day: "2일차", title: "성산일출봉 & 동부 제주", detail: "성산일출봉 분화구 산책 → 섭지코지·동부 해안.", transit: "제주 간선·급행버스(111번, 210번대 성산 방면)", oneWayFare: "일반 약 ₩1,150 / 급행 약 ₩2,000~₩3,000", image: "./images/city-jeju.png" },
-            { day: "3일차", title: "오름/차밭 & 서부 감성 투어", detail: "오름 산책 또는 오설록 티뮤지엄 → 서부 해안 노을과 흑돼지 구이.", transit: "제주 시내·급행버스(150번대·250번대) 또는 공항버스 600번", oneWayFare: "약 ₩1,150~₩4,500", image: "./images/tip-food.png" },
-            { day: "4일차", title: "동문재래시장 · 제주공항 출국", detail: "동문시장에서 한라봉·감귤 간식과 기념품 쇼핑 후 제주공항 이동.", transit: "동문시장 인근 제주시내버스 → 제주국제공항", oneWayFare: "카드 약 ₩1,150 (현금 ₩1,200)", image: "./images/city-jeju.png" }
+            { day: "1일차", title: "제주 도착 & 해안 산책", detail: "제주공항 도착 → 해안 카페와 바다 산책.", transit: "제주공항 출발 시내버스(200번대·300번대) 또는 공항리무진버스(600, 800번)", oneWayFare: "일반버스 카드 약 ₩1,150 / 공항버스 약 ₩1,300~₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "2일차", title: "성산일출봉 & 동부 제주", detail: "성산일출봉 분화구 산책 → 섭지코지·동부 해안.", transit: "제주 간선·급행버스(111번, 210번대 성산 방면)", oneWayFare: "일반 약 ₩1,150 / 급행 약 ₩2,000~₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "3일차", title: "오름/차밭 & 서부 감성 투어", detail: "오름 산책 또는 오설록 티뮤지엄 → 서부 해안 노을과 흑돼지 구이.", transit: "제주 시내·급행버스(150번대·250번대) 또는 공항버스 600번", oneWayFare: "약 ₩1,150~₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "4일차", title: "동문재래시장 · 제주공항 출국", detail: "동문시장에서 한라봉·감귤 간식과 기념품 쇼핑 후 제주공항 이동.", transit: "동문시장 인근 제주시내버스 → 제주국제공항", oneWayFare: "카드 약 ₩1,150 (현금 ₩1,200)", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -626,8 +626,8 @@ const travelData = {
           summary: "공항과 가까워 입국 첫날이나 출국 전날 붙이기 좋은 인천 차이나타운·송도·월미도 코스.",
           image: "./images/city-incheon.png",
           days: [
-            { day: "1일차", title: "인천 차이나타운 & 송도 센트럴파크", detail: "차이나타운 짜장면·공갈빵과 송월동 동화마을 구경 → 저녁 송도 센트럴파크 야경 산책.", transit: "수도권전철 1호선(인천역) + 인천지하철 1호선(센트럴파크역) 또는 시내버스", oneWayFare: "약 ₩1,400~₩1,650", image: "./images/city-incheon.png" },
-            { day: "2일차", title: "월미도/영종 바다 · 인천공항 이동", detail: "바닷가 산책 및 식사 → 인천국제공항으로 편리하게 이동.", transit: "인천시내버스(2, 15, 45번) + 공항철도(AREX) 또는 공항버스", oneWayFare: "약 ₩1,500~₩4,500", image: "./images/tip-arex.png" }
+            { day: "1일차", title: "인천 차이나타운 & 송도 센트럴파크", detail: "차이나타운 짜장면·공갈빵과 송월동 동화마을 구경 → 저녁 송도 센트럴파크 야경 산책.", transit: "수도권전철 1호선(인천역) + 인천지하철 1호선(센트럴파크역) 또는 시내버스", oneWayFare: "약 ₩1,400~₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "2일차", title: "월미도/영종 바다 · 인천공항 이동", detail: "바닷가 산책 및 식사 → 인천국제공항으로 편리하게 이동.", transit: "인천시내버스(2, 15, 45번) + 공항철도(AREX) 또는 공항버스", oneWayFare: "약 ₩1,500~₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -637,9 +637,9 @@ const travelData = {
           summary: "전주한옥마을과 경기전·남부시장, 그리고 '맛의 고장' 전라도 음식 매력을 제대로 즐기는 코스.",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "1일차", title: "전주한옥마을 산책 & 전주비빔밥 미식", detail: "전통 기와가 이어진 전주한옥마을 골목 탐방 → 전주비빔밥과 정갈한 한정식·전라도 반찬 맛보기.", transit: "전주역 119번 또는 전주시외·고속버스터미널 79번 시내버스 → 한옥마을·전동성당 하차", oneWayFare: "교통카드 약 ₩1,650 (현금 ₩1,700)", image: "./images/city-jeolla.png" },
-            { day: "2일차", title: "경기전 · 전동성당 · 남부시장 야시장", detail: "경기전과 전동성당 둘러보기 → 오목대에서 한옥마을 전경 감상 → 남부시장 먹거리·청년몰 투어.", transit: "전주시내버스(79, 119, 508번 등) 또는 시내 택시", oneWayFare: "버스 카드 약 ₩1,650 / 택시 약 ₩7,000~₩8,000", image: "./images/tip-food.png" },
-            { day: "3일차", title: "전통 찻집 & 전라도 맛집 마무리", detail: "한옥 찻집에서 차 한 잔 → 전라도 특산 음식 맛본 뒤 역·터미널로 이동.", transit: "전주시내버스(79, 119번) → 전주역 또는 버스터미널", oneWayFare: "교통카드 약 ₩1,650", image: "./images/city-jeolla.png" }
+            { day: "1일차", title: "전주한옥마을 산책 & 전주비빔밥 미식", detail: "전통 기와가 이어진 전주한옥마을 골목 탐방 → 전주비빔밥과 정갈한 한정식·전라도 반찬 맛보기.", transit: "전주역 119번 또는 전주시외·고속버스터미널 79번 시내버스 → 한옥마을·전동성당 하차", oneWayFare: "교통카드 약 ₩1,650 (현금 ₩1,700)", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "2일차", title: "경기전 · 전동성당 · 남부시장 야시장", detail: "경기전과 전동성당 둘러보기 → 오목대에서 한옥마을 전경 감상 → 남부시장 먹거리·청년몰 투어.", transit: "전주시내버스(79, 119, 508번 등) 또는 시내 택시", oneWayFare: "버스 카드 약 ₩1,650 / 택시 약 ₩7,000~₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "3일차", title: "전통 찻집 & 전라도 맛집 마무리", detail: "한옥 찻집에서 차 한 잔 → 전라도 특산 음식 맛본 뒤 역·터미널로 이동.", transit: "전주시내버스(79, 119번) → 전주역 또는 버스터미널", oneWayFare: "교통카드 약 ₩1,650", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -649,8 +649,8 @@ const travelData = {
           summary: "전국구 유명 빵집 '성심당' 빵지순례와 중앙시장 칼국수·두부두루치기, 대청호/엑스포 코스.",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "1일차", title: "대전 성심당 빵지순례 & 중앙시장 먹방", detail: "대전의 대표 명물 빵집 성심당 방문 → 중앙시장 인근 칼국수·두부두루치기 식사.", transit: "대전지하철 1호선(중앙로역·대전역) 또는 대전시내버스", oneWayFare: "약 ₩1,400~₩1,550", image: "./images/city-daejeon.png" },
-            { day: "2일차", title: "도심 공원/대청호 산책 & 이동", detail: "도심 공원이나 대청호 방면 이동으로 여유롭게 마무리 → 대전역·복합터미널에서 귀경.", transit: "대전시내버스(101, 311, 606번 등) 및 대전지하철 1호선", oneWayFare: "약 ₩1,400~₩1,550", image: "./images/tip-map.png" }
+            { day: "1일차", title: "대전 성심당 빵지순례 & 중앙시장 먹방", detail: "대전의 대표 명물 빵집 성심당 방문 → 중앙시장 인근 칼국수·두부두루치기 식사.", transit: "대전지하철 1호선(중앙로역·대전역) 또는 대전시내버스", oneWayFare: "약 ₩1,400~₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "2일차", title: "도심 공원/대청호 산책 & 이동", detail: "도심 공원이나 대청호 방면 이동으로 여유롭게 마무리 → 대전역·복합터미널에서 귀경.", transit: "대전시내버스(101, 311, 606번 등) 및 대전지하철 1호선", oneWayFare: "약 ₩1,400~₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
@@ -925,10 +925,10 @@ const travelData = {
           summary: "景福宮・北村韓屋村・仁寺洞、漢江／南山、弘大、明洞グルメを巡る基本コース。",
           image: "./images/city-seoul.png",
           days: [
-            { day: "1日目", title: "到着・交通カード・明洞散策", detail: "仁川空港到着 → eSIM/T-money準備 → AREXまたはリムジンバスで市内へ → 明洞で食べ歩き。", transit: "AREX一般列車または空港リムジンバス（6001・6015）＋地下鉄4号線 明洞駅", oneWayFare: "AREX+地下鉄 約₩4,750 / バス 約₩17,000", image: "./images/tip-bus.png" },
-            { day: "2日目", title: "景福宮・北村韓屋村・仁寺洞／益善洞", detail: "午前に景福宮 → 北村韓屋村と益善洞カフェ → 仁寺洞で雑貨・お茶時間。", transit: "地下鉄3号線（景福宮駅・安国駅）または市内バス（109・171・272）", oneWayFare: "約₩1,400〜₩1,550", image: "./images/city-seoul.png" },
-            { day: "3日目", title: "弘大＆漢江またはNソウルタワー", detail: "弘大ショッピング＆グルメ → 漢江公園またはNソウルタワーの夜景。", transit: "地下鉄2号線（弘大入口駅）＋4号線（明洞駅）または南山循環バス（01A/01B）", oneWayFare: "約₩1,550〜₩1,650", image: "./images/tip-map.png" },
-            { day: "4日目", title: "聖水洞巡り＆帰国移動", detail: "聖水洞のカフェやショップを楽しんだあと仁川空港へ移動。", transit: "地下鉄2号線（聖水駅） → AREXまたは空港リムジンバスで仁川空港へ", oneWayFare: "約₩4,750〜₩17,000", image: "./images/tip-arex.png" }
+            { day: "1日目", title: "到着・交通カード・明洞散策", detail: "仁川空港到着 → eSIM/T-money準備 → AREXまたはリムジンバスで市内へ → 明洞で食べ歩き。", transit: "AREX一般列車または空港リムジンバス（6001・6015）＋地下鉄4号線 明洞駅", oneWayFare: "AREX+地下鉄 約₩4,750 / バス 約₩17,000", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "2日目", title: "景福宮・北村韓屋村・仁寺洞／益善洞", detail: "午前に景福宮 → 北村韓屋村と益善洞カフェ → 仁寺洞で雑貨・お茶時間。", transit: "地下鉄3号線（景福宮駅・安国駅）または市内バス（109・171・272）", oneWayFare: "約₩1,400〜₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "3日目", title: "弘大＆漢江またはNソウルタワー", detail: "弘大ショッピング＆グルメ → 漢江公園またはNソウルタワーの夜景。", transit: "地下鉄2号線（弘大入口駅）＋4号線（明洞駅）または南山循環バス（01A/01B）", oneWayFare: "約₩1,550〜₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "4日目", title: "聖水洞巡り＆帰国移動", detail: "聖水洞のカフェやショップを楽しんだあと仁川空港へ移動。", transit: "地下鉄2号線（聖水駅） → AREXまたは空港リムジンバスで仁川空港へ", oneWayFare: "約₩4,750〜₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -938,9 +938,9 @@ const travelData = {
           summary: "海雲台ブルーラインパーク、甘川文化村、チャガルチ市場の海鮮、広安里ビーチ。",
           image: "./images/city-busan.png",
           days: [
-            { day: "1日目", title: "釜山到着＆海雲台・ブルーライン", detail: "KTXまたは飛行機で釜山へ → 尾浦〜青沙浦の海岸列車と海雲台エリア。", transit: "KTX（ソウル駅→釜山駅）＋釜山地下鉄2号線（海雲台駅）またはバス1003", oneWayFare: "KTX 約₩54,400 / 市内地下鉄・バス 約₩1,500〜₩2,100", image: "./images/city-busan.png" },
-            { day: "2日目", title: "甘川文化村＆チャガルチ・BIFF広場", detail: "カラフルな甘川文化村の路地散策 → チャガルチ市場の海鮮と南浦洞グルメ。", transit: "釜山地下鉄1号線（チャガルチ駅）＋マウルバス（沙下1-1・西区2・2-2）", oneWayFare: "約₩1,500〜₩1,600", image: "./images/tip-food.png" },
-            { day: "3日目", title: "広安里ビュー＆帰路", detail: "広安大橋を望む海辺カフェで休憩 → 釜山駅または金海空港へ。", transit: "釜山地下鉄2号線（広安駅）または釜山-金海軽電鉄", oneWayFare: "約₩1,500〜₩2,100", image: "./images/city-busan.png" }
+            { day: "1日目", title: "釜山到着＆海雲台・ブルーライン", detail: "KTXまたは飛行機で釜山へ → 尾浦〜青沙浦の海岸列車と海雲台エリア。", transit: "KTX（ソウル駅→釜山駅）＋釜山地下鉄2号線（海雲台駅）またはバス1003", oneWayFare: "KTX 約₩54,400 / 市内地下鉄・バス 約₩1,500〜₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "2日目", title: "甘川文化村＆チャガルチ・BIFF広場", detail: "カラフルな甘川文化村の路地散策 → チャガルチ市場の海鮮と南浦洞グルメ。", transit: "釜山地下鉄1号線（チャガルチ駅）＋マウルバス（沙下1-1・西区2・2-2）", oneWayFare: "約₩1,500〜₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "3日目", title: "広安里ビュー＆帰路", detail: "広安大橋を望む海辺カフェで休憩 → 釜山駅または金海空港へ。", transit: "釜山地下鉄2号線（広安駅）または釜山-金海軽電鉄", oneWayFare: "約₩1,500〜₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -950,9 +950,9 @@ const travelData = {
           summary: "東海岸の海、雪岳山、束草中央市場、海岸沿いルートを楽しむプラン。",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "1日目", title: "束草海水浴場・永郎湖／永金亭・中央市場", detail: "束草ビーチで海風を感じ、束草中央市場でタッカンジョンやイカスンデを満喫。", transit: "市外/高速バスで束草へ ＋ 束草市内バス（7・7-1・9・9-1）", oneWayFare: "市内バス カード約₩1,530（現金₩1,700）", image: "./images/city-gangwon.png" },
-            { day: "2日目", title: "雪岳山国立公園＆東海岸ルート", detail: "雪岳山の散策やロープウェイ → 東海岸沿いのバス移動。", transit: "束草市内バス（7番または7-1番 雪岳山・東海岸方面）", oneWayFare: "約₩1,530〜₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "3日目", title: "朝の海辺散策＆移動", detail: "オーシャンビューカフェで過ごしたあとバスターミナルから移動。", transit: "束草市内バス（7・7-1） → 市外/高速バスターミナル", oneWayFare: "カード約₩1,530", image: "./images/city-gangwon.png" }
+            { day: "1日目", title: "束草海水浴場・永郎湖／永金亭・中央市場", detail: "束草ビーチで海風を感じ、束草中央市場でタッカンジョンやイカスンデを満喫。", transit: "市外/高速バスで束草へ ＋ 束草市内バス（7・7-1・9・9-1）", oneWayFare: "市内バス カード約₩1,530（現金₩1,700）", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "2日目", title: "雪岳山国立公園＆東海岸ルート", detail: "雪岳山の散策やロープウェイ → 東海岸沿いのバス移動。", transit: "束草市内バス（7番または7-1番 雪岳山・東海岸方面）", oneWayFare: "約₩1,530〜₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "3日目", title: "朝の海辺散策＆移動", detail: "オーシャンビューカフェで過ごしたあとバスターミナルから移動。", transit: "束草市内バス（7・7-1） → 市外/高速バスターミナル", oneWayFare: "カード約₩1,530", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -962,10 +962,10 @@ const travelData = {
           summary: "城山日出峰、オルムや海辺カフェ、ハルラボン、黒豚BBQを楽しむ4日間。",
           image: "./images/city-jeju.png",
           days: [
-            { day: "1日目", title: "済州到着＆海辺ウォーク", detail: "済州空港到着 → 海岸沿いのカフェと散策。", transit: "済州市内バス（200番台・300番台）または空港リムジン（600・800）", oneWayFare: "約₩1,150〜₩5,500", image: "./images/city-jeju.png" },
-            { day: "2日目", title: "城山日出峰＆東部エリア", detail: "城山日出峰の散策 → 渉地可支など東部海岸。", transit: "済州幹線・急行バス（111・210番台 城山方面）", oneWayFare: "約₩1,150〜₩3,000", image: "./images/city-jeju.png" },
-            { day: "3日目", title: "オルム／茶畑＆西部サンセット", detail: "オルムやオソルロック茶畑 → 西部エリアで夕日と黒豚ディナー。", transit: "済州バス（150番台・250番台）または空港バス600番", oneWayFare: "約₩1,150〜₩4,500", image: "./images/tip-food.png" },
-            { day: "4日目", title: "東門市場＆済州空港へ", detail: "東門市場でお土産や柑橘スイーツを購入 → 済州空港へ。", transit: "東門市場周辺の済州市内バス → 済州国際空港", oneWayFare: "カード約₩1,150（現金₩1,200）", image: "./images/city-jeju.png" }
+            { day: "1日目", title: "済州到着＆海辺ウォーク", detail: "済州空港到着 → 海岸沿いのカフェと散策。", transit: "済州市内バス（200番台・300番台）または空港リムジン（600・800）", oneWayFare: "約₩1,150〜₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "2日目", title: "城山日出峰＆東部エリア", detail: "城山日出峰の散策 → 渉地可支など東部海岸。", transit: "済州幹線・急行バス（111・210番台 城山方面）", oneWayFare: "約₩1,150〜₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "3日目", title: "オルム／茶畑＆西部サンセット", detail: "オルムやオソルロック茶畑 → 西部エリアで夕日と黒豚ディナー。", transit: "済州バス（150番台・250番台）または空港バス600番", oneWayFare: "約₩1,150〜₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "4日目", title: "東門市場＆済州空港へ", detail: "東門市場でお土産や柑橘スイーツを購入 → 済州空港へ。", transit: "東門市場周辺の済州市内バス → 済州国際空港", oneWayFare: "カード約₩1,150（現金₩1,200）", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -975,8 +975,8 @@ const travelData = {
           summary: "空港近くで移動しやすいチャイナタウン、松島セントラルパーク、月尾島コース。",
           image: "./images/city-incheon.png",
           days: [
-            { day: "1日目", title: "仁川チャイナタウン＆松島セントラルパーク", detail: "チャイナタウンや松月洞童話村 → 夜は松島セントラルパークを散策。", transit: "地下鉄1号線（仁川駅）＋仁川地下鉄1号線（セントラルパーク駅）またはバス", oneWayFare: "約₩1,400〜₩1,650", image: "./images/city-incheon.png" },
-            { day: "2日目", title: "海辺エリア＆仁川空港へ", detail: "海辺で過ごしたあと仁川国際空港へスムーズに移動。", transit: "仁川市内バス（2・15・45）＋AREXまたは空港バス", oneWayFare: "約₩1,500〜₩4,500", image: "./images/tip-arex.png" }
+            { day: "1日目", title: "仁川チャイナタウン＆松島セントラルパーク", detail: "チャイナタウンや松月洞童話村 → 夜は松島セントラルパークを散策。", transit: "地下鉄1号線（仁川駅）＋仁川地下鉄1号線（セントラルパーク駅）またはバス", oneWayFare: "約₩1,400〜₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "2日目", title: "海辺エリア＆仁川空港へ", detail: "海辺で過ごしたあと仁川国際空港へスムーズに移動。", transit: "仁川市内バス（2・15・45）＋AREXまたは空港バス", oneWayFare: "約₩1,500〜₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -986,9 +986,9 @@ const travelData = {
           summary: "全州韓屋村、慶基殿、南部市場、そして豊かな郷土料理を味わう旅。",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "1日目", title: "全州韓屋村＆全州ビビンバ", detail: "全州韓屋村の街並みを散策 → 全州ビビンバと郷土料理を堪能。", transit: "全州駅から119番またはバスターミナルから79番市内バス → 韓屋村方面", oneWayFare: "交通カード約₩1,650（現金₩1,700）", image: "./images/city-jeolla.png" },
-            { day: "2日目", title: "慶基殿・梧木台＆南部市場", detail: "慶基殿や殿洞聖堂 → 梧木台から眺望 → 南部市場の屋台や青年モール。", transit: "全州市内バス（79・119・508など）またはタクシー", oneWayFare: "バス 約₩1,650 / タクシー 約₩7,000〜₩8,000", image: "./images/tip-food.png" },
-            { day: "3日目", title: "伝統茶＆帰路", detail: "韓屋カフェでお茶を楽しんだあと駅・ターミナルへ。", transit: "全州市内バス（79・119） → 全州駅／バスターミナル", oneWayFare: "カード約₩1,650", image: "./images/city-jeolla.png" }
+            { day: "1日目", title: "全州韓屋村＆全州ビビンバ", detail: "全州韓屋村の街並みを散策 → 全州ビビンバと郷土料理を堪能。", transit: "全州駅から119番またはバスターミナルから79番市内バス → 韓屋村方面", oneWayFare: "交通カード約₩1,650（現金₩1,700）", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "2日目", title: "慶基殿・梧木台＆南部市場", detail: "慶基殿や殿洞聖堂 → 梧木台から眺望 → 南部市場の屋台や青年モール。", transit: "全州市内バス（79・119・508など）またはタクシー", oneWayFare: "バス 約₩1,650 / タクシー 約₩7,000〜₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "3日目", title: "伝統茶＆帰路", detail: "韓屋カフェでお茶を楽しんだあと駅・ターミナルへ。", transit: "全州市内バス（79・119） → 全州駅／バスターミナル", oneWayFare: "カード約₩1,650", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -998,8 +998,8 @@ const travelData = {
           summary: "有名ベーカリー「聖心堂（ソンシムダン）」、中央市場のカルグクス、大清湖／エキスポ周辺。",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "1日目", title: "聖心堂パン巡り＆中央市場", detail: "大田の名店「聖心堂」へ → 中央市場周辺でカルグクスや豆腐ドゥルチギ。", transit: "大田地下鉄1号線（中央路駅・大田駅）または市内バス", oneWayFare: "約₩1,400〜₩1,550", image: "./images/city-daejeon.png" },
-            { day: "2日目", title: "公園／大清湖散策＆出発", detail: "市内公園や大清湖周辺でゆったり過ごしたあと大田駅・複合ターミナルへ。", transit: "大田市内バス（101・311・606など）＋大田地下鉄1号線", oneWayFare: "約₩1,400〜₩1,550", image: "./images/tip-map.png" }
+            { day: "1日目", title: "聖心堂パン巡り＆中央市場", detail: "大田の名店「聖心堂」へ → 中央市場周辺でカルグクスや豆腐ドゥルチギ。", transit: "大田地下鉄1号線（中央路駅・大田駅）または市内バス", oneWayFare: "約₩1,400〜₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "2日目", title: "公園／大清湖散策＆出発", detail: "市内公園や大清湖周辺でゆったり過ごしたあと大田駅・複合ターミナルへ。", transit: "大田市内バス（101・311・606など）＋大田地下鉄1号線", oneWayFare: "約₩1,400〜₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
@@ -1274,10 +1274,10 @@ const travelData = {
           summary: "พระราชวังเคียงบก หมู่บ้านฮันอกบุกชอน แม่น้ำฮัน/นัมซาน ฮงแด และสตรีทฟู้ดมยองดง",
           image: "./images/city-seoul.png",
           days: [
-            { day: "วันที่ 1", title: "ถึงเกาหลี รับ T-money และเดินเล่นมยองดง", detail: "ถึงอินชอน → เตรียมซิม/T-money → นั่ง AREX หรือรถบัสเข้าโซล → เดินเล่นหาของกินที่มยองดง", transit: "AREX All-Stop หรือรถบัสลีมูซีน (6001, 6015) + รถไฟใต้ดินสาย 4 สถานีมยองดง", oneWayFare: "AREX+ใต้ดิน ~₩4,750 / รถบัส ~₩17,000", image: "./images/tip-bus.png" },
-            { day: "วันที่ 2", title: "เคียงบกคุง บุกชอน และอินซาดง/อิกซอนดง", detail: "เที่ยวพระราชวังช่วงเช้า → เดินเล่นหมู่บ้านฮันอกบุกชอนและอิกซอนดง → จิบชาและชมงานฝีมือที่อินซาดง", transit: "รถไฟใต้ดินสาย 3 (สถานีเคียงบกคุง / อันกุก) หรือรถเมล์โซล (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-seoul.png" },
-            { day: "วันที่ 3", title: "ฮงแด และแม่น้ำฮันหรือ N Seoul Tower", detail: "เดินคาเฟ่และร้านเก๋ๆ ที่ฮงแด → ชมวิวพระอาทิตย์ตกริมแม่น้ำฮันหรือ N Seoul Tower", transit: "รถไฟใต้ดินสาย 2 (ฮงแด) + สาย 4 (มยองดง) หรือรถเมล์ขึ้นนัมซาน (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/tip-map.png" },
-            { day: "วันที่ 4", title: "ซองซูดง และเดินทางกลับสนามบิน", detail: "เดินเล่นคาเฟ่และร้านค้าที่ซองซูดง → เดินทางไปสนามบินอินชอน", transit: "รถไฟใต้ดินสาย 2 (สถานีซองซู) → AREX หรือรถบัสลีมูซีนไปสนามบินอินชอน", oneWayFare: "~₩4,750–₩17,000", image: "./images/tip-arex.png" }
+            { day: "วันที่ 1", title: "ถึงเกาหลี รับ T-money และเดินเล่นมยองดง", detail: "ถึงอินชอน → เตรียมซิม/T-money → นั่ง AREX หรือรถบัสเข้าโซล → เดินเล่นหาของกินที่มยองดง", transit: "AREX All-Stop หรือรถบัสลีมูซีน (6001, 6015) + รถไฟใต้ดินสาย 4 สถานีมยองดง", oneWayFare: "AREX+ใต้ดิน ~₩4,750 / รถบัส ~₩17,000", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "วันที่ 2", title: "เคียงบกคุง บุกชอน และอินซาดง/อิกซอนดง", detail: "เที่ยวพระราชวังช่วงเช้า → เดินเล่นหมู่บ้านฮันอกบุกชอนและอิกซอนดง → จิบชาและชมงานฝีมือที่อินซาดง", transit: "รถไฟใต้ดินสาย 3 (สถานีเคียงบกคุง / อันกุก) หรือรถเมล์โซล (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "วันที่ 3", title: "ฮงแด และแม่น้ำฮันหรือ N Seoul Tower", detail: "เดินคาเฟ่และร้านเก๋ๆ ที่ฮงแด → ชมวิวพระอาทิตย์ตกริมแม่น้ำฮันหรือ N Seoul Tower", transit: "รถไฟใต้ดินสาย 2 (ฮงแด) + สาย 4 (มยองดง) หรือรถเมล์ขึ้นนัมซาน (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "วันที่ 4", title: "ซองซูดง และเดินทางกลับสนามบิน", detail: "เดินเล่นคาเฟ่และร้านค้าที่ซองซูดง → เดินทางไปสนามบินอินชอน", transit: "รถไฟใต้ดินสาย 2 (สถานีซองซู) → AREX หรือรถบัสลีมูซีนไปสนามบินอินชอน", oneWayFare: "~₩4,750–₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -1287,9 +1287,9 @@ const travelData = {
           summary: "รถไฟเลียบชายฝั่งแฮอึนแด หมู่บ้านวัฒนธรรมคัมชอน อาหารทะเลจากัลชี และควังอัลลี",
           image: "./images/city-busan.png",
           days: [
-            { day: "วันที่ 1", title: "เดินทางถึงปูซาน & แฮอึนแด / Blue Line", detail: "นั่ง KTX หรือบินมาปูซาน → เที่ยวโซนแฮอึนแดและรถไฟเลียบชายฝั่งมิโพ–ชองซาโพ", transit: "KTX (สถานีโซล→สถานีปูซาน) + รถไฟใต้ดินปูซานสาย 2 (สถานีแฮอึนแด) หรือรถเมล์ 1003", oneWayFare: "KTX ~₩54,400 / รถไฟใต้ดิน·รถเมล์ในเมือง ~₩1,500–₩2,100", image: "./images/city-busan.png" },
-            { day: "วันที่ 2", title: "หมู่บ้านคัมชอน & ตลาดจากัลชี / BIFF", detail: "เดินถ่ายรูปตรอกสีสันสดใสที่หมู่บ้านคัมชอน → กินอาหารทะเลที่จากัลชีและย่านนัมโพดง", transit: "รถไฟใต้ดินปูซานสาย 1 (สถานีจากัลชี) + รถเมล์เล็กท้องถิ่น", oneWayFare: "~₩1,500–₩1,600", image: "./images/tip-food.png" },
-            { day: "วันที่ 3", title: "วิวสะพานควังอัลลี & เดินทางกลับ", detail: "นั่งคาเฟ่วิวทะเลที่หาดควังอัลลี → เดินทางต่อที่สถานีปูซานหรือสนามบินกิมแฮ", transit: "รถไฟใต้ดินปูซานสาย 2 (สถานีกวังอัน) หรือรถไฟฟ้ารางเบาปูซาน–กิมแฮ", oneWayFare: "~₩1,500–₩2,100", image: "./images/city-busan.png" }
+            { day: "วันที่ 1", title: "เดินทางถึงปูซาน & แฮอึนแด / Blue Line", detail: "นั่ง KTX หรือบินมาปูซาน → เที่ยวโซนแฮอึนแดและรถไฟเลียบชายฝั่งมิโพ–ชองซาโพ", transit: "KTX (สถานีโซล→สถานีปูซาน) + รถไฟใต้ดินปูซานสาย 2 (สถานีแฮอึนแด) หรือรถเมล์ 1003", oneWayFare: "KTX ~₩54,400 / รถไฟใต้ดิน·รถเมล์ในเมือง ~₩1,500–₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "วันที่ 2", title: "หมู่บ้านคัมชอน & ตลาดจากัลชี / BIFF", detail: "เดินถ่ายรูปตรอกสีสันสดใสที่หมู่บ้านคัมชอน → กินอาหารทะเลที่จากัลชีและย่านนัมโพดง", transit: "รถไฟใต้ดินปูซานสาย 1 (สถานีจากัลชี) + รถเมล์เล็กท้องถิ่น", oneWayFare: "~₩1,500–₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "วันที่ 3", title: "วิวสะพานควังอัลลี & เดินทางกลับ", detail: "นั่งคาเฟ่วิวทะเลที่หาดควังอัลลี → เดินทางต่อที่สถานีปูซานหรือสนามบินกิมแฮ", transit: "รถไฟใต้ดินปูซานสาย 2 (สถานีกวังอัน) หรือรถไฟฟ้ารางเบาปูซาน–กิมแฮ", oneWayFare: "~₩1,500–₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -1299,9 +1299,9 @@ const travelData = {
           summary: "ชายหาดทะเลตะวันออก ตลาดกลางซกโช อุทยานซอรัคซาน และเส้นทางเลียบชายฝั่ง",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "วันที่ 1", title: "หาดซกโช ยองกึมจอง และตลาดกลางซกโช", detail: "เดินเล่นรับลมทะเลที่หาดซกโช → ชมวิวที่ยองกึมจอง → ชิมไก่ทอดและซุนแดปลาหมึกที่ตลาดกลางซกโช", transit: "รถบัสระหว่างเมืองไปซกโช + รถเมล์ซกโช (7, 7-1, 9, 9-1)", oneWayFare: "รถเมล์ซกโช บัตร ~₩1,530 (เงินสด ₩1,700)", image: "./images/city-gangwon.png" },
-            { day: "วันที่ 2", title: "อุทยานซอรัคซาน & ชายฝั่งทะเลตะวันออก", detail: "เดินชมธรรมชาติหรือขึ้นกระเช้าที่ซอรัคซาน → นั่งรถเลียบชายฝั่งทะเลตะวันออก", transit: "รถเมล์ซกโช (สาย 7 หรือ 7-1 ไปทางซอรัคซาน / ชายฝั่ง)", oneWayFare: "~₩1,530–₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "วันที่ 3", title: "เดินเล่นริมทะเลตอนเช้า & เดินทางกลับ", detail: "แวะคาเฟ่วิวทะเลช่วงเช้า → เดินทางกลับจากสถานีขนส่ง", transit: "รถเมล์ซกโช (สาย 7, 7-1) → สถานีขนส่งซกโช", oneWayFare: "บัตร ~₩1,530", image: "./images/city-gangwon.png" }
+            { day: "วันที่ 1", title: "หาดซกโช ยองกึมจอง และตลาดกลางซกโช", detail: "เดินเล่นรับลมทะเลที่หาดซกโช → ชมวิวที่ยองกึมจอง → ชิมไก่ทอดและซุนแดปลาหมึกที่ตลาดกลางซกโช", transit: "รถบัสระหว่างเมืองไปซกโช + รถเมล์ซกโช (7, 7-1, 9, 9-1)", oneWayFare: "รถเมล์ซกโช บัตร ~₩1,530 (เงินสด ₩1,700)", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "วันที่ 2", title: "อุทยานซอรัคซาน & ชายฝั่งทะเลตะวันออก", detail: "เดินชมธรรมชาติหรือขึ้นกระเช้าที่ซอรัคซาน → นั่งรถเลียบชายฝั่งทะเลตะวันออก", transit: "รถเมล์ซกโช (สาย 7 หรือ 7-1 ไปทางซอรัคซาน / ชายฝั่ง)", oneWayFare: "~₩1,530–₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "วันที่ 3", title: "เดินเล่นริมทะเลตอนเช้า & เดินทางกลับ", detail: "แวะคาเฟ่วิวทะเลช่วงเช้า → เดินทางกลับจากสถานีขนส่ง", transit: "รถเมล์ซกโช (สาย 7, 7-1) → สถานีขนส่งซกโช", oneWayFare: "บัตร ~₩1,530", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -1311,10 +1311,10 @@ const travelData = {
           summary: "ซองซานอิลชุลบลุง โอรึม คาเฟ่ริมทะเล ขนมส้มฮัลลาบง และหมูดำย่าง",
           image: "./images/city-jeju.png",
           days: [
-            { day: "วันที่ 1", title: "ถึงเชจู & เดินเล่นริมทะเล", detail: "บินถึงสนามบินเชจู → เดินเล่นริมทะเลและนั่งคาเฟ่", transit: "รถเมล์เชจู (สาย 200 / 300) หรือรถบัสสนามบิน (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/city-jeju.png" },
-            { day: "วันที่ 2", title: "ซองซานอิลชุลบลุง & เชจูฝั่งตะวันออก", detail: "เดินขึ้นซองซานอิลชุลบลุง → เที่ยวซอบจีโคจีและชายฝั่งตะวันออก", transit: "รถเมล์สายหลัก/ด่วนเชจู (111, สาย 210 ไปซองซาน)", oneWayFare: "~₩1,150–₩3,000", image: "./images/city-jeju.png" },
-            { day: "วันที่ 3", title: "โอรึม/ไร่ชา & เชจูฝั่งตะวันตก", detail: "เดินโอรึมหรือไร่ชาโอซุลลอก → ชมพระอาทิตย์ตกฝั่งตะวันตกและกินหมูดำ", transit: "รถเมล์เชจู (สาย 150 / 250) หรือรถบัสสนามบิน 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/tip-food.png" },
-            { day: "วันที่ 4", title: "ตลาดดงมุน & บินกลับ", detail: "ซื้อขนมส้มและของฝากที่ตลาดดงมุน → ไปสนามบินเชจู", transit: "รถเมล์เชจูจากตลาดดงมุน → สนามบินนานาชาติเชจู", oneWayFare: "บัตร ~₩1,150 (เงินสด ₩1,200)", image: "./images/city-jeju.png" }
+            { day: "วันที่ 1", title: "ถึงเชจู & เดินเล่นริมทะเล", detail: "บินถึงสนามบินเชจู → เดินเล่นริมทะเลและนั่งคาเฟ่", transit: "รถเมล์เชจู (สาย 200 / 300) หรือรถบัสสนามบิน (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "วันที่ 2", title: "ซองซานอิลชุลบลุง & เชจูฝั่งตะวันออก", detail: "เดินขึ้นซองซานอิลชุลบลุง → เที่ยวซอบจีโคจีและชายฝั่งตะวันออก", transit: "รถเมล์สายหลัก/ด่วนเชจู (111, สาย 210 ไปซองซาน)", oneWayFare: "~₩1,150–₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "วันที่ 3", title: "โอรึม/ไร่ชา & เชจูฝั่งตะวันตก", detail: "เดินโอรึมหรือไร่ชาโอซุลลอก → ชมพระอาทิตย์ตกฝั่งตะวันตกและกินหมูดำ", transit: "รถเมล์เชจู (สาย 150 / 250) หรือรถบัสสนามบิน 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "วันที่ 4", title: "ตลาดดงมุน & บินกลับ", detail: "ซื้อขนมส้มและของฝากที่ตลาดดงมุน → ไปสนามบินเชจู", transit: "รถเมล์เชจูจากตลาดดงมุน → สนามบินนานาชาติเชจู", oneWayFare: "บัตร ~₩1,150 (เงินสด ₩1,200)", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -1324,8 +1324,8 @@ const travelData = {
           summary: "เดินทางสะดวกใกล้สนามบิน: ไชน่าทาวน์ สวนซงโดเซ็นทรัลพาร์ค และวอลมีโด",
           image: "./images/city-incheon.png",
           days: [
-            { day: "วันที่ 1", title: "ไชน่าทาวน์อินชอน & ซงโดเซ็นทรัลพาร์ค", detail: "เดินเล่นไชน่าทาวน์และหมู่บ้านเทพนิยายซงวอลดง → ชมวิวเย็นที่ซงโดเซ็นทรัลพาร์ค", transit: "รถไฟใต้ดินสาย 1 (สถานีอินชอน) + รถไฟใต้ดินอินชอนสาย 1 (Central Park) หรือรถเมล์", oneWayFare: "~₩1,400–₩1,650", image: "./images/city-incheon.png" },
-            { day: "วันที่ 2", title: "ชายฝั่งทะเล & ไปสนามบินอินชอน", detail: "เดินเล่นริมทะเล → เดินทางต่อไปยังสนามบินนานาชาติอินชอน", transit: "รถเมล์อินชอน (2, 15, 45) + AREX หรือรถบัสสนามบิน", oneWayFare: "~₩1,500–₩4,500", image: "./images/tip-arex.png" }
+            { day: "วันที่ 1", title: "ไชน่าทาวน์อินชอน & ซงโดเซ็นทรัลพาร์ค", detail: "เดินเล่นไชน่าทาวน์และหมู่บ้านเทพนิยายซงวอลดง → ชมวิวเย็นที่ซงโดเซ็นทรัลพาร์ค", transit: "รถไฟใต้ดินสาย 1 (สถานีอินชอน) + รถไฟใต้ดินอินชอนสาย 1 (Central Park) หรือรถเมล์", oneWayFare: "~₩1,400–₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "วันที่ 2", title: "ชายฝั่งทะเล & ไปสนามบินอินชอน", detail: "เดินเล่นริมทะเล → เดินทางต่อไปยังสนามบินนานาชาติอินชอน", transit: "รถเมล์อินชอน (2, 15, 45) + AREX หรือรถบัสสนามบิน", oneWayFare: "~₩1,500–₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -1335,9 +1335,9 @@ const travelData = {
           summary: "โดดเด่นเรื่องอาหารอร่อย หมู่บ้านฮันอกชอนจู คยองกีจอน และตลาดนัมบู",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "วันที่ 1", title: "หมู่บ้านฮันอกชอนจู & บิบิมบับต้นตำรับ", detail: "เดินชมหลังคากระเบื้องโบราณในหมู่บ้านฮันอกชอนจู → ลองชิมบิบิมบับชอนจูและสำรับท้องถิ่น", transit: "รถเมล์ชอนจูจากสถานีชอนจู (สาย 119) หรือสถานีขนส่ง (สาย 79) ไปหมู่บ้านฮันอก", oneWayFare: "บัตร ~₩1,650 (เงินสด ₩1,700)", image: "./images/city-jeolla.png" },
-            { day: "วันที่ 2", title: "คยองกีจอน โอมกแด & ตลาดนัมบู", detail: "ชมคยองกีจอนและโบสถ์ชอนดง → มุมสูงที่โอมกแด → เดินเล่นตลาดนัมบู", transit: "รถเมล์ชอนจู (79, 119, 508) หรือแท็กซี่ในเมือง", oneWayFare: "รถเมล์ ~₩1,650 / แท็กซี่ ~₩7,000–₩8,000", image: "./images/tip-food.png" },
-            { day: "วันที่ 3", title: "โรงน้ำชาและเดินทางกลับ", detail: "จิบชาแบบดั้งเดิม → เดินทางไปสถานีรถไฟหรือสถานีขนส่ง", transit: "รถเมล์ชอนจู (79, 119) → สถานีชอนจู / สถานีขนส่ง", oneWayFare: "บัตร ~₩1,650", image: "./images/city-jeolla.png" }
+            { day: "วันที่ 1", title: "หมู่บ้านฮันอกชอนจู & บิบิมบับต้นตำรับ", detail: "เดินชมหลังคากระเบื้องโบราณในหมู่บ้านฮันอกชอนจู → ลองชิมบิบิมบับชอนจูและสำรับท้องถิ่น", transit: "รถเมล์ชอนจูจากสถานีชอนจู (สาย 119) หรือสถานีขนส่ง (สาย 79) ไปหมู่บ้านฮันอก", oneWayFare: "บัตร ~₩1,650 (เงินสด ₩1,700)", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "วันที่ 2", title: "คยองกีจอน โอมกแด & ตลาดนัมบู", detail: "ชมคยองกีจอนและโบสถ์ชอนดง → มุมสูงที่โอมกแด → เดินเล่นตลาดนัมบู", transit: "รถเมล์ชอนจู (79, 119, 508) หรือแท็กซี่ในเมือง", oneWayFare: "รถเมล์ ~₩1,650 / แท็กซี่ ~₩7,000–₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "วันที่ 3", title: "โรงน้ำชาและเดินทางกลับ", detail: "จิบชาแบบดั้งเดิม → เดินทางไปสถานีรถไฟหรือสถานีขนส่ง", transit: "รถเมล์ชอนจู (79, 119) → สถานีชอนจู / สถานีขนส่ง", oneWayFare: "บัตร ~₩1,650", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -1347,8 +1347,8 @@ const travelData = {
           summary: "ตามรอยร้านเบเกอรี่ชื่อดัง 'ซองซิมดัง' ตลาดกลาง คัลกุกซู และทะเลสาบแทชองโฮ",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "วันที่ 1", title: "สายเบเกอรี่ซองซิมดัง & ตลาดกลางแทจอน", detail: "แวะร้านเบเกอรี่ซองซิมดัง → กินคัลกุกซูและเต้าหู้ผัดซอสใกล้ตลาดกลาง", transit: "รถไฟใต้ดินแทจอนสาย 1 (สถาน Jungangno / Daejeon) หรือรถเมล์แทจอน", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-daejeon.png" },
-            { day: "วันที่ 2", title: "สวนในเมือง/ทะเลสาบแทชองโฮ & เดินทางกลับ", detail: "เดินเล่นพักผ่อนที่สวนหรือทะเลสาบแทชองโฮ → เดินทางกลับที่สถานีแทจอน", transit: "รถเมล์แทจอน (101, 311, 606) และรถไฟใต้ดินสาย 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/tip-map.png" }
+            { day: "วันที่ 1", title: "สายเบเกอรี่ซองซิมดัง & ตลาดกลางแทจอน", detail: "แวะร้านเบเกอรี่ซองซิมดัง → กินคัลกุกซูและเต้าหู้ผัดซอสใกล้ตลาดกลาง", transit: "รถไฟใต้ดินแทจอนสาย 1 (สถาน Jungangno / Daejeon) หรือรถเมล์แทจอน", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "วันที่ 2", title: "สวนในเมือง/ทะเลสาบแทชองโฮ & เดินทางกลับ", detail: "เดินเล่นพักผ่อนที่สวนหรือทะเลสาบแทชองโฮ → เดินทางกลับที่สถานีแทจอน", transit: "รถเมล์แทจอน (101, 311, 606) และรถไฟใต้ดินสาย 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
@@ -1623,10 +1623,10 @@ const travelData = {
           summary: "Palacio Gyeongbokgung, aldea Bukchon, río Han/Namsan, Hongdae y Myeongdong.",
           image: "./images/city-seoul.png",
           days: [
-            { day: "Día 1", title: "Llegada, T-money y Myeongdong", detail: "Llegada a Incheon → eSIM/T-money → AREX o bus a Seúl → comida callejera en Myeongdong.", transit: "AREX All-Stop o bus limousine (6001, 6015) + Metro línea 4 (Myeongdong)", oneWayFare: "AREX+Metro ~₩4,750 / Bus ~₩17,000", image: "./images/tip-bus.png" },
-            { day: "Día 2", title: "Gyeongbokgung, Bukchon e Insadong", detail: "Palacio por la mañana → paseo por Bukchon e Ikseon-dong → té y artesanía en Insadong.", transit: "Metro línea 3 (Gyeongbokgung / Anguk) o buses urbanos (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-seoul.png" },
-            { day: "Día 3", title: "Hongdae y río Han / Namsan", detail: "Cafés y tiendas en Hongdae → atardecer junto al río Han o N Seoul Tower.", transit: "Metro línea 2 (Hongdae) + línea 4 (Myeongdong) o bus Namsan (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/tip-map.png" },
-            { day: "Día 4", title: "Seongsu y regreso al aeropuerto", detail: "Cafés y tiendas en Seongsu-dong → traslado al aeropuerto de Incheon.", transit: "Metro línea 2 (Seongsu) → AREX o bus limousine a Incheon", oneWayFare: "~₩4,750–₩17,000", image: "./images/tip-arex.png" }
+            { day: "Día 1", title: "Llegada, T-money y Myeongdong", detail: "Llegada a Incheon → eSIM/T-money → AREX o bus a Seúl → comida callejera en Myeongdong.", transit: "AREX All-Stop o bus limousine (6001, 6015) + Metro línea 4 (Myeongdong)", oneWayFare: "AREX+Metro ~₩4,750 / Bus ~₩17,000", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "Día 2", title: "Gyeongbokgung, Bukchon e Insadong", detail: "Palacio por la mañana → paseo por Bukchon e Ikseon-dong → té y artesanía en Insadong.", transit: "Metro línea 3 (Gyeongbokgung / Anguk) o buses urbanos (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "Día 3", title: "Hongdae y río Han / Namsan", detail: "Cafés y tiendas en Hongdae → atardecer junto al río Han o N Seoul Tower.", transit: "Metro línea 2 (Hongdae) + línea 4 (Myeongdong) o bus Namsan (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "Día 4", title: "Seongsu y regreso al aeropuerto", detail: "Cafés y tiendas en Seongsu-dong → traslado al aeropuerto de Incheon.", transit: "Metro línea 2 (Seongsu) → AREX o bus limousine a Incheon", oneWayFare: "~₩4,750–₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -1636,9 +1636,9 @@ const travelData = {
           summary: "Tren costero Haeundae Blue Line, aldea Gamcheon, mariscos en Jagalchi y Gwangalli.",
           image: "./images/city-busan.png",
           days: [
-            { day: "Día 1", title: "Llegada y Haeundae / Blue Line", detail: "Tren KTX o vuelo a Busan → zona costera de Haeundae y Mipo/Cheongsapo.", transit: "KTX (Seúl → Busan) + Metro de Busan línea 2 (Haeundae) o bus 1003", oneWayFare: "KTX ~₩54,400 / Metro y bus local ~₩1,500–₩2,100", image: "./images/city-busan.png" },
-            { day: "Día 2", title: "Aldea Gamcheon y mercado Jagalchi", detail: "Calles coloridas de Gamcheon → mariscos y snacks en Jagalchi / BIFF Square.", transit: "Metro de Busan línea 1 (Jagalchi) + buses locales", oneWayFare: "~₩1,500–₩1,600", image: "./images/tip-food.png" },
-            { day: "Día 3", title: "Vista de Gwangalli y salida", detail: "Café frente al mar en Gwangalli → salida desde estación Busan o aeropuerto Gimhae.", transit: "Metro de Busan línea 2 (Gwangan) o tren ligero Busan–Gimhae", oneWayFare: "~₩1,500–₩2,100", image: "./images/city-busan.png" }
+            { day: "Día 1", title: "Llegada y Haeundae / Blue Line", detail: "Tren KTX o vuelo a Busan → zona costera de Haeundae y Mipo/Cheongsapo.", transit: "KTX (Seúl → Busan) + Metro de Busan línea 2 (Haeundae) o bus 1003", oneWayFare: "KTX ~₩54,400 / Metro y bus local ~₩1,500–₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "Día 2", title: "Aldea Gamcheon y mercado Jagalchi", detail: "Calles coloridas de Gamcheon → mariscos y snacks en Jagalchi / BIFF Square.", transit: "Metro de Busan línea 1 (Jagalchi) + buses locales", oneWayFare: "~₩1,500–₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "Día 3", title: "Vista de Gwangalli y salida", detail: "Café frente al mar en Gwangalli → salida desde estación Busan o aeropuerto Gimhae.", transit: "Metro de Busan línea 2 (Gwangan) o tren ligero Busan–Gimhae", oneWayFare: "~₩1,500–₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -1648,9 +1648,9 @@ const travelData = {
           summary: "Playas del mar del Este, mercado central de Sokcho, montaña Seorak y rutas costeras.",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "Día 1", title: "Playa de Sokcho, Yeonggeumjeong y mercado", detail: "Brisa marina en Sokcho → vistas en Yeonggeumjeong → pollo frito y sundae de calamar en el mercado.", transit: "Bus interurbano a Sokcho + buses urbanos de Sokcho (7, 7-1, 9, 9-1)", oneWayFare: "Bus urbano ~₩1,530 (tarjeta) / ~₩1,700 (efectivo)", image: "./images/city-gangwon.png" },
-            { day: "Día 2", title: "Parque nacional Seoraksan y costa este", detail: "Senderos o teleférico en Seoraksan → recorrido por la costa este.", transit: "Buses urbanos de Sokcho (líneas 7 o 7-1)", oneWayFare: "~₩1,530–₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "Día 3", title: "Mañana junto al mar y regreso", detail: "Paseo matutino junto al mar → regreso desde la terminal de autobuses.", transit: "Buses urbanos de Sokcho (7, 7-1) → Terminal de autobuses", oneWayFare: "Tarjeta ~₩1,530", image: "./images/city-gangwon.png" }
+            { day: "Día 1", title: "Playa de Sokcho, Yeonggeumjeong y mercado", detail: "Brisa marina en Sokcho → vistas en Yeonggeumjeong → pollo frito y sundae de calamar en el mercado.", transit: "Bus interurbano a Sokcho + buses urbanos de Sokcho (7, 7-1, 9, 9-1)", oneWayFare: "Bus urbano ~₩1,530 (tarjeta) / ~₩1,700 (efectivo)", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "Día 2", title: "Parque nacional Seoraksan y costa este", detail: "Senderos o teleférico en Seoraksan → recorrido por la costa este.", transit: "Buses urbanos de Sokcho (líneas 7 o 7-1)", oneWayFare: "~₩1,530–₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "Día 3", title: "Mañana junto al mar y regreso", detail: "Paseo matutino junto al mar → regreso desde la terminal de autobuses.", transit: "Buses urbanos de Sokcho (7, 7-1) → Terminal de autobuses", oneWayFare: "Tarjeta ~₩1,530", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -1660,10 +1660,10 @@ const travelData = {
           summary: "Seongsan Ilchulbong, colinas oreum, cafés costeros, hallabong y cerdo negro.",
           image: "./images/city-jeju.png",
           days: [
-            { day: "Día 1", title: "Llegada a Jeju y paseo costero", detail: "Vuelo a Jeju → cafeterías y paseo junto al mar.", transit: "Buses de Jeju (series 200 / 300) o bus del aeropuerto (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/city-jeju.png" },
-            { day: "Día 2", title: "Seongsan Ilchulbong y este de Jeju", detail: "Ascenso a Seongsan Ilchulbong → Seopjikoji y costa oriental.", transit: "Buses troncales/exprés de Jeju (111, serie 210 hacia Seongsan)", oneWayFare: "~₩1,150–₩3,000", image: "./images/city-jeju.png" },
-            { day: "Día 3", title: "Oreum/campos de té y oeste de Jeju", detail: "Paseo por oreum o Osulloc → atardecer al oeste y BBQ de cerdo negro.", transit: "Buses de Jeju (series 150 / 250) o bus 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/tip-food.png" },
-            { day: "Día 4", title: "Mercado Dongmun y vuelo de salida", detail: "Cítricos y recuerdos en el mercado Dongmun → aeropuerto de Jeju.", transit: "Bus urbano de Jeju desde mercado Dongmun → aeropuerto de Jeju", oneWayFare: "Tarjeta ~₩1,150 (efectivo ₩1,200)", image: "./images/city-jeju.png" }
+            { day: "Día 1", title: "Llegada a Jeju y paseo costero", detail: "Vuelo a Jeju → cafeterías y paseo junto al mar.", transit: "Buses de Jeju (series 200 / 300) o bus del aeropuerto (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "Día 2", title: "Seongsan Ilchulbong y este de Jeju", detail: "Ascenso a Seongsan Ilchulbong → Seopjikoji y costa oriental.", transit: "Buses troncales/exprés de Jeju (111, serie 210 hacia Seongsan)", oneWayFare: "~₩1,150–₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "Día 3", title: "Oreum/campos de té y oeste de Jeju", detail: "Paseo por oreum o Osulloc → atardecer al oeste y BBQ de cerdo negro.", transit: "Buses de Jeju (series 150 / 250) o bus 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "Día 4", title: "Mercado Dongmun y vuelo de salida", detail: "Cítricos y recuerdos en el mercado Dongmun → aeropuerto de Jeju.", transit: "Bus urbano de Jeju desde mercado Dongmun → aeropuerto de Jeju", oneWayFare: "Tarjeta ~₩1,150 (efectivo ₩1,200)", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -1673,8 +1673,8 @@ const travelData = {
           summary: "Cerca del aeropuerto: Chinatown, parque central de Songdo y zona costera.",
           image: "./images/city-incheon.png",
           days: [
-            { day: "Día 1", title: "Chinatown de Incheon y Songdo Central Park", detail: "Chinatown y aldea Songwol-dong → paseo nocturno en Songdo Central Park.", transit: "Metro línea 1 (Incheon) + Metro de Incheon línea 1 (Central Park) o bus", oneWayFare: "~₩1,400–₩1,650", image: "./images/city-incheon.png" },
-            { day: "Día 2", title: "Costa y traslado a Incheon", detail: "Paseo junto al mar → traslado al aeropuerto internacional de Incheon.", transit: "Buses de Incheon (2, 15, 45) + AREX o bus al aeropuerto", oneWayFare: "~₩1,500–₩4,500", image: "./images/tip-arex.png" }
+            { day: "Día 1", title: "Chinatown de Incheon y Songdo Central Park", detail: "Chinatown y aldea Songwol-dong → paseo nocturno en Songdo Central Park.", transit: "Metro línea 1 (Incheon) + Metro de Incheon línea 1 (Central Park) o bus", oneWayFare: "~₩1,400–₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "Día 2", title: "Costa y traslado a Incheon", detail: "Paseo junto al mar → traslado al aeropuerto internacional de Incheon.", transit: "Buses de Incheon (2, 15, 45) + AREX o bus al aeropuerto", oneWayFare: "~₩1,500–₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -1684,9 +1684,9 @@ const travelData = {
           summary: "Tradición gastronómica, aldea hanok de Jeonju, Gyeonggijeon y mercado Nambu.",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "Día 1", title: "Aldea hanok de Jeonju y bibimbap", detail: "Recorrido por la aldea hanok de Jeonju → bibimbap tradicional y platos locales.", transit: "Bus de Jeonju desde estación Jeonju (119) o terminal (79) a la aldea hanok", oneWayFare: "Tarjeta ~₩1,650 (efectivo ₩1,700)", image: "./images/city-jeolla.png" },
-            { day: "Día 2", title: "Gyeonggijeon, Omokdae y mercado Nambu", detail: "Gyeonggijeon y catedral Jeondong → mirador Omokdae → mercado nocturno Nambu.", transit: "Buses de Jeonju (79, 119, 508) o taxi local", oneWayFare: "Bus ~₩1,650 / Taxi ~₩7,000–₩8,000", image: "./images/tip-food.png" },
-            { day: "Día 3", title: "Casa de té y regreso", detail: "Té tradicional → traslado a la estación o terminal.", transit: "Buses de Jeonju (79, 119) → estación o terminal", oneWayFare: "Tarjeta ~₩1,650", image: "./images/city-jeolla.png" }
+            { day: "Día 1", title: "Aldea hanok de Jeonju y bibimbap", detail: "Recorrido por la aldea hanok de Jeonju → bibimbap tradicional y platos locales.", transit: "Bus de Jeonju desde estación Jeonju (119) o terminal (79) a la aldea hanok", oneWayFare: "Tarjeta ~₩1,650 (efectivo ₩1,700)", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "Día 2", title: "Gyeonggijeon, Omokdae y mercado Nambu", detail: "Gyeonggijeon y catedral Jeondong → mirador Omokdae → mercado nocturno Nambu.", transit: "Buses de Jeonju (79, 119, 508) o taxi local", oneWayFare: "Bus ~₩1,650 / Taxi ~₩7,000–₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "Día 3", title: "Casa de té y regreso", detail: "Té tradicional → traslado a la estación o terminal.", transit: "Buses de Jeonju (79, 119) → estación o terminal", oneWayFare: "Tarjeta ~₩1,650", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -1696,8 +1696,8 @@ const travelData = {
           summary: "Famosa panadería Sungsimdang, mercado central, kalguksu y lago Daecheongho.",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "Día 1", title: "Ruta de panadería Sungsimdang y mercado central", detail: "Visita a Sungsimdang → kalguksu y tofu duruchigi cerca del mercado central.", transit: "Metro de Daejeon línea 1 (Jungangno / Daejeon) o buses urbanos", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-daejeon.png" },
-            { day: "Día 2", title: "Parques / Daecheongho y salida", detail: "Paseo en parque urbano o Daecheongho → salida desde estación Daejeon.", transit: "Buses de Daejeon (101, 311, 606) y metro línea 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/tip-map.png" }
+            { day: "Día 1", title: "Ruta de panadería Sungsimdang y mercado central", detail: "Visita a Sungsimdang → kalguksu y tofu duruchigi cerca del mercado central.", transit: "Metro de Daejeon línea 1 (Jungangno / Daejeon) o buses urbanos", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "Día 2", title: "Parques / Daecheongho y salida", detail: "Paseo en parque urbano o Daecheongho → salida desde estación Daejeon.", transit: "Buses de Daejeon (101, 311, 606) y metro línea 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
@@ -1972,10 +1972,10 @@ const travelData = {
           summary: "قصر غيونغبوك، قرية بوكشون التراثية، نهر الهان/نامسان، هونغداي وميونغدونغ.",
           image: "./images/city-seoul.png",
           days: [
-            { day: "اليوم 1", title: "الوصول وبطاقة T-money وميونغدونغ", detail: "الوصول إلى إنتشون ← شريحة/T-money ← قطار AREX أو حافلة إلى سيول ← جولة في ميونغدونغ.", transit: "قطار AREX العادي أو حافلة ليموزين (6001, 6015) + مترو خط 4 (ميونغدونغ)", oneWayFare: "AREX+مترو ~₩4,750 / حافلة ~₩17,000", image: "./images/tip-bus.png" },
-            { day: "اليوم 2", title: "غيونغبوك وبوكشون وإنسادونغ", detail: "زيارة القصر صباحاً ← التنزه في بوكشون وإيكسوندونغ ← شاي وحرف في إنسادونغ.", transit: "مترو خط 3 (غيونغبوك / أنغوك) أو حافلات سيول (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-seoul.png" },
-            { day: "اليوم 3", title: "هونغداي ونهر الهان أو برج نامسان", detail: "مقاهي ومتاجر في هونغداي ← الغروب قرب نهر الهان أو برج N سيول.", transit: "مترو خط 2 (هونغداي) + خط 4 (ميونغدونغ) أو حافلة نامسان (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/tip-map.png" },
-            { day: "اليوم 4", title: "سونغسو والمغادرة إلى المطار", detail: "مقاهي ومتاجر في سونغسودونغ ← التوجه إلى مطار إنتشون.", transit: "مترو خط 2 (سونغسو) ← AREX أو حافلة المطار إلى إنتشون", oneWayFare: "~₩4,750–₩17,000", image: "./images/tip-arex.png" }
+            { day: "اليوم 1", title: "الوصول وبطاقة T-money وميونغدونغ", detail: "الوصول إلى إنتشون ← شريحة/T-money ← قطار AREX أو حافلة إلى سيول ← جولة في ميونغدونغ.", transit: "قطار AREX العادي أو حافلة ليموزين (6001, 6015) + مترو خط 4 (ميونغدونغ)", oneWayFare: "AREX+مترو ~₩4,750 / حافلة ~₩17,000", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "اليوم 2", title: "غيونغبوك وبوكشون وإنسادونغ", detail: "زيارة القصر صباحاً ← التنزه في بوكشون وإيكسوندونغ ← شاي وحرف في إنسادونغ.", transit: "مترو خط 3 (غيونغبوك / أنغوك) أو حافلات سيول (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "اليوم 3", title: "هونغداي ونهر الهان أو برج نامسان", detail: "مقاهي ومتاجر في هونغداي ← الغروب قرب نهر الهان أو برج N سيول.", transit: "مترو خط 2 (هونغداي) + خط 4 (ميونغدونغ) أو حافلة نامسان (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "اليوم 4", title: "سونغسو والمغادرة إلى المطار", detail: "مقاهي ومتاجر في سونغسودونغ ← التوجه إلى مطار إنتشون.", transit: "مترو خط 2 (سونغسو) ← AREX أو حافلة المطار إلى إنتشون", oneWayFare: "~₩4,750–₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -1985,9 +1985,9 @@ const travelData = {
           summary: "قطار هايونداي الساحلي، قرية غامشيون، مأكولات جاغالتشي البحرية وغوانغالي.",
           image: "./images/city-busan.png",
           days: [
-            { day: "اليوم 1", title: "الوصول وهايونداي / Blue Line", detail: "الوصول عبر KTX أو الطيران ← التوجه إلى هايونداي ومسار الساحل.", transit: "KTX (سيول ← بوسان) + مترو بوسان خط 2 (هايونداي) أو حافلة 1003", oneWayFare: "KTX ~₩54,400 / مترو وحافلة محلية ~₩1,500–₩2,100", image: "./images/city-busan.png" },
-            { day: "اليوم 2", title: "قرية غامشيون وسوق جاغالتشي", detail: "أزقة غامشيون الملونة ← مأكولات بحرية ووجبات في جاغالتشي وساحة BIFF.", transit: "مترو بوسان خط 1 (جاغالتشي) + حافلات محلية", oneWayFare: "~₩1,500–₩1,600", image: "./images/tip-food.png" },
-            { day: "اليوم 3", title: "إطلالة غوانغالي والمغادرة", detail: "مقهى بحري على شاطئ غوانغالي ← المغادرة من محطة بوسان أو مطار غيمهاي.", transit: "مترو بوسان خط 2 (غوانغان) أو قطار بوسان–غيمهاي الخفيف", oneWayFare: "~₩1,500–₩2,100", image: "./images/city-busan.png" }
+            { day: "اليوم 1", title: "الوصول وهايونداي / Blue Line", detail: "الوصول عبر KTX أو الطيران ← التوجه إلى هايونداي ومسار الساحل.", transit: "KTX (سيول ← بوسان) + مترو بوسان خط 2 (هايونداي) أو حافلة 1003", oneWayFare: "KTX ~₩54,400 / مترو وحافلة محلية ~₩1,500–₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "اليوم 2", title: "قرية غامشيون وسوق جاغالتشي", detail: "أزقة غامشيون الملونة ← مأكولات بحرية ووجبات في جاغالتشي وساحة BIFF.", transit: "مترو بوسان خط 1 (جاغالتشي) + حافلات محلية", oneWayFare: "~₩1,500–₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "اليوم 3", title: "إطلالة غوانغالي والمغادرة", detail: "مقهى بحري على شاطئ غوانغالي ← المغادرة من محطة بوسان أو مطار غيمهاي.", transit: "مترو بوسان خط 2 (غوانغان) أو قطار بوسان–غيمهاي الخفيف", oneWayFare: "~₩1,500–₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -1997,9 +1997,9 @@ const travelData = {
           summary: "شواطئ البحر الشرقي، سوق سوكشو المركزي، جبال سوراكسان ومسارات الساحل.",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "اليوم 1", title: "شاطئ سوكشو ويونغغومجونغ والسوق", detail: "نسمات البحر في شاطئ سوكشو ← إطلالة يونغغومجونغ ← مأكولات السوق المركزي.", transit: "حافلة بين المدن إلى سوكشو + حافلات سوكشو (7, 7-1, 9, 9-1)", oneWayFare: "حافلة المدينة ~₩1,530 (بطاقة) / ~₩1,700 (نقداً)", image: "./images/city-gangwon.png" },
-            { day: "اليوم 2", title: "سوراكسان والساحل الشرقي", detail: "مسارات أو تلفريك سوراكسان ← التنقل على طول الساحل الشرقي.", transit: "حافلات سوكشو (رقم 7 أو 7-1)", oneWayFare: "~₩1,530–₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "اليوم 3", title: "صباح بحري والعودة", detail: "جولة صباحية قرب البحر ← المغادرة من محطة الحافلات.", transit: "حافلات سوكشو (7, 7-1) ← محطة الحافلات", oneWayFare: "بطاقة ~₩1,530", image: "./images/city-gangwon.png" }
+            { day: "اليوم 1", title: "شاطئ سوكشو ويونغغومجونغ والسوق", detail: "نسمات البحر في شاطئ سوكشو ← إطلالة يونغغومجونغ ← مأكولات السوق المركزي.", transit: "حافلة بين المدن إلى سوكشو + حافلات سوكشو (7, 7-1, 9, 9-1)", oneWayFare: "حافلة المدينة ~₩1,530 (بطاقة) / ~₩1,700 (نقداً)", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "اليوم 2", title: "سوراكسان والساحل الشرقي", detail: "مسارات أو تلفريك سوراكسان ← التنقل على طول الساحل الشرقي.", transit: "حافلات سوكشو (رقم 7 أو 7-1)", oneWayFare: "~₩1,530–₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "اليوم 3", title: "صباح بحري والعودة", detail: "جولة صباحية قرب البحر ← المغادرة من محطة الحافلات.", transit: "حافلات سوكشو (7, 7-1) ← محطة الحافلات", oneWayFare: "بطاقة ~₩1,530", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -2009,10 +2009,10 @@ const travelData = {
           summary: "سونغسان إيلشولبونغ، تلال أوروم والمقاهي الساحلية، حمضيات هالابونغ ولحم الخنزير الأسود.",
           image: "./images/city-jeju.png",
           days: [
-            { day: "اليوم 1", title: "الوصول إلى جيجو ونزهة ساحلية", detail: "الوصول إلى مطار جيجو ← مقهى ونزهة على الساحل.", transit: "حافلات جيجو (سلسلة 200 / 300) أو حافلة المطار (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/city-jeju.png" },
-            { day: "اليوم 2", title: "سونغسان إيلشولبونغ وشرق جيجو", detail: "صعود سونغسان إيلشولبونغ ← سوبجيكوجي والساحل الشرقي.", transit: "حافلات جيجو (111، سلسلة 210 نحو سونغسان)", oneWayFare: "~₩1,150–₩3,000", image: "./images/city-jeju.png" },
-            { day: "اليوم 3", title: "أوروم / حقول الشاي وغرب جيجو", detail: "أوروم أو حقول شاي أوسولوك ← غروب الشمس غرباً ومشويات اللحم.", transit: "حافلات جيجو (سلسلة 150 / 250) أو حافلة 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/tip-food.png" },
-            { day: "اليوم 4", title: "سوق دونغمون والعودة جواً", detail: "حلويات الحمضيات والهدايا من سوق دونغمون ← مطار جيجو.", transit: "حافلة جيجو من سوق دونغمون ← مطار جيجو الدولي", oneWayFare: "بطاقة ~₩1,150 (نقداً ₩1,200)", image: "./images/city-jeju.png" }
+            { day: "اليوم 1", title: "الوصول إلى جيجو ونزهة ساحلية", detail: "الوصول إلى مطار جيجو ← مقهى ونزهة على الساحل.", transit: "حافلات جيجو (سلسلة 200 / 300) أو حافلة المطار (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "اليوم 2", title: "سونغسان إيلشولبونغ وشرق جيجو", detail: "صعود سونغسان إيلشولبونغ ← سوبجيكوجي والساحل الشرقي.", transit: "حافلات جيجو (111، سلسلة 210 نحو سونغسان)", oneWayFare: "~₩1,150–₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "اليوم 3", title: "أوروم / حقول الشاي وغرب جيجو", detail: "أوروم أو حقول شاي أوسولوك ← غروب الشمس غرباً ومشويات اللحم.", transit: "حافلات جيجو (سلسلة 150 / 250) أو حافلة 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "اليوم 4", title: "سوق دونغمون والعودة جواً", detail: "حلويات الحمضيات والهدايا من سوق دونغمون ← مطار جيجو.", transit: "حافلة جيجو من سوق دونغمون ← مطار جيجو الدولي", oneWayFare: "بطاقة ~₩1,150 (نقداً ₩1,200)", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -2022,8 +2022,8 @@ const travelData = {
           summary: "قريب من المطار: الحي الصيني، منتزه سونغدو المركزي والواجهة البحرية.",
           image: "./images/city-incheon.png",
           days: [
-            { day: "اليوم 1", title: "الحي الصيني ومنتزه سونغدو المركزي", detail: "الحي الصيني وقرية سونغوولدونغ ← جولة مسائية في منتزه سونغدو.", transit: "مترو خط 1 (إنتشون) + مترو إنتشون خط 1 (Central Park) أو حافلة", oneWayFare: "~₩1,400–₩1,650", image: "./images/city-incheon.png" },
-            { day: "اليوم 2", title: "الساحل والتوجه إلى مطار إنتشون", detail: "جولة قرب البحر ← انتقال مريح إلى مطار إنتشون الدولي.", transit: "حافلات إنتشون (2, 15, 45) + AREX أو حافلة المطار", oneWayFare: "~₩1,500–₩4,500", image: "./images/tip-arex.png" }
+            { day: "اليوم 1", title: "الحي الصيني ومنتزه سونغدو المركزي", detail: "الحي الصيني وقرية سونغوولدونغ ← جولة مسائية في منتزه سونغدو.", transit: "مترو خط 1 (إنتشون) + مترو إنتشون خط 1 (Central Park) أو حافلة", oneWayFare: "~₩1,400–₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "اليوم 2", title: "الساحل والتوجه إلى مطار إنتشون", detail: "جولة قرب البحر ← انتقال مريح إلى مطار إنتشون الدولي.", transit: "حافلات إنتشون (2, 15, 45) + AREX أو حافلة المطار", oneWayFare: "~₩1,500–₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -2033,9 +2033,9 @@ const travelData = {
           summary: "مشهورة بالمأكولات، قرية جونجو للهانوك، غيونغغيجون وسوق نامبو.",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "اليوم 1", title: "قرية جونجو للهانوك وبيبيمباب", detail: "التنزه بين بيوت الهانوك في جونجو ← تجربة بيبيمباب جونجو والأطباق المحلية.", transit: "حافلة جونجو من محطة جونجو (119) أو المحطة (79) إلى قرية الهانوك", oneWayFare: "بطاقة ~₩1,650 (نقداً ₩1,700)", image: "./images/city-jeolla.png" },
-            { day: "اليوم 2", title: "غيونغغيجون وأوموكداي وسوق نامبو", detail: "غيونغغيجون وكاتدرائية جوندونغ ← إطلالة أوموكداي ← سوق نامبو.", transit: "حافلات جونجو (79, 119, 508) أو تاكسي محلي", oneWayFare: "حافلة ~₩1,650 / تاكسي ~₩7,000–₩8,000", image: "./images/tip-food.png" },
-            { day: "اليوم 3", title: "مقهى شاي تقليدي والعودة", detail: "شاي تقليدي ← الانتقال إلى المحطة.", transit: "حافلات جونجو (79, 119) ← محطة جونجو / المحطة", oneWayFare: "بطاقة ~₩1,650", image: "./images/city-jeolla.png" }
+            { day: "اليوم 1", title: "قرية جونجو للهانوك وبيبيمباب", detail: "التنزه بين بيوت الهانوك في جونجو ← تجربة بيبيمباب جونجو والأطباق المحلية.", transit: "حافلة جونجو من محطة جونجو (119) أو المحطة (79) إلى قرية الهانوك", oneWayFare: "بطاقة ~₩1,650 (نقداً ₩1,700)", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "اليوم 2", title: "غيونغغيجون وأوموكداي وسوق نامبو", detail: "غيونغغيجون وكاتدرائية جوندونغ ← إطلالة أوموكداي ← سوق نامبو.", transit: "حافلات جونجو (79, 119, 508) أو تاكسي محلي", oneWayFare: "حافلة ~₩1,650 / تاكسي ~₩7,000–₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "اليوم 3", title: "مقهى شاي تقليدي والعودة", detail: "شاي تقليدي ← الانتقال إلى المحطة.", transit: "حافلات جونجو (79, 119) ← محطة جونجو / المحطة", oneWayFare: "بطاقة ~₩1,650", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -2045,8 +2045,8 @@ const travelData = {
           summary: "مخبز سونغسيمدان الشهير، السوق المركزي، كالغوكسو وبحيرة دايتشونغهو.",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "اليوم 1", title: "مخبز سونغسيمدان والسوق المركزي", detail: "زيارة مخبز سونغسيمدان ← كالغوكسو وطبق التوفو قرب السوق المركزي.", transit: "مترو دايجون خط 1 (Jungangno / Daejeon) أو حافلات المدينة", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-daejeon.png" },
-            { day: "اليوم 2", title: "الحدائق / دايتشونغهو والمغادرة", detail: "نزهة في حديقة أو بحيرة دايتشونغهو ← المغادرة من محطة دايجون.", transit: "حافلات دايجون (101, 311, 606) ومترو خط 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/tip-map.png" }
+            { day: "اليوم 1", title: "مخبز سونغسيمدان والسوق المركزي", detail: "زيارة مخبز سونغسيمدان ← كالغوكسو وطبق التوفو قرب السوق المركزي.", transit: "مترو دايجون خط 1 (Jungangno / Daejeon) أو حافلات المدينة", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "اليوم 2", title: "الحدائق / دايتشونغهو والمغادرة", detail: "نزهة في حديقة أو بحيرة دايتشونغهو ← المغادرة من محطة دايجون.", transit: "حافلات دايجون (101, 311, 606) ومترو خط 1", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
@@ -2321,10 +2321,10 @@ const travelData = {
           summary: "Дворцы, ханоки Букчона, река Хан / Намсан, Хондэ и уличная еда Мёндона.",
           image: "./images/city-seoul.png",
           days: [
-            { day: "День 1", title: "Прилёт, карта проезда и Мёндон", detail: "Инчхон → связь и T-money → поезд AREX или автобус в Сеул → вечер в Мёндоне.", transit: "Поезд AREX или автобус-лимузин (6001, 6015) + метро (линия 4, ст. Мёндон)", oneWayFare: "AREX+метро ~₩4,750 / автобус ~₩17,000", image: "./images/tip-bus.png" },
-            { day: "День 2", title: "Кёнбоккун, Букчон и Инсадон", detail: "Дворец Кёнбоккун → деревня ханоков Букчон и Иксондон → чайные в Инсадоне.", transit: "Метро (линия 3, ст. Кёнбоккун / Ангук) или городские автобусы (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-seoul.png" },
-            { day: "День 3", title: "Хондэ и река Хан / Намсан", detail: "Хондэ → закат у реки Хан или башня N Seoul Tower.", transit: "Метро (линия 2 Хондэ + линия 4 Мёндон) или автобусы Намсана (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/tip-map.png" },
-            { day: "День 4", title: "Сонсудон и выезд в аэропорт", detail: "Кафе и шоурумы Сонсудона → выезд в аэропорт Инчхон.", transit: "Метро (линия 2, ст. Сонсу) → AREX или автобус в аэропорт Инчхон", oneWayFare: "~₩4,750–₩17,000", image: "./images/tip-arex.png" }
+            { day: "День 1", title: "Прилёт, карта проезда и Мёндон", detail: "Инчхон → связь и T-money → поезд AREX или автобус в Сеул → вечер в Мёндоне.", transit: "Поезд AREX или автобус-лимузин (6001, 6015) + метро (линия 4, ст. Мёндон)", oneWayFare: "AREX+метро ~₩4,750 / автобус ~₩17,000", image: "./images/seoul-day1-myeongdong.gif" },
+            { day: "День 2", title: "Кёнбоккун, Букчон и Инсадон", detail: "Дворец Кёнбоккун → деревня ханоков Букчон и Иксондон → чайные в Инсадоне.", transit: "Метро (линия 3, ст. Кёнбоккун / Ангук) или городские автобусы (109, 171, 272)", oneWayFare: "~₩1,400–₩1,550", image: "./images/seoul-day2-gyeongbokgung.gif" },
+            { day: "День 3", title: "Хондэ и река Хан / Намсан", detail: "Хондэ → закат у реки Хан или башня N Seoul Tower.", transit: "Метро (линия 2 Хондэ + линия 4 Мёндон) или автобусы Намсана (01A/01B)", oneWayFare: "~₩1,550–₩1,650", image: "./images/seoul-day3-namsan-hanriver.gif" },
+            { day: "День 4", title: "Сонсудон и выезд в аэропорт", detail: "Кафе и шоурумы Сонсудона → выезд в аэропорт Инчхон.", transit: "Метро (линия 2, ст. Сонсу) → AREX или автобус в аэропорт Инчхон", oneWayFare: "~₩4,750–₩17,000", image: "./images/seoul-day4-seongsu.gif" }
           ]
         },
         {
@@ -2334,9 +2334,9 @@ const travelData = {
           summary: "Хэундэ и береговой поезд, деревня Камчхон, рынок Чагальчхи и Кваналли.",
           image: "./images/city-busan.png",
           days: [
-            { day: "День 1", title: "Приезд и Хэундэ / Blue Line Park", detail: "Переезд на KTX или самолёте → Хэундэ и прибрежный маршрут Мипо–Чхонсапхо.", transit: "KTX (Сеул → Пусан) + метро Пусана (линия 2, ст. Хэундэ) или автобус 1003", oneWayFare: "KTX ~₩54,400 / метро и автобус ~₩1,500–₩2,100", image: "./images/city-busan.png" },
-            { day: "День 2", title: "Камчхон и рынок Чагальчхи", detail: "Яркие улочки деревни Камчхон → морепродукты и уличная еда у Чагальчхи.", transit: "Метро Пусана (линия 1, ст. Чагальчхи) + местные автобусы", oneWayFare: "~₩1,500–₩1,600", image: "./images/tip-food.png" },
-            { day: "День 3", title: "Кваналли и отъезд", detail: "Вид на мост Кваналли → поезд KTX или вылет.", transit: "Метро Пусана (линия 2, ст. Кванан) или линия Пусан–Кимхэ", oneWayFare: "~₩1,500–₩2,100", image: "./images/city-busan.png" }
+            { day: "День 1", title: "Приезд и Хэундэ / Blue Line Park", detail: "Переезд на KTX или самолёте → Хэундэ и прибрежный маршрут Мипо–Чхонсапхо.", transit: "KTX (Сеул → Пусан) + метро Пусана (линия 2, ст. Хэундэ) или автобус 1003", oneWayFare: "KTX ~₩54,400 / метро и автобус ~₩1,500–₩2,100", image: "./images/busan-day1-haeundae.gif" },
+            { day: "День 2", title: "Камчхон и рынок Чагальчхи", detail: "Яркие улочки деревни Камчхон → морепродукты и уличная еда у Чагальчхи.", transit: "Метро Пусана (линия 1, ст. Чагальчхи) + местные автобусы", oneWayFare: "~₩1,500–₩1,600", image: "./images/busan-day2-gamcheon.gif" },
+            { day: "День 3", title: "Кваналли и отъезд", detail: "Вид на мост Кваналли → поезд KTX или вылет.", transit: "Метро Пусана (линия 2, ст. Кванан) или линия Пусан–Кимхэ", oneWayFare: "~₩1,500–₩2,100", image: "./images/busan-day3-gwangalli.gif" }
           ]
         },
         {
@@ -2346,9 +2346,9 @@ const travelData = {
           summary: "Восточное побережье, рынок Сокчо, горы Сораксан и прибрежные маршруты.",
           image: "./images/city-gangwon.png",
           days: [
-            { day: "День 1", title: "Пляж Сокчо, Ёнгымджон и рынок", detail: "Восточное море у пляжа Сокчо → виды у Ёнгымджон → закуски на рынке Сокчо.", transit: "Междугородний автобус до Сокчо + городские автобусы Сокчо (7, 7-1, 9, 9-1)", oneWayFare: "Автобус Сокчо ~₩1,530 (карта) / ~₩1,700 (наличные)", image: "./images/city-gangwon.png" },
-            { day: "День 2", title: "Сораксан и побережье", detail: "Горы Сораксан → поездки вдоль Восточного моря.", transit: "Городские автобусы Сокчо (№ 7 или 7-1)", oneWayFare: "~₩1,530–₩2,500", image: "./images/tip-rentcar.png" },
-            { day: "День 3", title: "Утро у моря и возвращение", detail: "Прогулка у моря → выезд с автовокзала.", transit: "Городские автобусы Сокчо (№ 7, 7-1) → автовокзал", oneWayFare: "~₩1,530", image: "./images/city-gangwon.png" }
+            { day: "День 1", title: "Пляж Сокчо, Ёнгымджон и рынок", detail: "Восточное море у пляжа Сокчо → виды у Ёнгымджон → закуски на рынке Сокчо.", transit: "Междугородний автобус до Сокчо + городские автобусы Сокчо (7, 7-1, 9, 9-1)", oneWayFare: "Автобус Сокчо ~₩1,530 (карта) / ~₩1,700 (наличные)", image: "./images/gangwon-day1-sokcho-beach.gif" },
+            { day: "День 2", title: "Сораксан и побережье", detail: "Горы Сораксан → поездки вдоль Восточного моря.", transit: "Городские автобусы Сокчо (№ 7 или 7-1)", oneWayFare: "~₩1,530–₩2,500", image: "./images/gangwon-day2-seoraksan.gif" },
+            { day: "День 3", title: "Утро у моря и возвращение", detail: "Прогулка у моря → выезд с автовокзала.", transit: "Городские автобусы Сокчо (№ 7, 7-1) → автовокзал", oneWayFare: "~₩1,530", image: "./images/gangwon-day3-east-coast-morning.gif" }
           ]
         },
         {
@@ -2358,10 +2358,10 @@ const travelData = {
           summary: "Сонсан Ильчульбон, вулканические орымы, западные пляжи и чёрная свинина.",
           image: "./images/city-jeju.png",
           days: [
-            { day: "День 1", title: "Прилёт на Чеджу и побережье", detail: "Прилёт в аэропорт Чеджу → прогулка у моря и кафе.", transit: "Городские автобусы Чеджу (200-я/300-я серии) или автобус аэропорта (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/city-jeju.png" },
-            { day: "День 2", title: "Пик Сонсан Ильчульбон и восток", detail: "Подъём на Сонсан Ильчульбон → восточное побережье.", transit: "Автобусы Чеджу (111, 210-я серия в сторону Сонсан)", oneWayFare: "~₩1,150–₩3,000", image: "./images/city-jeju.png" },
-            { day: "День 3", title: "Орымы/чайные поля и запад", detail: "Орымы или плантации Осуллок → закат на западе и корейское BBQ.", transit: "Автобусы Чеджу (150-я/250-я серии) или автобус 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/tip-food.png" },
-            { day: "День 4", title: "Рынок Тонмун и вылет", detail: "Мандарины и сувениры на рынке Тонмун → аэропорт Чеджу.", transit: "Городской автобус Чеджу от рынка Тонмун до аэропорта", oneWayFare: "~₩1,150 (карта) / ~₩1,200 (наличные)", image: "./images/city-jeju.png" }
+            { day: "День 1", title: "Прилёт на Чеджу и побережье", detail: "Прилёт в аэропорт Чеджу → прогулка у моря и кафе.", transit: "Городские автобусы Чеджу (200-я/300-я серии) или автобус аэропорта (600, 800)", oneWayFare: "~₩1,150–₩5,500", image: "./images/jeju-day1-jeju-coast.gif" },
+            { day: "День 2", title: "Пик Сонсан Ильчульбон и восток", detail: "Подъём на Сонсан Ильчульбон → восточное побережье.", transit: "Автобусы Чеджу (111, 210-я серия в сторону Сонсан)", oneWayFare: "~₩1,150–₩3,000", image: "./images/jeju-day2-seongsan-ilchulbong.gif" },
+            { day: "День 3", title: "Орымы/чайные поля и запад", detail: "Орымы или плантации Осуллок → закат на западе и корейское BBQ.", transit: "Автобусы Чеджу (150-я/250-я серии) или автобус 600", oneWayFare: "~₩1,150–₩4,500", image: "./images/jeju-day3-jeju-sunset.gif" },
+            { day: "День 4", title: "Рынок Тонмун и вылет", detail: "Мандарины и сувениры на рынке Тонмун → аэропорт Чеджу.", transit: "Городской автобус Чеджу от рынка Тонмун до аэропорта", oneWayFare: "~₩1,150 (карта) / ~₩1,200 (наличные)", image: "./images/jeju-day4-dongmun-market.gif" }
           ]
         },
         {
@@ -2371,8 +2371,8 @@ const travelData = {
           summary: "Удобно рядом с аэропортом: Чайнатаун, парк Сондо и набережная Вольмидо.",
           image: "./images/city-incheon.png",
           days: [
-            { day: "День 1", title: "Чайнатаун и парк Сондо", detail: "Чайнатаун и деревня сказок Сонвольдон → вечер в парке Сондо.", transit: "Линия 1 метро (ст. Инчхон) + линия метро Инчхона (ст. Central Park) или автобус", oneWayFare: "~₩1,400–₩1,650", image: "./images/city-incheon.png" },
-            { day: "День 2", title: "Побережье и аэропорт Инчхон", detail: "Прогулка у моря → трансфер в аэропорт Инчхон.", transit: "Автобусы Инчхона (2, 15, 45) + AREX или автобус в аэропорт", oneWayFare: "~₩1,500–₩4,500", image: "./images/tip-arex.png" }
+            { day: "День 1", title: "Чайнатаун и парк Сондо", detail: "Чайнатаун и деревня сказок Сонвольдон → вечер в парке Сондо.", transit: "Линия 1 метро (ст. Инчхон) + линия метро Инчхона (ст. Central Park) или автобус", oneWayFare: "~₩1,400–₩1,650", image: "./images/incheon-day1-songdo-chinatown.gif" },
+            { day: "День 2", title: "Побережье и аэропорт Инчхон", detail: "Прогулка у моря → трансфер в аэропорт Инчхон.", transit: "Автобусы Инчхона (2, 15, 45) + AREX или автобус в аэропорт", oneWayFare: "~₩1,500–₩4,500", image: "./images/incheon-day2-seaside-airport.gif" }
           ]
         },
         {
@@ -2382,9 +2382,9 @@ const travelData = {
           summary: "Регион славится богатой кухней, деревней ханоков Чонджу, Кёнгиджон и рынком Намбу.",
           image: "./images/city-jeolla.png",
           days: [
-            { day: "День 1", title: "Ханок-деревня Чонджу и пибимпап", detail: "Прогулка по кварталу ханоков Чонджу → чонджуский пибимпап и закуски.", transit: "Автобус Чонджу от ж/д вокзала (№ 119) или автовокзала (№ 79) до деревни ханоков", oneWayFare: "Карта ~₩1,650 (наличные ₩1,700)", image: "./images/city-jeolla.png" },
-            { day: "День 2", title: "Кёнгиджон, Омокдэ и рынок Намбу", detail: "Кёнгиджон и собор Чондон → Омокдэ → рынок Намбу.", transit: "Автобусы Чонджу (79, 119, 508) или городское такси", oneWayFare: "Автобус ~₩1,650 / такси ~₩7,000–₩8,000", image: "./images/tip-food.png" },
-            { day: "День 3", title: "Чайная церемония и возвращение", detail: "Традиционный чай → переезд на вокзал или автовокзал.", transit: "Автобусы Чонджу (79, 119) → вокзал / автовокзал", oneWayFare: "Карта ~₩1,650", image: "./images/city-jeolla.png" }
+            { day: "День 1", title: "Ханок-деревня Чонджу и пибимпап", detail: "Прогулка по кварталу ханоков Чонджу → чонджуский пибимпап и закуски.", transit: "Автобус Чонджу от ж/д вокзала (№ 119) или автовокзала (№ 79) до деревни ханоков", oneWayFare: "Карта ~₩1,650 (наличные ₩1,700)", image: "./images/jeolla-day1-jeonju-hanok.gif" },
+            { day: "День 2", title: "Кёнгиджон, Омокдэ и рынок Намбу", detail: "Кёнгиджон и собор Чондон → Омокдэ → рынок Намбу.", transit: "Автобусы Чонджу (79, 119, 508) или городское такси", oneWayFare: "Автобус ~₩1,650 / такси ~₩7,000–₩8,000", image: "./images/jeolla-day2-nambu-night-market.gif" },
+            { day: "День 3", title: "Чайная церемония и возвращение", detail: "Традиционный чай → переезд на вокзал или автовокзал.", transit: "Автобусы Чонджу (79, 119) → вокзал / автовокзал", oneWayFare: "Карта ~₩1,650", image: "./images/jeolla-day3-hanok-tea.gif" }
           ]
         },
         {
@@ -2394,8 +2394,8 @@ const travelData = {
           summary: "Знаменитая пекарня Сонсимдан, центральный рынок, калькуксу и озеро Тэчхонхо.",
           image: "./images/city-daejeon.png",
           days: [
-            { day: "День 1", title: "Пекарня Сонсимдан и рынок", detail: "Пекарня Сонсимдан → калькуксу и тубу туручхиги у центрального рынка.", transit: "Метро Тэджона (линия 1, ст. Jungangno / Daejeon) или городские автобусы", oneWayFare: "~₩1,400–₩1,550", image: "./images/city-daejeon.png" },
-            { day: "День 2", title: "Парки / Тэчхонхо и отъезд", detail: "Прогулка в парке или у озера Тэчхонхо → выезд со станции Тэджон.", transit: "Городские автобусы Тэджона (101, 311, 606) и метро (линия 1)", oneWayFare: "~₩1,400–₩1,550", image: "./images/tip-map.png" }
+            { day: "День 1", title: "Пекарня Сонсимдан и рынок", detail: "Пекарня Сонсимдан → калькуксу и тубу туручхиги у центрального рынка.", transit: "Метро Тэджона (линия 1, ст. Jungangno / Daejeon) или городские автобусы", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day1-sungsimdang.gif" },
+            { day: "День 2", title: "Парки / Тэчхонхо и отъезд", detail: "Прогулка в парке или у озера Тэчхонхо → выезд со станции Тэджон.", transit: "Городские автобусы Тэджона (101, 311, 606) и метро (линия 1)", oneWayFare: "~₩1,400–₩1,550", image: "./images/daejeon-day2-daecheongho.gif" }
           ]
         }
       ]
