@@ -1277,11 +1277,11 @@ th: {
       ]
     }
   },
-  es: {
+ es: {
     badge: "Guía para quienes viajan a Corea por primera vez",
     heroTitle: "Siente el pulso de Corea",
     heroSubtitle: "Consejos esenciales, apps locales y trucos prácticos para tu primer viaje a Corea del Sur.",
-    searchPlaceholder: "Buscar consejos (ej. Metro, T-money, Uber, Papago, AREX)...",
+    searchPlaceholder: "Buscar consejos (ej. Metro, Conveniencia, Coreano, Baños, Aduanas)...",
     readMore: "Leer guía completa",
     footer: "© 2026 Korisky Trip Guide. Sitio personal de guías de viaje por Corea del Sur.",
     footerCopyright: "Todos los derechos reservados. El contenido y las guías de este sitio personal están protegidos por derechos de autor.",
@@ -1293,7 +1293,10 @@ th: {
       { id: "all", name: "Ver todo" },
       { id: "apps", name: "Apps esenciales" },
       { id: "transport", name: "Transporte y pagos" },
+      { id: "convenience", name: "Conveniencia" },
+      { id: "korean", name: "Coreano básico" },
       { id: "food", name: "Comida y cultura" },
+      { id: "entry", name: "Entrada/Visa/Aduanas" },
       { id: "emergency", name: "Internet y emergencias" }
     ],
     tips: [
@@ -1335,137 +1338,102 @@ th: {
         ]
       },
       {
-        id: 3,
-        category: "food",
-        badge: "CULTURA",
-        title: "Sin propinas y usa el botón de llamada en la mesa",
-        summary: "No se acostumbra dejar propina en Corea y los acompañamientos (banchan) suelen repetirse.",
-        detail: "Pulsa el botón en el borde de la mesa para llamar al personal. El agua y los acompañamientos extra suelen estar en la barra 'Self (셀프)'.",
-        ctaLabel: "Ver etiqueta local",
-        image: "./images/tip-food.png"
-      },
-      {
-        id: 4,
-        category: "transport",
-        badge: "TREN AEROPUERTO",
-        title: "De Incheon a Seúl: AREX Express vs. All-Stop",
-        summary: "Conexión directa desde B1 al centro de Seúl. Compara paradas del tren exprés y del regular.",
-        detail: "Sigue las señales 'Airport Railroad' hacia B1. El tren Express va directo a la estación de Seúl en 43 min; el All-Stop para en Gimpo, Hongdae, DMC y más.",
-        ctaLabel: "Comparar trenes",
-        image: "./images/tip-arex.png",
-        comparison: {
-          heading: "Paradas: Express vs. All-Stop",
-          express: {
-            title: "Tren Exprés (Express)",
-            tag: "43 min · Sin paradas intermedias",
-            meta: "Asiento asignado · Logo naranja",
-            stops: "Paradas: Incheon T1/T2 ↔ Estación de Seúl únicamente."
-          },
-          allStop: {
-            title: "Tren Regular (All-Stop)",
-            tag: "~66 min · 14 estaciones",
-            meta: "Tarjeta T-money · Logo azul",
-            stops: "Paradas: Incheon T1/T2, Unseo, Geomam, Gyeyang, Aeropuerto de Gimpo, Magongnaru, DMC, Hongdae (Hongik Univ.), Gongdeok, Estación de Seúl."
-          }
-        },
-        links: [
-          { label: "Sitio oficial de AREX", url: "https://www.arex.or.kr/" }
-        ]
-      },
-      {
-        id: 5,
-        category: "apps",
-        badge: "TRADUCCIÓN Y TAXI",
-        title: "Instala Papago, Kakao T y Uber antes de llegar",
-        summary: "Papago traduce menús; Kakao T y Uber (integrado con taxis locales en Corea) facilitan moverse.",
-        detail: "Usa el modo 'Image' de Papago para traducir cartas al instante. En Corea, Uber opera con taxis locales y admite cuentas y tarjetas internacionales.",
-        ctaLabel: "Enlaces de apps y taxi",
-        image: "./images/tip-taxi.png",
-        links: [
-          { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
-          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
-          { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
-        ]
-      },
-      {
-        id: 6,
-        category: "emergency",
-        badge: "AYUDA 24/7",
-        title: "Llama al 1330 para asistencia e interpretación turística 24/7",
-        summary: "Información turística gratuita en varios idiomas, traducción y apoyo al viajero.",
-        detail: "Marca 1330 sin prefijo a cualquier hora. Para emergencias: Policía 112, Bomberos y ambulancia 119.",
-        ctaLabel: "Ir a Visit Korea",
-        image: "./images/tip-1330.png",
-        links: [
-          { label: "Visit Korea (Oficial)", url: "https://english.visitkorea.or.kr/" }
-        ]
-      },
-      {
-        id: 7,
-        category: "emergency",
-        badge: "PASO 1 · CONEXIÓN",
-        title: "Al llegar a Incheon: eSIM, SIM física o Pocket Wi-Fi",
-        summary: "Mostradores de SKT, KT y LG U+ en el aeropuerto. Revisa ubicaciones y teléfonos.",
-        detail: "1) eSIM: cómprala antes de volar y activa el QR con el Wi-Fi del aeropuerto. 2) SIM física: acude a SKT, KT o LG U+ con tu pasaporte. 3) Pocket Wi-Fi: ideal en grupo, se devuelve al salir.",
-        ctaLabel: "Mostradores y contactos",
-        image: "./images/tip-sim.png",
+        id: 11,
+        category: "convenience",
+        badge: "TIENDAS 24H · EFECTIVO",
+        title: "Tiendas de conveniencia: autocobro, efectivo y basura",
+        summary: "Uso de cajas de autocobro, cuándo conviene llevar wones en efectivo y gestión de residuos.",
+        detail: "En CU, GS25 o 7-Eleven es común el autocobro: escanea el código, elige pago y acerca tarjeta o efectivo. Lleva algo de efectivo KRW para recargas o mercados, y guarda envoltorios o vasos hasta llegar al alojamiento o a papeleras de estación.",
+        ctaLabel: "Ver guía de conveniencia",
+        image: "./images/tip-tmoney.png",
         locationGuide: {
-          heading: "Mostradores de operadoras y contacto en Incheon",
+          heading: "Autocobro, efectivo y papeleras",
           items: [
-            { tag: "SK Telecom", place: "T1 1.ª planta (puertas 2–3 y 12–13) / T2 1.ª planta", desc: "Centro de roaming: +82-2-6343-9000" },
-            { tag: "KT Roaming", place: "T1 1.ª planta (puertas 4–5 y 9–10) / T2 1.ª planta", desc: "Centro de roaming: +82-2-2190-0901" },
-            { tag: "LG U+", place: "T1 1.ª planta (puertas 6–8 y 10–11) / T2 1.ª planta", desc: "Centro de roaming: +82-1544-0010" }
+            { tag: "Autocobro", place: "Escanear código → Elegir pago → Tarjeta/efectivo", desc: "Pide ayuda al personal si hay algún fallo de lectura." },
+            { tag: "Efectivo KRW", place: "Recarga de transporte, mercados y puestos", desc: "En cajeros revisa comisiones y la opción de moneda local/KRW." },
+            { tag: "Residuos", place: "Pocas papeleras en zonas concurridas", desc: "Lleva vasos o envases hasta el hotel o una estación." }
           ]
-        },
-        links: [
-          { label: "SKT Roaming", url: "https://www.skroaming.com/" },
-          { label: "KT Roaming", url: "https://roaming.kt.com/" },
-          { label: "LG U+ Roaming", url: "https://www.lguplus.com/ib-roaming/eng/pc/main" }
-        ]
+        }
       },
       {
-        id: 8,
-        category: "transport",
-        badge: "PASO 2 · AUTOBÚS LIMOUSINE",
-        title: "Autobuses desde Incheon: rutas, números y andenes",
-        summary: "Buses directos desde la 1.ª planta a Myeongdong, Hongdae, Gangnam y ciudades regionales.",
-        detail: "Compra tu billete en taquilla o máquina en la 1.ª planta y dirígete al andén indicado. El personal guarda el equipaje en la bodega.",
-        ctaLabel: "Números de bus y andenes",
+        id: 12,
+        category: "convenience",
+        badge: "EQUIPAJE · CHECK-IN",
+        title: "Guardar maletas al moverse y consejos de check-in",
+        summary: "Consignas en estaciones y hoteles, horarios de entrada y separación de residuos.",
+        detail: "Antes del check-in o tras el check-out usa consignas en estaciones o deja la maleta en recepción si el hotel lo permite. Lleva siempre pasaporte y objetos de valor contigo, y respeta horarios y normas de reciclaje.",
+        ctaLabel: "Ver equipaje y check-in",
         image: "./images/tip-bus.png",
         locationGuide: {
-          heading: "Números de autobús y andenes (Terminal 1, 1.ª planta)",
+          heading: "Consejos de equipaje y alojamiento",
           items: [
-            { tag: "Bus 6001 / 6015", place: "Myeongdong · Euljiro · Dongdaemun", desc: "T1 1.ª planta andenes 5B / 11B · cada 15–20 min" },
-            { tag: "Bus 6002", place: "Hongdae (Hongik Univ.) · Sinchon · Jongno", desc: "T1 1.ª planta andén 5B · directo a Hongdae" },
-            { tag: "Bus 6009 / 6000", place: "Gangnam · Garosugil · COEX", desc: "T1 1.ª planta andenes 4A / 7A · ruta rápida" },
-            { tag: "Interurbano", place: "Busan · Daegu · Daejeon · Gyeongju · Sokcho", desc: "T1 1.ª planta puertas 11–13 (billete con asiento en taquilla)" }
+            { tag: "Equipaje", place: "Taquillas en estaciones principales y recepción", desc: "No dejes pasaporte, dinero ni electrónicos en taquillas." },
+            { tag: "Check-in / out", place: "Suele ser ~15:00 entrada y ~11:00 salida", desc: "Avisa si llegas muy tarde por la noche." },
+            { tag: "Reciclaje", place: "Basura general, reciclables y restos orgánicos", desc: "Sigue las indicaciones del alojamiento o hanok." }
           ]
-        },
-        links: [
-          { label: "Guía de buses de Incheon", url: "https://www.airport.kr/ap_en/1504/subview.do" },
-          { label: "Buses interurbanos (Bustago)", url: "https://www.bustago.or.kr/" }
-        ]
+        }
       },
       {
-        id: 10,
-        category: "transport",
-        badge: "PASO 2 · ALQUILER DE COCHE",
-        title: "Alquilar coche en Incheon: mostradores y permiso internacional (IDP)",
-        summary: "Recogida en T1 (1.ª planta) o T2 (B1). Es obligatorio llevar el IDP físico.",
-        detail: "Presenta tres documentos físicos en el mostrador: pasaporte, licencia de conducir de tu país y el folleto físico del Permiso Internacional de Conducir (IDP, Convención de Ginebra).",
-        ctaLabel: "Mostradores y reservas",
-        image: "./images/tip-rentcar.png",
-        locationGuide: {
-          heading: "Ubicación de mostradores de alquiler en el aeropuerto",
+        id: 13,
+        category: "korean",
+        badge: "COREANO BÁSICO",
+        title: "Frases esenciales de coreano para el viaje diario",
+        summary: "Saludar, disculparse, pedir comida, pagar, pedir menos picante, llevar, baño y fotos.",
+        detail: "Decir unas palabras sencillas en coreano con amabilidad ayuda mucho en restaurantes, tiendas y calles.",
+        ctaLabel: "Ver tabla de frases",
+        image: "./images/tip-taxi.png",
+        phraseSheet: {
+          heading: "Frases prácticas de coreano para el momento",
           items: [
-            { tag: "Terminal 1", place: "1.ª planta llegadas (cerca de puertas 13–14)", desc: "Mostradores de Lotte Rent-a-Car y SK Rent-a-Car." },
-            { tag: "Terminal 2", place: "B1 centro de transporte (este/oeste)", desc: "Junto a la zona de espera de trenes y autobuses." }
+            { scene: "Saludo", kr: "안녕하세요", pron: "Annyeonghaseyo", meaning: "Hola / Buenos días / Buenas tardes", tip: "Saludo educado general al entrar a un local o saludar." },
+            { scene: "Disculpa", kr: "죄송합니다", pron: "Joesonghamnida", meaning: "Lo siento / Disculpe", tip: "Útil al pasar entre gente, pedir permiso o disculparte por un error." },
+            { scene: "Pedir", kr: "주문할게요", pron: "Jumunhalgeyo", meaning: "Voy a pedir / Quisiera ordenar", tip: "Di esto o pulsa el timbre de mesa cuando quieras pedir." },
+            { scene: "Pagar", kr: "계산해 주세요", pron: "Gyesanhae juseyo", meaning: "La cuenta, por favor", tip: "Úsalo en caja o mesa cuando vayas a pagar." },
+            { scene: "Menos picante", kr: "맵지 않게 해 주세요", pron: "Maepji anhge hae juseyo", meaning: "Que no pique, por favor", tip: "Práctico en sopas, fideos, tteokbokki o salsas." },
+            { scene: "Para llevar", kr: "포장해 주세요", pron: "Pojanghae juseyo", meaning: "Para llevar / Empacar, por favor", tip: "Para pedir café/comida para llevar o guardar sobras." },
+            { scene: "El baño", kr: "화장실 어디예요?", pron: "Hwajangsil eodiyeyo?", meaning: "¿Dónde está el baño?", tip: "Útil en estaciones, galerías comerciales y restaurantes." },
+            { scene: "Pedir foto", kr: "사진 찍어 주실 수 있나요?", pron: "Sajin jjigeo jusil su innayo?", meaning: "¿Me puede sacar una foto?", tip: "Ideal para pedir ayuda con fotos en miradores o plazas." }
+          ]
+        }
+      },
+      {
+        id: 3,
+        category: "food",
+        badge: "COMIDA · CULTURA · BAÑOS",
+        title: "Etiqueta en comida, cafés y estancias + uso de baños",
+        summary: "Sin propinas, mínimos de ración, comer solo, quitarse zapatos y detalles de baños.",
+        detail: "No hay propinas y los acompañamientos suelen recargarse en barra 'Self'. Algunos sitios de barbacoa o guisos piden mínimo 2 raciones; si vas solo, opta por kimbap, sopas, arroces o patios de comida. Revisa si hay que quitarse los zapatos en estancias/hanoks y fíjate en la señalización o clave del baño en edificios.",
+        ctaLabel: "Ver etiqueta y baños",
+        image: "./images/tip-food.png",
+        locationGuide: {
+          heading: "Comida, cafés, estancias y baños",
+          items: [
+            { tag: "Comida", place: "Sin propina · Timbre · Mínimo 2 raciones en algunos locales", desc: "Para ir solo van muy bien kimbap, sopas, fideos o food courts." },
+            { tag: "Cafés/estancias", place: "Quioscos, límites de tiempo y zonas sin zapatos", desc: "Fíjate en la entrada de hanoks o espacios de suelo tradicional." },
+            { tag: "Baños", place: "Señales de género y códigos en edificios", desc: "En algunos locales el código del baño figura en el recibo." }
+          ]
+        }
+      },
+      {
+        id: 14,
+        category: "entry",
+        badge: "ENTRADA · VISA · ADUANAS",
+        title: "Controles de entrada, visa, aduanas y tax-free",
+        summary: "Revisión de requisitos de visa, llevar pasaporte, normas aduaneras y devolución de impuestos.",
+        detail: "Comprueba los requisitos de visa o entrada antes de volar, mantén tu pasaporte a buen recaudo para trámites de tax-free o registro en hoteles, y respeta las normas de aduana sobre artículos prohibidos, declarables y límites libres de impuestos.",
+        ctaLabel: "Ver entrada, visa y aduanas",
+        image: "./images/tip-sim.png",
+        locationGuide: {
+          heading: "Puntos clave de entrada, visa y aduanas",
+          items: [
+            { tag: "Entrada/pasaporte", place: "Migración e identificación", desc: "Ten el pasaporte accesible para tax-free y hoteles." },
+            { tag: "Visa", place: "Verifica exención o requisitos según nacionalidad", desc: "Revisa validez y días permitidos antes del viaje." },
+            { tag: "Aduanas/tax-free", place: "Declara artículos restringidos y revisa franquicias", desc: "Evita traer alimentos/productos prohibidos o no declarados." }
           ]
         },
         links: [
-          { label: "Lotte Rent-a-Car", url: "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
-          { label: "SK Rent-a-Car", url: "https://www.skcarrental.com/eng/" }
+          { label: "Aduanas de Corea (Korea Customs)", url: "https://www.customs.go.kr/english/main.do" },
+          { label: "HiKorea", url: "https://www.hikorea.go.kr/" }
         ]
       }
     ],
