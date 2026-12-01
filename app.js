@@ -867,14 +867,40 @@ function closeModal() {
 }
 
 document.addEventListener("keydown", (e) => {
-  if (e.key !== "Escape") return;
-  const lightbox = document.getElementById("photo-lightbox");
-  if (lightbox && !lightbox.classList.contains("hidden")) {
-    closePhotoLightbox();
+  if (e.key === "Escape") {
+    const lightbox = document.getElementById("photo-lightbox");
+    if (lightbox && !lightbox.classList.contains("hidden")) {
+      closePhotoLightbox();
+      return;
+    }
+    if (modal && !modal.classList.contains("hidden")) {
+      closeModal();
+    }
     return;
   }
-  if (modal && !modal.classList.contains("hidden")) {
-    closeModal();
+
+  const key = (e.key || "").toUpperCase();
+  const isDevToolsShortcut =
+    key === "F12" ||
+    (e.ctrlKey && e.shiftKey && ["I", "J", "C", "K"].includes(key)) ||
+    (e.metaKey && e.altKey && ["I", "J", "C"].includes(key)) ||
+    ((e.ctrlKey || e.metaKey) && ["U", "S"].includes(key));
+
+  if (isDevToolsShortcut) {
+    e.preventDefault();
+    e.stopPropagation();
+  }
+});
+
+document.addEventListener("contextmenu", (e) => {
+  const target = e.target;
+  const isEditable =
+    target &&
+    (target.tagName === "INPUT" ||
+      target.tagName === "TEXTAREA" ||
+      target.isContentEditable);
+  if (!isEditable) {
+    e.preventDefault();
   }
 });
 
