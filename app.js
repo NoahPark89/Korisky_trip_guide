@@ -94,6 +94,33 @@ function syncModalCloseButtonLabel() {
   }
 }
 
+function openPhotoLightbox(src, caption = "") {
+  const lightbox = document.getElementById("photo-lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCaption = document.getElementById("lightbox-caption");
+  if (!lightbox || !lightboxImg || !src) return;
+
+  lightboxImg.src = src;
+  lightboxImg.alt = caption || "Expanded itinerary preview";
+  if (lightboxCaption) {
+    lightboxCaption.textContent = caption;
+    lightboxCaption.classList.toggle("hidden", !caption);
+  }
+  lightbox.classList.remove("hidden");
+  lightbox.classList.add("flex");
+}
+
+function closePhotoLightbox() {
+  const lightbox = document.getElementById("photo-lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  if (!lightbox) return;
+  lightbox.classList.add("hidden");
+  lightbox.classList.remove("flex");
+  if (lightboxImg) {
+    lightboxImg.src = "";
+  }
+}
+
 function formatKrw(num) {
   return "₩" + Math.round(num).toLocaleString("en-US");
 }
@@ -302,7 +329,7 @@ function renderItinerariesSection() {
             (plan) => `
             <div class="bg-[#FAF8F5] border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
               <div>
-                <div class="relative h-40 overflow-hidden bg-stone-100">
+                <div class="relative h-44 overflow-hidden bg-stone-100">
                   <img
                     src="${plan.image || "./images/city-seoul.png"}"
                     alt="${plan.title}"
@@ -316,37 +343,38 @@ function renderItinerariesSection() {
                 <div class="p-5">
                   <h3 class="text-lg font-bold text-slate-900 mb-1.5">${plan.title}</h3>
                   <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">${plan.summary}</p>
-                  <div class="space-y-2.5 border-t border-stone-200/70 pt-3">
+                  <div class="space-y-3 border-t border-stone-200/70 pt-3">
                     ${plan.days
                       .slice(0, 2)
-                      .map(
-                        (d) => `
-                        <div class="text-xs text-slate-700 bg-white/80 rounded-xl p-2 border border-stone-200/60">
-                          <div class="flex items-center gap-2">
-                            <img
-                              src="${d.image || plan.image || "./images/city-seoul.png"}"
-                              alt="${d.day}"
-                              class="w-8 h-8 rounded-lg object-cover shrink-0 border border-stone-200"
-                              loading="lazy"
-                            />
-                            <div class="min-w-0">
-                              <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
-                              <span class="font-semibold text-slate-900">${d.title}</span>
+                      .map((d) => {
+                        const cardMedia = d.image || plan.image || "./images/city-seoul.png";
+                        return `
+                          <div class="text-xs text-slate-700 bg-white/90 rounded-xl p-2.5 border border-stone-200/70">
+                            <div class="flex items-center gap-3">
+                              <img
+                                src="${cardMedia}"
+                                alt="${d.day}"
+                                class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover shrink-0 border border-stone-200 bg-stone-50"
+                                loading="lazy"
+                              />
+                              <div class="min-w-0">
+                                <span class="font-extrabold text-rose-600 mr-1">${d.day}</span>
+                                <div class="font-bold text-slate-900 leading-snug">${d.title}</div>
+                              </div>
                             </div>
+                            ${
+                              d.transit
+                                ? `<div class="mt-2 text-[11px] text-slate-600 leading-snug"><span class="font-bold text-sky-700">${transitLabel}:</span> ${d.transit}</div>`
+                                : ""
+                            }
+                            ${
+                              d.oneWayFare
+                                ? `<div class="mt-1 text-[11px] font-bold text-rose-700">${fareLabel}: ${d.oneWayFare}</div>`
+                                : ""
+                            }
                           </div>
-                          ${
-                            d.transit
-                              ? `<div class="mt-1.5 text-[11px] text-slate-600 leading-snug"><span class="font-bold text-sky-700">${transitLabel}:</span> ${d.transit}</div>`
-                              : ""
-                          }
-                          ${
-                            d.oneWayFare
-                              ? `<div class="mt-1 text-[11px] font-bold text-rose-700">${fareLabel}: ${d.oneWayFare}</div>`
-                              : ""
-                          }
-                        </div>
-                      `
-                      )
+                        `;
+                      })
                       .join("")}
                   </div>
                   <button
@@ -387,41 +415,44 @@ function openItineraryModal(planId) {
 
   if (extraBox) {
     extraBox.innerHTML = `
-      <div class="space-y-2.5">
+      <div class="space-y-3.5">
         ${plan.days
-          .map(
-            (d) => `
-            <div class="bg-stone-50 border border-stone-200 rounded-2xl p-3 flex items-start gap-3">
-              <img
-                src="${d.image || plan.image || "./images/city-seoul.png"}"
-                alt="${d.day}"
-                class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover shrink-0 border border-stone-200 bg-white"
-                loading="lazy"
-              />
-              <div class="min-w-0 flex-1">
-                <div class="flex items-center gap-2 mb-1 flex-wrap">
-                  <span class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[11px] font-extrabold">${d.day}</span>
-                  <span class="font-bold text-slate-900 text-xs sm:text-sm">${d.title}</span>
+          .map((d) => {
+            const mediaSrc = d.image || plan.image || "./images/city-seoul.png";
+            const safeCaption = `${plan.badge} · ${d.day} · ${d.title}`.replace(/'/g, "\\'");
+            return `
+              <div class="bg-stone-50 border border-stone-200 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row items-start gap-4">
+                <img
+                  src="${mediaSrc}"
+                  alt="${d.day} - ${d.title}"
+                  onclick="event.stopPropagation(); openPhotoLightbox('${mediaSrc}', '${safeCaption}')"
+                  class="w-full sm:w-28 h-36 sm:h-28 rounded-xl object-cover shrink-0 border border-stone-200 bg-white cursor-zoom-in hover:opacity-90 transition-opacity shadow-sm"
+                  loading="lazy"
+                />
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+                    <span class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[11px] font-extrabold">${d.day}</span>
+                    <span class="font-bold text-slate-900 text-sm">${d.title}</span>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mb-2.5">${d.detail}</p>
+                  ${
+                    d.transit
+                      ? `<div class="text-[11px] text-slate-700 bg-white border border-stone-200/80 rounded-xl px-2.5 py-1.5 mb-1.5">
+                          <span class="font-extrabold text-sky-700">${transitLabel}:</span> ${d.transit}
+                        </div>`
+                      : ""
+                  }
+                  ${
+                    d.oneWayFare
+                      ? `<div class="text-[11px] text-rose-700 font-bold bg-rose-50 border border-rose-200/80 rounded-xl px-2.5 py-1 inline-block">
+                          ${fareLabel}: ${d.oneWayFare}
+                        </div>`
+                      : ""
+                  }
                 </div>
-                <p class="text-xs text-slate-600 leading-relaxed mb-2">${d.detail}</p>
-                ${
-                  d.transit
-                    ? `<div class="text-[11px] text-slate-700 bg-white border border-stone-200/80 rounded-xl px-2.5 py-1.5 mb-1">
-                        <span class="font-extrabold text-sky-700">${transitLabel}:</span> ${d.transit}
-                      </div>`
-                    : ""
-                }
-                ${
-                  d.oneWayFare
-                    ? `<div class="text-[11px] text-rose-700 font-bold bg-rose-50 border border-rose-200/80 rounded-xl px-2.5 py-1 inline-block">
-                        ${fareLabel}: ${d.oneWayFare}
-                      </div>`
-                    : ""
-                }
               </div>
-            </div>
-          `
-          )
+            `;
+          })
           .join("")}
       </div>
     `;
@@ -836,7 +867,13 @@ function closeModal() {
 }
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && modal && !modal.classList.contains("hidden")) {
+  if (e.key !== "Escape") return;
+  const lightbox = document.getElementById("photo-lightbox");
+  if (lightbox && !lightbox.classList.contains("hidden")) {
+    closePhotoLightbox();
+    return;
+  }
+  if (modal && !modal.classList.contains("hidden")) {
     closeModal();
   }
 });
