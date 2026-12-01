@@ -637,6 +637,12 @@ function renderPage() {
   const footerText = document.getElementById("footer-text");
   if (footerText && data.footer) footerText.textContent = data.footer;
 
+  const footerCopyright = document.getElementById("footer-copyright");
+  if (footerCopyright && data.footerCopyright) footerCopyright.textContent = data.footerCopyright;
+
+  const footerInquiryLabel = document.getElementById("footer-inquiry-label");
+  if (footerInquiryLabel && data.footerInquiryLabel) footerInquiryLabel.textContent = data.footerInquiryLabel;
+
   if (categoryContainer) {
     categoryContainer.innerHTML = data.categories
       .map(
