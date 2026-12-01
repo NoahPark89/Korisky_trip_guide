@@ -1,9 +1,10 @@
 const travelData = {
-  en: {
+
+en: {
     badge: "South Korea First-Timer's Handbook",
     heroTitle: "Experience the Pulse of Korea",
     heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
-    searchPlaceholder: "Search tips (e.g., Subway, T-money, Uber, Papago, AREX)...",
+    searchPlaceholder: "Search tips (e.g., Subway, Convenience, Survival Korean, Restroom, Customs)...",
     readMore: "Read Full Guide",
     footer: "© 2026 Korisky Trip Guide. Personal travel guide for South Korea.",
     footerCopyright: "All rights reserved. Personal project content and guides are protected by copyright.",
@@ -15,7 +16,10 @@ const travelData = {
       { id: "all", name: "All Tips" },
       { id: "apps", name: "Must-Have Apps" },
       { id: "transport", name: "Transport & Money" },
+      { id: "convenience", name: "Convenience" },
+      { id: "korean", name: "Survival Korean" },
       { id: "food", name: "Food & Culture" },
+      { id: "entry", name: "Entry/Visa/Customs" },
       { id: "emergency", name: "Emergency & Wi-Fi" }
     ],
     tips: [
@@ -57,140 +61,106 @@ const travelData = {
         ]
       },
       {
-        id: 3,
-        category: "food",
-        badge: "CULTURE",
-        title: "No Tipping & Press the Table Call Bell",
-        summary: "Tipping is not practiced in Korea, and side dishes (Banchan) are freely refillable.",
-        detail: "Look for a small button on the corner of your restaurant table to call staff. Water and extra side dishes are often self-service—just look for the 'Self (셀프)' bar.",
-        ctaLabel: "Read Etiquette Tip",
-        image: "./images/tip-food.png"
-      },
-      {
-        id: 4,
-        category: "transport",
-        badge: "AIRPORT RAIL",
-        title: "Incheon Airport to Seoul: AREX Express vs. All-Stop",
-        summary: "Bright, fast, and traffic-free rail connection from B1 Transportation Center to downtown Seoul.",
-        detail: "Follow 'Airport Railroad' signs to B1. Express Train runs non-stop to Seoul Station in 43 mins, while All-Stop Train stops at major stations including Gimpo Airport, Hongdae, DMC, and Seoul Station.",
-        ctaLabel: "Compare Trains & Info",
-        image: "./images/tip-arex.png",
-        comparison: {
-          heading: "Express Train vs. All-Stop Train Stations",
-          express: {
-            title: "Express Train (직통)",
-            tag: "43m · Non-stop",
-            meta: "Reserved seat · Orange logo",
-            stops: "Stops: Incheon Airport T1/T2 ↔ Seoul Station only (No intermediate stops)."
-          },
-          allStop: {
-            title: "All-Stop Train (일반)",
-            tag: "~66m · 14 Stops",
-            meta: "T-money tap · Blue logo",
-            stops: "Stops: Incheon Airport T1/T2, Unseo, Geomam, Gyeyang, Gimpo Airport, Magongnaru, Digital Media City (DMC), Hongik Univ. (Hongdae), Gongdeok, Seoul Station."
-          }
-        },
-        links: [
-          { label: "AREX Official Website", url: "https://www.arex.or.kr/" }
-        ]
-      },
-      {
-        id: 5,
-        category: "apps",
-        badge: "TAXI & TRANSLATE",
-        title: "Install Papago, Kakao T & Uber Before Arrival",
-        summary: "Papago translates menus; Kakao T and Uber (partnered with UT in Korea) help you catch taxis easily.",
-        detail: "Use Papago's 'Image' mode to scan Korean restaurant menus instantly. In Korea, Uber operates with local taxis and supports foreign accounts/cards smoothly alongside Kakao T.",
-        ctaLabel: "App Links & Ride Tips",
-        image: "./images/tip-taxi.png",
-        links: [
-          { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
-          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
-          { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
-        ]
-      },
-      {
-        id: 6,
-        category: "emergency",
-        badge: "24/7 HELP",
-        title: "Dial 1330 for 24/7 Tourist Helpline & Translation",
-        summary: "Free multilingual travel assistance, interpretation, and tourist police support.",
-        detail: "Call 1330 (no area code needed) anytime for English, Japanese, or Chinese support. For emergencies: Police is 112, Fire & Ambulance is 119.",
-        ctaLabel: "Helpline & Visit Korea",
-        image: "./images/tip-1330.png",
-        links: [
-          { label: "Visit Korea (Official Tourism)", url: "https://english.visitkorea.or.kr/" }
-        ]
-      },
-      {
-        id: 7,
-        category: "emergency",
-        badge: "STEP 1 · AIRPORT",
-        title: "First Stop at Incheon Airport: eSIM, USIM, or Pocket Wi-Fi",
-        summary: "SKT, KT, and LG U+ counters operate at the airport. Check booth locations & support numbers.",
-        detail: "1) eSIM (Fastest): Buy online before flying and scan QR via Airport Wi-Fi. 2) Physical USIM: Visit SKT, KT, or LG U+ booths with your passport. 3) Pocket Wi-Fi: Good for groups; return before departure.",
-        ctaLabel: "Carrier Map & Contacts",
-        image: "./images/tip-sim.png",
+        id: 11,
+        category: "convenience",
+        badge: "CONVENIENCE STORE · CASH",
+        title: "Convenience Store Self-Checkout, Cash & Trash Tips",
+        summary: "How self-checkout works at CU/GS25/7-Eleven, when KRW cash helps, and street trash tips.",
+        detail: "Self-checkout kiosks are common in city convenience stores: scan items, pick payment, and tap/insert. Keep some KRW cash for transit top-ups or markets, and carry cups/wrappers to your hotel or station bins when street bins are scarce.",
+        ctaLabel: "See Convenience Tips",
+        image: "./images/tip-tmoney.png",
         locationGuide: {
-          heading: "Incheon Airport Carrier Booths & Contacts",
+          heading: "Convenience Store, Cash & Trash Checklist",
           items: [
-            { tag: "SK Telecom", place: "T1 1F Arrivals (Gate 2–3 & 12–13) / T2 1F", desc: "Roaming Customer Center: +82-2-6343-9000" },
-            { tag: "KT Roaming", place: "T1 1F Arrivals (Gate 4–5 & 9–10) / T2 1F", desc: "Roaming Customer Center: +82-2-2190-0901" },
-            { tag: "LG U+", place: "T1 1F Arrivals (Gate 6–8 & 10–11) / T2 1F", desc: "Roaming Customer Center: +82-1544-0010" }
+            { tag: "Self-Checkout", place: "Scan barcode → Choose payment → Card / Cash", desc: "Ask staff if a barcode won't scan or if you need help." },
+            { tag: "Cash (KRW)", place: "Transit card top-up · Traditional markets · Small spots", desc: "Check ATM fees and currency options when withdrawing KRW." },
+            { tag: "Trash", place: "Few public trash bins along busy streets", desc: "Dispose of cups and packaging at your accommodation or stations." }
           ]
-        },
-        links: [
-          { label: "SKT Roaming", url: "https://www.skroaming.com/" },
-          { label: "KT Roaming", url: "https://roaming.kt.com/" },
-          { label: "LG U+ Roaming", url: "https://www.lguplus.com/ib-roaming/eng/pc/main" }
-        ]
+        }
       },
       {
-        id: 8,
-        category: "transport",
-        badge: "STEP 2 · LIMOUSINE BUS",
-        title: "Airport Limousine Bus: Routes, Bus Numbers & Platforms",
-        summary: "Direct buses from 1F Arrival Platforms to Myeongdong, Hongdae, Gangnam, and regional cities.",
-        detail: "Buy a ticket at the 1F indoor ticket counter or outdoor kiosk, then step out to your numbered platform. Staff load your luggage underneath.",
-        ctaLabel: "Bus Numbers & Map",
+        id: 12,
+        category: "convenience",
+        badge: "LUGGAGE · CHECK-IN",
+        title: "Luggage Storage Flow & Accommodation Check-In Tips",
+        summary: "Storing bags on transit days and key check-in, security, and recycling rules.",
+        detail: "Between check-out and check-in or during city transfers, use station lockers or hotel front-desk storage. Keep passports, cash, and electronics with you, and follow check-in hours and waste sorting rules.",
+        ctaLabel: "Luggage & Check-In Guide",
         image: "./images/tip-bus.png",
         locationGuide: {
-          heading: "Key Bus Numbers & T1 1F Boarding Gates",
+          heading: "Luggage Storage & Stay Checkpoints",
           items: [
-            { tag: "Bus 6001 / 6015", place: "Myeongdong · Euljiro · Dongdaemun", desc: "T1 1F Gate 5B / 11B · Runs every 15–20 mins" },
-            { tag: "Bus 6002", place: "Hongdae (Hongik Univ.) · Sinchon · Jongno", desc: "T1 1F Gate 5B · Direct to Hongdae main street" },
-            { tag: "Bus 6009 / 6000", place: "Gangnam Station · Garosugil · COEX", desc: "T1 1F Gate 4A / 7A · Express via Olympic Highway" },
-            { tag: "Intercity Bus", place: "Busan · Daegu · Daejeon · Gyeongju · Sokcho", desc: "T1 1F Gates 11–13 (Buy seat tickets at Bus Ticket Office)" }
+            { tag: "Luggage", place: "Major subway/KTX lockers · Hotel front desk", desc: "Never leave passports, cash, or valuables in storage lockers." },
+            { tag: "Check-In / Out", place: "Typically ~15:00 check-in · ~11:00 check-out", desc: "Message your stay or host in advance if arriving late at night." },
+            { tag: "Sorting", place: "General waste · Recyclables · Food waste", desc: "Follow local sorting instructions in hanoks or rentals." }
           ]
-        },
-        links: [
-          { label: "Incheon Airport Bus Guide", url: "https://www.airport.kr/ap_en/1504/subview.do" },
-          { label: "Intercity Bus Booking (Bustago)", url: "https://www.bustago.or.kr/" }
-        ]
+        }
       },
       {
-        id: 10,
-        category: "transport",
-        badge: "STEP 2 · CAR RENTAL",
-        title: "Renting a Car at Incheon Airport: Desks, Map & IDP Rules",
-        summary: "Pick up your car at T1 1F or T2 B1. Physical International Driving Permit (IDP) is mandatory.",
-        detail: "Present three physical documents at the airport desk: Passport, Home Driver's License, and Geneva Convention International Driving Permit (IDP booklet). Digital copies are strictly rejected.",
-        ctaLabel: "Rental Desks & Booking",
-        image: "./images/tip-rentcar.png",
-        locationGuide: {
-          heading: "Airport Rent-a-Car Desk Locations",
+        id: 13,
+        category: "korean",
+        badge: "SURVIVAL KOREAN",
+        title: "Instant Survival Korean Phrases for Your Trip",
+        summary: "Greetings, apologies, ordering, paying, less spicy, takeout, restroom, and photo requests.",
+        detail: "A few polite Korean phrases go a long way in restaurants, cafes, shops, and sightseeing spots.",
+        ctaLabel: "Open Phrase Cards",
+        image: "./images/tip-taxi.png",
+        phraseSheet: {
+          heading: "On-the-Spot Survival Korean Cards",
           items: [
-            { tag: "Terminal 1", place: "1F Arrival Hall (Near Gate 13–14)", desc: "Lotte Rent-a-Car & SK Rent-a-Car counters inside the terminal." },
-            { tag: "Terminal 2", place: "B1 Transportation Center (East/West Side)", desc: "Located next to the bus/train waiting hall." }
+            { scene: "Basic Greeting", kr: "안녕하세요", pron: "Annyeonghaseyo", meaning: "Hello", tip: "Polite everyday greeting when entering a shop or greeting staff." },
+            { scene: "Apology", kr: "죄송합니다", pron: "Joesonghamnida", meaning: "I'm sorry / Excuse me", tip: "Use when bumping into someone, passing tight spots, or apologizing." },
+            { scene: "Ordering", kr: "주문할게요", pron: "Jumunhalgeyo", meaning: "I'd like to order", tip: "Say this or press the table bell when ready to place your order." },
+            { scene: "Paying", kr: "계산해 주세요", pron: "Gyesanhae juseyo", meaning: "Check / Bill, please", tip: "Use at the counter or table when you are ready to pay." },
+            { scene: "Less Spicy", kr: "맵지 않게 해 주세요", pron: "Maepji anhge hae juseyo", meaning: "Please make it not spicy", tip: "Helpful for soups, noodles, tteokbokki, or spicy sauces." },
+            { scene: "Takeout", kr: "포장해 주세요", pron: "Pojanghae juseyo", meaning: "For takeout / Pack this, please", tip: "Use for takeaway drinks/food or packing leftovers." },
+            { scene: "Restroom", kr: "화장실 어디예요?", pron: "Hwajangsil eodiyeyo?", meaning: "Where is the restroom?", tip: "Useful in stations, shopping malls, and restaurants." },
+            { scene: "Photo Request", kr: "사진 찍어 주실 수 있나요?", pron: "Sajin jjigeo jusil su innayo?", meaning: "Could you take a photo for me?", tip: "Polite way to ask someone to take your picture at a spot." }
+          ]
+        }
+      },
+      {
+        id: 3,
+        category: "food",
+        badge: "ETIQUETTE & RESTROOMS",
+        title: "Dining, Cafe & Stay Etiquette + Restroom Tips",
+        summary: "No tipping, 2-serving minimums/solo dining, cafe & shoe rules, and restroom details.",
+        detail: "There is no tipping in Korea, and side dishes are often self-serve at a 'Self' bar. Some BBQ or hot-pot places require 2+ servings; for solo meals, kimbap, soup/rice (gukbap), noodles, or food courts work well. Check shoe-removal rules in hanoks/rooms, and watch for restroom gender signs or building door passcodes.",
+        ctaLabel: "Etiquette & Restrooms",
+        image: "./images/tip-food.png",
+        locationGuide: {
+          heading: "Food, Cafe, Stay & Restroom Checklist",
+          items: [
+            { tag: "Dining / Solo", place: "No tip · Call bell · Watch 2-serving minimums", desc: "Solo-friendly picks: kimbap/bunsik, gukbap, kalguksu, food courts." },
+            { tag: "Cafe / Stay", place: "Kiosks, stay limits & taking off shoes", desc: "Check entrance shoe areas in hanoks or floor-seating spaces." },
+            { tag: "Restrooms", place: "Gender signs & building door passcodes", desc: "In some buildings, the restroom passcode is printed on your receipt." }
+          ]
+        }
+      },
+      {
+        id: 14,
+        category: "entry",
+        badge: "ENTRY · VISA · CUSTOMS",
+        title: "Entry Checkpoints, Visa Basics, Customs & Tax-Free",
+        summary: "Passport handling, visa/entry requirements, customs declaration rules, and tax-free shopping.",
+        detail: "Verify entry/visa rules for your nationality before flying, keep your passport safe for tax-free claims or check-ins, and follow customs rules on restricted/declared items and duty-free allowances.",
+        ctaLabel: "Entry, Visa & Customs",
+        image: "./images/tip-sim.png",
+        locationGuide: {
+          heading: "Entry, Visa & Customs Essentials",
+          items: [
+            { tag: "Entry & Passport", place: "Immigration & ID checks", desc: "Keep your passport secure for tax-free shopping and stays." },
+            { tag: "Visa Check", place: "Confirm visa-free / entry rules & stay length", desc: "Check eligibility for your passport before booking." },
+            { tag: "Customs & Tax-Free", place: "Declare restricted items & check allowances", desc: "Avoid bringing prohibited food/plant items without declaration." }
           ]
         },
         links: [
-          { label: "Lotte Rent-a-Car (English)", url: "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
-          { label: "SK Rent-a-Car (English)", url: "https://www.skcarrental.com/eng/" }
+          { label: "Korea Customs Service", url: "https://www.customs.go.kr/english/main.do" },
+          { label: "HiKorea", url: "https://www.hikorea.go.kr/" }
         ]
       }
     ],
+  
     fx: {
       title: "Live Exchange Rates → KRW",
       subtitle: "Real-time mid-market reference rates for travelers",
@@ -348,11 +318,13 @@ const travelData = {
       ]
     }
   },
-  ko: {
+
+
+ko: {
     badge: "한국 첫 방문 여행자를 위한 핸드북",
     heroTitle: "한국의 역동적인 에너지를 경험하세요",
     heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
-    searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 우버, 파파고, 공항철도)...",
+    searchPlaceholder: "팁 검색 (예: 지하철, 편의점, 생존 한국어, 화장실, 세관)...",
     readMore: "자세히 보기",
     footer: "© 2026 Korisky Trip Guide. 개인 여행 가이드 사이트.",
     footerCopyright: "All rights reserved. 개인 사이트의 콘텐츠 및 여행 가이드 저작권은 보호받습니다.",
@@ -364,7 +336,10 @@ const travelData = {
       { id: "all", name: "전체 보기" },
       { id: "apps", name: "필수 앱" },
       { id: "transport", name: "교통 & 결제" },
+      { id: "convenience", name: "편의시설" },
+      { id: "korean", name: "생존형 한국어" },
       { id: "food", name: "음식 & 문화" },
+      { id: "entry", name: "입국/비자/세관" },
       { id: "emergency", name: "긴급 & 통신" }
     ],
     tips: [
@@ -406,137 +381,108 @@ const travelData = {
         ]
       },
       {
-        id: 3,
-        category: "food",
-        badge: "식사 에티켓",
-        title: "팁(Tip) 문화 없음 & 테이블 호출 벨 활용",
-        summary: "한국 식당에는 팁 문화가 없으며, 기본 반찬은 대부분 무료로 리필됩니다.",
-        detail: "직원을 부를 땐 테이블 모서리의 호출 벨을 누르세요. 물과 추가 반찬은 '셀프(Self)' 코너에서 직접 가져다 먹는 경우가 많습니다.",
-        ctaLabel: "에티켓 상세 보기",
-        image: "./images/tip-food.png"
-      },
-      {
-        id: 4,
-        category: "transport",
-        badge: "공항철도",
-        title: "인천공항 → 서울 시내: 공항철도(AREX) 직통 vs 일반",
-        summary: "밝고 쾌적한 지하 1층 교통센터에서 직통열차와 일반열차 정차역을 비교해 보세요.",
-        detail: "지하 1층 교통센터(Airport Railroad) 표지판을 따라 이동하세요. 직통열차는 서울역까지 무정차 43분, 일반열차는 김포공항·홍대입구·디지털미디어시티(DMC) 등 주요 역에 정차합니다.",
-        ctaLabel: "정차역 비교 보기",
-        image: "./images/tip-arex.png",
-        comparison: {
-          heading: "직통열차 vs 일반열차 정차역 비교",
-          express: {
-            title: "직통열차 (Express)",
-            tag: "43분 · 무정차",
-            meta: "지정좌석제 · 주황색",
-            stops: "정차역: 인천공항 1·2터미널 ↔ 서울역 직행 (중간 정차 없음)."
-          },
-          allStop: {
-            title: "일반열차 (All-Stop)",
-            tag: "약 66분 · 14개 역",
-            meta: "T-money 탑승 · 파란색",
-            stops: "정차역: 인천공항 1·2터미널, 운서, 검암, 계양, 김포공항, 마곡나루, 디지털미디어시티(DMC), 홍대입구, 공덕, 서울역 등."
-          }
-        },
-        links: [
-          { label: "공항철도(AREX) 공식 사이트", url: "https://www.arex.or.kr/" }
-        ]
-      },
-      {
-        id: 5,
-        category: "apps",
-        badge: "번역 & 택시",
-        title: "파파고, 카카오 T & 외국인 우버(Uber) 활용",
-        summary: "파파고로 메뉴를 번역하고, 카카오 T나 해외 계정·카드로도 편한 Uber로 택시를 호출하세요.",
-        detail: "식당 메뉴판은 파파고 '이미지' 번역 기능으로 바로 읽을 수 있습니다. 한국에서는 Uber가 국내 택시 서비스와 연동되어 외국인 여행자도 해외 계정·카드로 택시 호출이 가능합니다.",
-        ctaLabel: "파파고·카카오T·우버 링크",
-        image: "./images/tip-taxi.png",
-        links: [
-          { label: "네이버 파파고(Papago)", url: "https://papago.naver.com/" },
-          { label: "카카오 T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
-          { label: "카카오 T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
-          { label: "우버 코리아(Uber Korea)", url: "https://www.uber.com/kr/ko/" }
-        ]
-      },
-      {
-        id: 6,
-        category: "emergency",
-        badge: "24시간 지원",
-        title: "관광통역안내전화 1330 활용하기",
-        summary: "24시간 무료 다국어 통역, 관광 안내, 불편 신고 서비스를 제공합니다.",
-        detail: "언어 소통이 어렵거나 길을 잃었을 때 국번 없이 1330으로 전화하세요. 긴급 신고는 경찰 112, 화재 및 구급차는 119입니다.",
-        ctaLabel: "관광청 사이트 이동",
-        image: "./images/tip-1330.png",
-        links: [
-          { label: "한국관광공사(Visit Korea 다국어)", url: "https://english.visitkorea.or.kr/" }
-        ]
-      },
-      {
-        id: 7,
-        category: "emergency",
-        badge: "1단계 · 공항 통신",
-        title: "입국장 첫 번째 미션: eSIM, 유심(USIM), 포켓와이파이",
-        summary: "인천공항 입국장에 상주하는 SKT·KT·LG U+ 위치 약도와 고객센터 연락처를 확인하세요.",
-        detail: "1) eSIM: 출국 전 온라인 구매 후 공항 와이파이에서 QR 등록. 2) 실물 유심: 입국장 SKT·KT·LG U+ 부스에 여권 제시. 3) 포켓와이파이: 여럿이 쓰기 좋으며 출국 시 반납.",
-        ctaLabel: "통신사 약도 & 연락처",
-        image: "./images/tip-sim.png",
+        id: 11,
+        category: "convenience",
+        badge: "편의점 · 현금",
+        title: "편의점 무인결제 & 현금·쓰레기 처리 팁",
+        summary: "도심 편의점 무인결제(키오스크) 이용법, 현금 필요한 순간, 쓰레기통 주의사항을 모았습니다.",
+        detail: "CU·GS25·세븐일레븐 등에서는 바코드를 직접 찍고 결제하는 무인결제 기기가 흔합니다. 교통카드 충전이나 소규모 매장·시장에서는 현금(KRW)이 유용하며, 도심 길가 쓰레기통이 적으므로 포장재·컵은 숙소나 역사 쓰레기통을 이용하는 것이 좋습니다.",
+        ctaLabel: "편의점 이용 팁 보기",
+        image: "./images/tip-tmoney.png",
         locationGuide: {
-          heading: "인천공항 통신사(SKT·KT·LG U+) 위치 및 연락처",
+          heading: "편의점 무인결제 & 현금·쓰레기 실전 팁",
           items: [
-            { tag: "SK Telecom", place: "T1 1F 입국장(2~3번, 12~13번 출구 인근) / T2 1F", desc: "로밍 고객센터: +82-2-6343-9000" },
-            { tag: "KT 로밍", place: "T1 1F 입국장(4~5번, 9~10번 출구 인근) / T2 1F", desc: "로밍 고객센터: +82-2-2190-0901" },
-            { tag: "LG U+", place: "T1 1F 입국장(6~8번, 10~11번 출구 인근) / T2 1F", desc: "로밍 고객센터: +82-1544-0010" }
+            { tag: "무인결제", place: "바코드 스캔 → 결제수단 선택 → 카드/현금 결제", desc: "인식이 안 되거나 헷갈리면 직원에게 도움을 요청하세요." },
+            { tag: "현금 활용", place: "교통카드 충전 · 전통시장 · 소규모 식당", desc: "공항/역/편의점 ATM 이용 시 해외카드 수수료 및 원화/현지화 선택을 확인하세요." },
+            { tag: "쓰레기 배출", place: "번화가 길가 쓰레기통 부족", desc: "컵·포장지는 들고 이동하다가 숙소 또는 역사 쓰레기통에 버리세요." }
           ]
-        },
-        links: [
-          { label: "SKT 로밍", url: "https://www.skroaming.com/" },
-          { label: "KT 로밍", url: "https://roaming.kt.com/" },
-          { label: "LG U+ 로밍", url: "https://www.lguplus.com/ib-roaming/eng/pc/main" }
-        ]
+        }
       },
       {
-        id: 8,
-        category: "transport",
-        badge: "2단계 · 리무진 버스",
-        title: "인천공항 리무진 버스: 주요 도시별 노선·버스번호·승강장",
-        summary: "1층 입국장 승강장에서 서울 주요 거점(명동·홍대·강남) 및 전국 주요 도시로 직행합니다.",
-        detail: "1층 입국장 내부 매표소 또는 외부 무인 발권기에서 목적지 좌석 티켓을 구매한 뒤 해당 승강장 번호로 나가세요. 기사님이 캐리어를 짐칸에 실어줍니다.",
-        ctaLabel: "버스번호 & 승강장 보기",
+        id: 12,
+        category: "convenience",
+        badge: "짐 보관 · 체크인",
+        title: "짐 보관 이동동선 & 숙소 체크인 팁",
+        summary: "이동일 캐리어 보관 방법(역사 보관함·숙소 맡기기)과 숙소 체크인·분리배출 안내입니다.",
+        detail: "체크인 전이나 체크아웃 후에는 주요 지하철역·기차역 보관함이나 숙소 프런트 짐 보관 서비스를 활용하면 이동이 수월합니다. 여권·현금·전자기기 등 귀중품은 직접 소지하고, 숙소 체크인/체크아웃 시간과 쓰레기 분리배출 기준을 지켜 주세요.",
+        ctaLabel: "짐 보관 · 체크인 보기",
         image: "./images/tip-bus.png",
         locationGuide: {
-          heading: "주요 행선지별 버스 번호 & 제1터미널 1F 승강장",
+          heading: "짐 보관 및 숙소 이용 체크포인트",
           items: [
-            { tag: "6001 / 6015번", place: "서울 명동 · 을지로 · 동대문 방면", desc: "T1 1F 5B / 11B 승강장 · 약 15~20분 간격 운행" },
-            { tag: "6002번", place: "서울 홍대입구 · 신촌 · 종로 방면", desc: "T1 1F 5B 승강장 · 홍대 중심가 직통" },
-            { tag: "6009 / 6000번", place: "서울 강남역 · 가로수길 · 코엑스 방면", desc: "T1 1F 4A / 7A 승강장 · 올림픽대로 경유" },
-            { tag: "지방 시외버스", place: "부산 · 대구 · 대전 · 경주 · 속초 등 전국 도시", desc: "T1 1F 11~13번 게이트 승강장 (매표소 좌석 예매 필수)" }
+            { tag: "짐 보관", place: "주요 지하철/KTX역 보관함 · 숙소 프런트", desc: "귀중품은 보관함에 넣지 말고 항상 몸에 지니세요." },
+            { tag: "체크인/아웃", place: "일반적으로 체크인 15시 · 체크아웃 11시 전후", desc: "늦은 밤 도착 시 숙소나 호스트에게 미리 일정을 알리세요." },
+            { tag: "분리배출", place: "일반쓰레기 · 재활용 · 음식물 구분", desc: "한옥·렌탈 숙소 이용 시 안내된 분리배출 규칙을 따르세요." }
           ]
-        },
-        links: [
-          { label: "인천공항 버스 노선·승강장 조회", url: "https://www.airport.kr/ap_ko/1504/subview.do" },
-          { label: "시외버스 예매 (버스타고)", url: "https://www.bustago.or.kr/" }
-        ]
+        }
       },
       {
-        id: 10,
-        category: "transport",
-        badge: "2단계 · 렌터카",
-        title: "인천공항 렌터카: 데스크 위치·공식 사이트·국제면허증",
-        summary: "T1 1층 및 T2 지하 1층 데스크에서 차량 인수 가능! 실물 국제운전면허증(IDP) 지참 필수.",
-        detail: "차량 인수 시 '여권 + 자국 운전면허증 + 제네바 협약 국제운전면허증(IDP) 실물 책자' 3가지를 모두 제시해야 합니다. 모바일 면허증이나 사본은 인정되지 않습니다.",
-        ctaLabel: "렌터카 위치 & 예약",
-        image: "./images/tip-rentcar.png",
-        locationGuide: {
-          heading: "인천공항 렌터카 안내 데스크 위치",
+        id: 13,
+        category: "korean",
+        badge: "생존형 한국어",
+        title: "여행 현장에서 바로 쓰는 생존형 한국어 모음",
+        summary: "인사·사과·주문부터 계산, 맵기 조절, 포장, 화장실, 사진 부탁까지 실전 표현을 담았습니다.",
+        detail: "짧고 정중한 한국어 한마디는 식당·카페·관광지에서 소통을 훨씬 부드럽게 만들어 줍니다.",
+        ctaLabel: "표현 치트시트 보기",
+        image: "./images/tip-taxi.png",
+        phraseSheet: {
+          heading: "상황별 생존형 한국어 카드",
           items: [
-            { tag: "제1여객터미널", place: "1F 입국장 동편 (13~14번 게이트 인근)", desc: "롯데렌터카 · SK렌터카 공항 지점 데스크 위치" },
-            { tag: "제2여객터미널", place: "B1 교통센터 (동편/서편 대합실 인근)", desc: "철도·버스 승차장 인근 렌터카 안내 부스" }
+            { scene: "기본 인사말", kr: "안녕하세요", pron: "Annyeonghaseyo", meaning: "안녕하세요 (Hello)", tip: "매장에 들어가거나 직원·상대방을 만날 때 가장 기본이 되는 인사말입니다." },
+            { scene: "사과할 때", kr: "죄송합니다", pron: "Joesonghamnida", meaning: "죄송합니다 (I'm sorry / Excuse me)", tip: "부딪혔거나 길을 막았을 때, 실수나 양해를 구할 때 정중하게 쓸 수 있습니다." },
+            { scene: "주문할 때", kr: "주문할게요", pron: "Jumunhalgeyo", meaning: "주문할게요 (I'd like to order)", tip: "식당이나 카페에서 직원을 부르거나 메뉴 주문을 시작할 때 편하게 쓰세요." },
+            { scene: "계산할 때", kr: "계산해 주세요", pron: "Gyesanhae juseyo", meaning: "계산해 주세요 (Bill / Check, please)", tip: "카운터로 가거나 계산을 요청할 때 쓰는 표현입니다." },
+            { scene: "맵기 조절", kr: "맵지 않게 해 주세요", pron: "Maepji anhge hae juseyo", meaning: "맵지 않게 해 주세요 (Not spicy, please)", tip: "국물·면·떡볶이·양념 메뉴를 주문할 때 맵기를 낮춰 달라고 요청할 때 좋습니다." },
+            { scene: "포장 요청", kr: "포장해 주세요", pron: "Pojanghae juseyo", meaning: "포장해 주세요 (For takeout / Pack this)", tip: "음료·디저트 테이크아웃이나 남은 음식 포장을 부탁할 때 쓰세요." },
+            { scene: "화장실 위치", kr: "화장실 어디예요?", pron: "Hwajangsil eodiyeyo?", meaning: "화장실 어디예요? (Where is the restroom?)", tip: "역사·상가·식당에서 화장실 위치를 물을 때 바로 활용할 수 있습니다." },
+            { scene: "사진 촬영 부탁", kr: "사진 찍어 주실 수 있나요?", pron: "Sajin jjigeo jusil su innayo?", meaning: "사진 찍어 주실 수 있나요? (Could you take a photo?)", tip: "명소에서 사진을 부탁할 때 카메라를 건네며 정중하게 물어볼 수 있습니다." }
+          ]
+        }
+      },
+      {
+        id: 3,
+        category: "food",
+        badge: "식사·문화·화장실",
+        title: "식당·카페·숙소 에티켓 & 화장실 이용 팁",
+        summary: "팁 문화 없음, 혼밥·주문 기준, 카페·신발 에티켓, 화장실 비밀번호/표기 안내입니다.",
+        detail: "한국 식당에는 팁 문화가 없고 기본 반찬은 호출 벨이나 셀프 코너를 이용하는 경우가 많습니다. 고기·전골류는 2인분 이상 주문 기준이 있을 수 있어 혼밥 시에는 분식·국밥·덮밥·푸드코트가 편합니다. 카페 키오스크·이용시간, 한옥/방의 신발 벗는 문화도 미리 확인하세요. 상가 화장실은 남녀 구분과 출입문 비밀번호 여부를 확인해야 합니다.",
+        ctaLabel: "에티켓·화장실 보기",
+        image: "./images/tip-food.png",
+        locationGuide: {
+          heading: "식당·카페·숙소 및 화장실 체크포인트",
+          items: [
+            { tag: "식당/혼밥", place: "팁 없음 · 호출 벨 · 2인 이상 주문 메뉴 유의", desc: "혼밥에는 김밥/분식, 국밥·칼국수, 덮밥·푸드코트 등이 무난합니다." },
+            { tag: "카페/숙소", place: "키오스크 주문 · 이용시간 · 신발 벗기", desc: "한옥이나 좌식 공간·숙소 입구에서는 신발을 벗는지 확인하세요." },
+            { tag: "화장실", place: "남/녀 표기 · 상가 비밀번호 · 비치품 확인", desc: "건물 화장실 잠금 비밀번호가 영수증에 적혀 있는 곳도 있습니다." }
+          ]
+        }
+      },
+      {
+        id: 14,
+        category: "entry",
+        badge: "입국 · 비자 · 세관",
+        title: "입국 체크포인트, 비자 확인 & 세관·면세 안내",
+        summary: "입국 절차와 여권 지참, 체류 비자 확인, 세관 반입·신고 및 면세 쇼핑 핵심입니다.",
+        detail: "출국 전 국적별 비자 및 입국 요건을 확인하고, 입국 후에도 면세(Tax-Free) 쇼핑이나 숙소·본인 확인을 위해 여권을 안전하게 소지하세요. 세관에서는 반입 금지·신고 대상 품목과 면세 한도 규정을 준수해야 합니다.",
+        ctaLabel: "입국·비자·세관 안내",
+        image: "./images/tip-sim.png",
+        locationGuide: {
+          heading: "입국·비자·세관 기본 체크포인트",
+          items: [
+            { tag: "입국 체크", place: "입국 심사 & 신분/여권 확인", desc: "택스리펀 및 숙소 체크인 등을 위해 여권 관리에 유의하세요." },
+            { tag: "비자 확인", place: "무비자/전자여행허가/비자 요건 사전 확인", desc: "항공권 예약 전 체류 가능 자격과 기간을 확인하세요." },
+            { tag: "세관 & 면세", place: "반입 제한 품목 신고 & 면세 한도 준수", desc: "동식물·축산물 등 반입 금지 품목과 세관 신고 대상 여부를 꼭 확인하세요." }
           ]
         },
         links: [
-          { label: "롯데렌터카 공식 사이트", url: "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
-          { label: "SK렌터카 공식 사이트", url: "https://www.skcarrental.com/eng/" }
+          { label: "관세청(Korea Customs)", url: "https://www.customs.go.kr/english/main.do" },
+          { label: "하이코리아(HiKorea)", url: "https://www.hikorea.go.kr/" }
+        ]
+      }
+    ]
+  }
+};
+  
         ]
       }
     ],
