@@ -5,7 +5,9 @@ const travelData = {
     heroSubtitle: "Essential survival tips, local apps, and smart hacks for your first trip to South Korea.",
     searchPlaceholder: "Search tips (e.g., Subway, T-money, Uber, Papago, AREX)...",
     readMore: "Read Full Guide",
-    footer: "© 2026 Korisky Trip Guide. Built for travelers exploring South Korea.",
+    footer: "© 2026 Korisky Trip Guide. Personal travel guide for South Korea.",
+    footerCopyright: "All rights reserved. Personal project content and guides are protected by copyright.",
+    footerInquiryLabel: "Sponsorship & Partnership Inquiries:",
     navTips: "Travel Tips",
     navPlanner: "FX · Itineraries · Budget",
     navDestinations: "Regional Spots",
@@ -103,7 +105,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
         ]
       },
@@ -351,7 +354,9 @@ const travelData = {
     heroSubtitle: "한국을 처음 방문하는 여행자를 위한 필수 앱, 교통, 문화, 생존 가이드.",
     searchPlaceholder: "팁 검색 (예: 지하철, 티머니, 우버, 파파고, 공항철도)...",
     readMore: "자세히 보기",
-    footer: "© 2026 Korisky Trip Guide. 한국 여행자를 위한 실전 가이드.",
+    footer: "© 2026 Korisky Trip Guide. 개인 여행 가이드 사이트.",
+    footerCopyright: "All rights reserved. 개인 사이트의 콘텐츠 및 여행 가이드 저작권은 보호받습니다.",
+    footerInquiryLabel: "협찬 · 제휴 문의:",
     navTips: "여행 팁",
     navPlanner: "환율 · 일정 · 예산",
     navDestinations: "지역별 추천 여행지",
@@ -449,7 +454,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "네이버 파파고(Papago)", url: "https://papago.naver.com/" },
-          { label: "카카오 T", url: "https://www.kakaomobility.com/" },
+          { label: "카카오 T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "카카오 T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "우버 코리아(Uber Korea)", url: "https://www.uber.com/kr/ko/" }
         ]
       },
@@ -697,7 +703,9 @@ const travelData = {
     heroSubtitle: "初めての韓国旅行に役立つ必須アプリ、交通、マナー、現地ハックをまとめました。",
     searchPlaceholder: "ヒントを検索（例：地下鉄、T-money、Uber、Papago、AREX）...",
     readMore: "詳細を見る",
-    footer: "© 2026 Korisky Trip Guide. 韓国を旅する人のための実践ガイド。",
+    footer: "© 2026 Korisky Trip Guide. 個人運営の韓国旅行ガイドサイト。",
+    footerCopyright: "All rights reserved. 個人サイトに掲載されたコンテンツおよびガイドの著作権は保護されています。",
+    footerInquiryLabel: "協賛・提携に関するお問い合わせ:",
     navTips: "旅行のヒント",
     navPlanner: "為替・日程・予算",
     navDestinations: "地域別おすすめ",
@@ -795,7 +803,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
         ]
       },
@@ -1043,7 +1052,9 @@ const travelData = {
     heroSubtitle: "ทริคเอาตัวรอด แอปท้องถิ่น การเดินทาง และวัฒนธรรมสำคัญสำหรับทริปแรกในเกาหลีใต้",
     searchPlaceholder: "ค้นหาทริค (เช่น รถไฟฟ้า, T-money, Uber, Papago, AREX)...",
     readMore: "ดูรายละเอียด",
-    footer: "© 2026 Korisky Trip Guide คู่มือเที่ยวเกาหลีใต้สำหรับนักเดินทาง",
+    footer: "© 2026 Korisky Trip Guide เว็บไซต์คู่มือเที่ยวเกาหลีส่วนตัว",
+    footerCopyright: "All rights reserved. เนื้อหาและคู่มือในเว็บไซต์ส่วนตัวนี้ได้รับการคุ้มครองลิขสิทธิ์",
+    footerInquiryLabel: "ติดต่อสปอนเซอร์และพันธมิตร:",
     navTips: "ทริคท่องเที่ยว",
     navPlanner: "เรทเงิน · แพลน · งบประมาณ",
     navDestinations: "สถานที่แนะนำตามภูมิภาค",
@@ -1141,7 +1152,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
         ]
       },
@@ -1371,7 +1383,7 @@ const travelData = {
         { item: "ค่าโดยสารเริ่มต้นรถไฟใต้ดิน/รถเมล์", price: "~₩1,400–₩1,550" },
         { item: "อาหารจานเดียว / คิมบับ / บิบิมบับ", price: "₩8,000–₩13,000" },
         { item: "ไก่ทอดเกาหลี (ทั้งตัวโดยประมาณ)", price: "₩18,000–₩24,000" },
-        { item: "กาแฟ อเมริกาโน่ / ลาเต้", price: "₩4,500–₩6,500" },
+        { item: "กาแฟ อเมริกาโน่ / ลำเต้", price: "₩4,500–₩6,500" },
         { item: "ปิ้งย่างเกาหลีมื้อเย็น (ต่อคน)", price: "₩18,000–₩30,000" }
       ],
       taxiSectionTitle: "ค่าแท็กซี่เริ่มต้นตามเมือง (อ้างอิง)",
@@ -1389,7 +1401,9 @@ const travelData = {
     heroSubtitle: "Consejos esenciales, apps locales y trucos prácticos para tu primer viaje a Corea del Sur.",
     searchPlaceholder: "Buscar consejos (ej. Metro, T-money, Uber, Papago, AREX)...",
     readMore: "Leer guía completa",
-    footer: "© 2026 Korisky Trip Guide. Guía práctica para viajeros en Corea del Sur.",
+    footer: "© 2026 Korisky Trip Guide. Sitio personal de guías de viaje por Corea del Sur.",
+    footerCopyright: "Todos los derechos reservados. El contenido y las guías de este sitio personal están protegidos por derechos de autor.",
+    footerInquiryLabel: "Consultas de patrocinio y alianzas:",
     navTips: "Consejos",
     navPlanner: "Tipo de cambio · Rutas · Presupuesto",
     navDestinations: "Destinos por región",
@@ -1487,7 +1501,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
         ]
       },
@@ -1735,7 +1750,9 @@ const travelData = {
     heroSubtitle: "نصائح أساسية وتطبيقات محلية وحيل ذكية لرحلتك الأولى إلى كوريا الجنوبية.",
     searchPlaceholder: "ابحث عن نصيحة (مثل: المترو، T-money، Uber، Papago، AREX)...",
     readMore: "اقرأ الدليل الكامل",
-    footer: "© 2026 Korisky Trip Guide. دليل عملي للمسافرين إلى كوريا الجنوبية.",
+    footer: "© 2026 Korisky Trip Guide. موقع شخصي لأدلة السفر إلى كوريا الجنوبية.",
+    footerCopyright: "جميع الحقوق محفوظة. المحتوى والأدلة في هذا الموقع الشخصي محمية بموجب حقوق النشر.",
+    footerInquiryLabel: "استفسارات الرعاية والشراكات:",
     navTips: "نصائح السفر",
     navPlanner: "العملات · الجداول · الميزانية",
     navDestinations: "وجهات حسب المنطقة",
@@ -1833,7 +1850,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
         ]
       },
@@ -2081,7 +2099,9 @@ const travelData = {
     heroSubtitle: "Главные советы по выживанию, полезные приложения и лайфхаки для первой поездки в Южную Корею.",
     searchPlaceholder: "Поиск советов (например: метро, T-money, Uber, Papago, AREX)...",
     readMore: "Подробнее",
-    footer: "© 2026 Korisky Trip Guide. Практический гид для путешественников по Южной Корее.",
+    footer: "© 2026 Korisky Trip Guide. Личный путеводитель по Южной Корее.",
+    footerCopyright: "Все права защищены. Материалы и путеводители этого личного сайта защищены авторским правом.",
+    footerInquiryLabel: "По вопросам спонсорства и сотрудничества:",
     navTips: "Советы",
     navPlanner: "Курсы · Маршруты · Бюджет",
     navDestinations: "Места по регионам",
@@ -2179,7 +2199,8 @@ const travelData = {
         image: "./images/tip-taxi.png",
         links: [
           { label: "Naver Papago", url: "https://papago.naver.com/" },
-          { label: "Kakao T", url: "https://www.kakaomobility.com/" },
+          { label: "Kakao T (Google Play)", url: "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+          { label: "Kakao T (App Store)", url: "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
           { label: "Uber Korea", url: "https://www.uber.com/global/en/cities/seoul/" }
         ]
       },
