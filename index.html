@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YQLSYFX8JF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-YQLSYFX8JF');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Korisky Trip Guide | Essential Korea Travel Tips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700;900&family=Noto+Sans+KR:wght@400;600;700;900&family=Noto+Sans+Thai:wght@400;600;700;900&family=Noto+Sans:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans', 'Noto Sans KR', 'Noto Sans JP', 'Noto Sans Thai', 'Noto Naskh Arabic', sans-serif;
+    }
+    .hero-bright {
+      background-color: #FAF8F5;
+      background-image:
+        radial-gradient(ellipse at center, rgba(255, 253, 250, 0.52) 0%, rgba(255, 253, 250, 0.12) 55%, rgba(255, 253, 250, 0) 85%),
+        linear-gradient(to bottom, rgba(250, 248, 245, 0) 75%, rgba(250, 248, 245, 0.96) 100%),
+        url('./images/hero-bright.png');
+      background-position: center top;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    @media (max-width: 640px) {
+      .hero-bright {
+        min-height: auto;
+        background-size: contain;
+        background-position: center 64px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#FAF8F5] text-slate-800 antialiased selection:bg-rose-500 selection:text-white">
+
+  <header class="fixed top-0 w-full z-40 bg-white/85 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-1.5 sm:gap-2">
+      <a href="#" onclick="switchView('tips', false)" class="flex items-center gap-1.5 sm:gap-2.5 font-black text-sm sm:text-xl tracking-tight shrink-0">
+        <img
+          src="./images/logo.png"
+          alt="Korisky Logo"
+          class="w-7 h-7 sm:w-9 sm:h-9 rounded-full object-cover object-top border border-rose-200 shadow-sm shrink-0"
+        />
+        <span class="flex items-center gap-1.5">
+          <span class="text-rose-600">KORISKY</span>
+          <span class="text-slate-900 hidden md:inline">TRIP GUIDE</span>
+        </span>
+      </a>
+
+      <div id="lang-switcher" dir="ltr" class="flex items-center gap-0.5 sm:gap-1 bg-stone-100/90 p-1 rounded-full border border-stone-200/80 shadow-inner overflow-x-auto max-w-full">
+        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          EN
+        </button>
+        <button type="button" onclick="setLanguage('ko')" data-lang="ko" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          한국어
+        </button>
+        <button type="button" onclick="setLanguage('ja')" data-lang="ja" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          日本語
+        </button>
+        <button type="button" onclick="setLanguage('th')" data-lang="th" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          ไทย
+        </button>
+        <button type="button" onclick="setLanguage('es')" data-lang="es" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          Español
+        </button>
+        <button type="button" onclick="setLanguage('ar')" data-lang="ar" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          العربية
+        </button>
+        <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          Русский
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-bright min-h-[72vh] flex items-center justify-center text-center px-5 pt-24 pb-12 border-b border-stone-200/70">
+    <div class="max-w-3xl mx-auto" data-aos="zoom-out" data-aos-duration="850">
+      <span id="hero-badge" class="inline-block px-4 py-1.5 mb-4 rounded-full text-xs font-bold tracking-widest uppercase bg-white/90 text-rose-600 border border-rose-200 shadow-sm">
+        South Korea First-Timer's Handbook
+      </span>
+      <h1 id="hero-title" class="text-4xl md:text-6xl font-black tracking-tight text-slate-900 mb-5 leading-tight [text-shadow:0_2px_14px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.9)]">
+        Experience the Pulse of Korea
+      </h1>
+      <p id="hero-subtitle" class="text-lg md:text-xl text-slate-900 font-semibold mb-8 max-w-2xl mx-auto leading-relaxed [text-shadow:0_1px_12px_rgba(255,255,255,0.95),0_0_4px_rgba(255,255,255,0.9)]">
+        Essential survival tips, local apps, and smart hacks for your first trip to South Korea.
+      </p>
+
+      <div class="max-w-xl mx-auto relative">
+        <input 
+          type="text" 
+          id="search-input" 
+          placeholder="Search tips..." 
+          class="w-full px-6 py-4 rounded-full bg-white border border-stone-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-rose-500 focus:ring-4 focus:ring-rose-500/15 shadow-lg"
+        />
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-5 py-10">
+    <!-- 중앙 상단: 여행 팁 / 환율·일정·예산 / 지역별 추천 여행지 탭 -->
+    <div class="flex justify-center mb-8">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 p-2 rounded-3xl bg-white/95 border border-stone-200/90 shadow-md">
+        <button
+          id="nav-btn-tips"
+          type="button"
+          data-view="tips"
+          onclick="switchView('tips', false)"
+          class="view-nav-btn group flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-black transition-all duration-300">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center bg-rose-100 text-rose-600 group-hover:scale-105 transition-transform">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+            </svg>
+          </span>
+          <span class="view-nav-label">여행 팁</span>
+        </button>
+
+        <button
+          id="nav-btn-planner"
+          type="button"
+          data-view="planner"
+          onclick="switchView('planner', false)"
+          class="view-nav-btn group flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-black transition-all duration-300">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center bg-amber-100 text-amber-700 group-hover:scale-105 transition-transform">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+              <path d="M12 7v5l3 3"></path>
+            </svg>
+          </span>
+          <span class="view-nav-label">환율 · 일정 · 예산</span>
+        </button>
+
+        <button
+          id="nav-btn-destinations"
+          type="button"
+          data-view="destinations"
+          onclick="switchView('destinations', false)"
+          class="view-nav-btn group flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-black transition-all duration-300">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center bg-emerald-100 text-emerald-700 group-hover:scale-105 transition-transform">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </span>
+          <span class="view-nav-label">지역별 추천 여행지</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 섹션 1: 기존 여행 팁 ('전체 보기' 카테고리 버튼 + 카드 리스트) -->
+    <div id="tips-view">
+      <div id="category-buttons" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
+      <div id="tips-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+
+    <!-- 섹션 2: 실시간 환율 · 물가/택시요금/예산 계산기 뷰 -->
+    <div id="planner-view" class="hidden space-y-14 scroll-mt-20">
+      <section id="fx-section"></section>
+      <section id="budget-section"></section>
+    </div>
+
+    <!-- 섹션 3: 지역별 추천 여행 일정 뷰 -->
+    <div id="destinations-view" class="hidden scroll-mt-20">
+      <section id="itinerary-section"></section>
+    </div>
+  </main>
+
+  <div id="tip-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-white border border-stone-200 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl my-8">
+      <div class="relative h-56 sm:h-64">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+        <button type="button" id="close-modal" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-rose-600 hover:text-white flex items-center justify-center font-bold shadow-md transition-colors">
+          ✕
+        </button>
+      </div>
+      <div class="p-6 sm:p-7 relative">
+        <span id="modal-badge" class="inline-block bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 shadow-sm"></span>
+        <h2 id="modal-title" class="text-2xl font-bold text-slate-900 mb-3"></h2>
+        <p id="modal-detail" class="text-slate-600 leading-relaxed text-sm sm:text-base mb-5"></p>
+        <div id="modal-extra" class="hidden space-y-4 mb-5"></div>
+        <div id="modal-links" class="hidden flex flex-wrap gap-2.5 pt-4 border-t border-stone-200"></div>
+
+        <!-- 팝업 하단 '닫기' 버튼 -->
+        <div class="mt-6 pt-4 border-t border-stone-200">
+          <button
+            id="modal-close-btn"
+            type="button"
+            onclick="closeModal()"
+            class="w-full py-3 px-4 rounded-2xl bg-slate-900 hover:bg-rose-600 active:scale-[0.99] text-white text-sm font-extrabold transition-all shadow-sm">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 일차별 GIF / 이미지 클릭 확대 라이트박스 (다시 클릭 시 닫힘) -->
+  <div
+    id="photo-lightbox"
+    onclick="closePhotoLightbox()"
+    class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4 cursor-zoom-out">
+    <div class="max-w-3xl w-full flex flex-col items-center gap-3">
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        onclick="event.stopPropagation(); closePhotoLightbox();"
+        class="max-h-[82vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl border border-white/20 cursor-zoom-out"
+      />
+      <p id="lightbox-caption" class="text-xs sm:text-sm font-semibold text-white/90 text-center"></p>
+    </div>
+  </div>
+
+  <footer class="bg-white border-t border-stone-200 py-10 px-5 text-center text-slate-500 text-sm">
+    <div class="max-w-4xl mx-auto space-y-2">
+      <p id="footer-text">© 2026 Korisky Trip Guide. Personal travel guide for South Korea.</p>
+      <p id="footer-copyright" class="text-xs text-slate-400">
+        All rights reserved. Personal project content and guides are protected by copyright.
+      </p>
+      <p class="text-xs text-slate-600 pt-1">
+        <span id="footer-inquiry-label">Sponsorship &amp; Partnership Inquiries:</span>
+        <a
+          id="footer-inquiry-email"
+          href="mailto:koriskytrip@gmail.com"
+          dir="ltr"
+          class="font-bold text-rose-600 hover:text-rose-700 underline underline-offset-4 ml-1">
+          koriskytrip@gmail.com
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="data-en.js?v=17"></script>
+  <script src="data-ko.js?v=17"></script>
+  <script src="data-ja.js?v=17"></script>
+  <script src="data-th.js?v=17"></script>
+  <script src="data-es.js?v=17"></script>
+  <script src="data-ar.js?v=17"></script>
+  <script src="data-ru.js?v=17"></script>
+  <script src="fx-budget.js?v=17"></script>
+  <script src="itineraries-modal.js?v=17"></script>
+  <script src="app.js?v=17"></script>
+  <script>
+    AOS.init({ once: true, duration: 600 });
+  </script>
+</body>
+</html>
