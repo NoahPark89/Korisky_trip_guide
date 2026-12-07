@@ -536,10 +536,10 @@ travelData["ja"] = {
   },
   "itineraries": {
     "sectionTitle": "地域別おすすめ旅行プラン",
-    "sectionSubtitle": "ソウル・釜山・江原道・済州島・仁川・全羅道・大田のモデルコースと交通・片道目安運賃です。",
+    "sectionSubtitle": "ソウル・釜山・江原道・済州島・仁川（松島・月尾島・江華島）・京畿北部・全羅道・大田のモデルコースと交通・目安運賃です。",
     "openBtn": "日別プランを見る",
-    "transitLabel": "公共交通機関",
-    "fareLabel": "片道目安運賃",
+    "transitLabel": "公共交通機関・移動手段",
+    "fareLabel": "目安運賃",
     "plans": [
       {
         "id": "seoul-4d",
@@ -690,27 +690,118 @@ travelData["ja"] = {
         ]
       },
       {
-        "id": "incheon-2d",
+        "id": "incheon-ganghwa-1n2d",
         "badge": "仁川 · 1泊2日",
-        "title": "仁川チャイナタウン＆松島1泊2日",
-        "summary": "空港近くで移動しやすいチャイナタウン、松島セントラルパーク、月尾島コース。",
-        "image": "./images/city-incheon.png",
+        "title": "仁川（松島・月尾島）＋江華島 1泊2日コース",
+        "summary": "1日目は松島セントラルパーク・チャイナタウン・月尾島海岸、2日目は江華島（伝灯寺大雄殿・摩尼山）を巡る1泊2日プランです。",
+        "image": "./images/incheon-day1-songdo-chinatown.gif",
         "days": [
           {
             "day": "1日目",
-            "title": "仁川チャイナタウン＆松島セントラルパーク",
-            "detail": "チャイナタウンや松月洞童話村 → 夜は松島セントラルパークを散策。",
-            "transit": "地下鉄1号線（仁川駅）＋仁川地下鉄1号線（セントラルパーク駅）またはバス",
+            "title": "松島セントラルパーク・チャイナタウン・月尾島",
+            "detail": "チャイナタウン・松月洞と松島セントラルパークの水辺散策 → 月尾島の海辺と観覧車ビュー → 仁川市内または江華島入口付近に宿泊。",
+            "transit": "地下鉄1号線（仁川駅）＋仁川地下鉄1号線（セントラルパーク駅）＆仁川市内バス",
+            "oneWayFare": "地下鉄・バス 約₩1,400〜₩1,650 / タクシー 約₩7,000〜₩18,000",
+            "image": "./images/incheon-day1-songdo-chinatown.gif"
+          },
+          {
+            "day": "2日目",
+            "title": "江華島 伝灯寺大雄殿・摩尼山 → 帰路",
+            "detail": "江華島へ移動 → 伝灯寺大雄殿を見学 → 摩尼山トレイル散策後に帰路へ。島内バスは本数が少ないためレンタカーまたは区間タクシー利用がおすすめです。",
+            "transit": "広域・市外バスまたはレンタカー ＋ 江華島内タクシー・車移動",
+            "oneWayFare": "バス 約₩2,500〜₩5,500 / 島内タクシー 約₩10,000〜₩25,000 / レンタカー 1日 約₩45,000〜₩80,000",
+            "image": "./images/incheon-ganghwa-jeondeungsa-daeungjeon.gif"
+          }
+        ]
+      },
+      {
+        "id": "incheon-ganghwa-2n3d",
+        "badge": "仁川 · 2泊3日",
+        "title": "仁川 都市・海辺＋江華島 ゆったり2泊3日コース",
+        "summary": "松島・月尾島と江華島の伝灯寺大雄殿・摩尼山を無理なく巡る2泊3日のゆとりプランです。",
+        "image": "./images/incheon-day2-seaside-airport.gif",
+        "days": [
+          {
+            "day": "1日目",
+            "title": "松島セントラルパーク＆チャイナタウン",
+            "detail": "チャイナタウン散策 → 夜は松島セントラルパークの夜景散歩 → 仁川市内泊。",
+            "transit": "地下鉄1号線＋仁川地下鉄1号線または市内バス",
             "oneWayFare": "約₩1,400〜₩1,650",
             "image": "./images/incheon-day1-songdo-chinatown.gif"
           },
           {
             "day": "2日目",
-            "title": "海辺エリア＆仁川空港へ",
-            "detail": "海辺で過ごしたあと仁川国際空港へスムーズに移動。",
-            "transit": "仁川市内バス（2・15・45）＋AREXまたは空港バス",
-            "oneWayFare": "約₩1,500〜₩4,500",
-            "image": "./images/incheon-day2-seaside-airport.gif"
+            "title": "月尾島海岸 → 江華島 伝灯寺大雄殿",
+            "detail": "月尾島の海辺散策後に江華島へ → 伝灯寺大雄殿見学と海辺カフェ休憩 → 江華島泊。",
+            "transit": "仁川市内バス（2・15・45）＆江華方面バスまたはレンタカー",
+            "oneWayFare": "バス 約₩1,500〜₩5,000 / 江華タクシー 約₩10,000〜₩25,000",
+            "image": "./images/incheon-ganghwa-jeondeungsa-daeungjeon.gif"
+          },
+          {
+            "day": "3日目",
+            "title": "江華島 摩尼山散策・帰路",
+            "detail": "摩尼山の散策・トレッキング後、仁川空港またはソウル首都圏へ戻ります。",
+            "transit": "江華島内バス・タクシーまたはレンタカー → AREX／広域・市外バス",
+            "oneWayFare": "バス 約₩1,500〜₩5,500 / レンタカー 1日換算 約₩45,000〜₩80,000",
+            "image": "./images/incheon-ganghwa-manisan.gif"
+          }
+        ]
+      },
+      {
+        "id": "gyeonggi-bukbu-1n2d",
+        "badge": "京畿北部 · 1泊2日",
+        "title": "京畿北部 西→東 コア周遊1泊2日（レンタカー推奨）",
+        "summary": "坡州・高陽（一山）・東豆川・抱川の移動距離と交通事情を考慮し、西から東へ効率よく巡る1泊2日プランです。",
+        "image": "./images/gyeonggi-bukbu-goyang-ilsan-lake-park.gif",
+        "days": [
+          {
+            "day": "1日目",
+            "title": "高陽（一山）・坡州（西部エリア）",
+            "detail": "一山湖水公園散歩 → 坡州出版都市ブックカフェ巡り → 午後は馬場湖水吊り橋または臨津閣平和ヌリ・DMZゴンドラのいずれか1か所に集中 → 坡州／高陽泊。",
+            "transit": "レンタカー推奨（1日 約₩45,000〜₩85,000＋燃料・通行料）または鉄道・バス＋郊外タクシー",
+            "oneWayFare": "鉄道・バス 約₩2,000〜₩3,500 / 郊外タクシー 約₩10,000〜₩25,000 / レンタカー 1日 約₩45,000〜₩85,000",
+            "image": "./images/gyeonggi-bukbu-goyang-ilsan-lake-park.gif"
+          },
+          {
+            "day": "2日目",
+            "title": "東豆川・抱川 → 帰路（北東部エリア）",
+            "detail": "坡州／高陽出発 → 東豆川ニジモリスタジオ見学＆ランチ → 抱川へ移動し抱川アートバレーまたはテラファンタジアの1か所を見学 → ソウル首都圏へ帰路。",
+            "transit": "レンタカー直行推奨（坡州→東豆川→抱川は公共交通の乗継負担が大きいため）または市外・広域バス＋抱川タクシー",
+            "oneWayFare": "バス 約₩4,000〜₩7,000 / 抱川タクシー 約₩12,000〜₩25,000（レンタカー推奨）",
+            "image": "./images/gyeonggi-bukbu-dongducheon-nijimori-studio.gif"
+          }
+        ]
+      },
+      {
+        "id": "gyeonggi-bukbu-2n3d",
+        "badge": "京畿北部 · 2泊3日",
+        "title": "京畿北部 全エリアゆったり2泊3日コース",
+        "summary": "一山・坡州・東豆川・抱川の主要スポットを移動疲れを抑えて巡る2泊3日のゆとりプランです。",
+        "image": "./images/gyeonggi-bukbu-haengjusanseong-sunset.gif",
+        "days": [
+          {
+            "day": "1日目",
+            "title": "高陽（一山湖水公園・幸州山城）・坡州へ",
+            "detail": "一山湖水公園散策 → 幸州山城の夕景ウォーク → 坡州出版都市・臨津閣平和ヌリ周辺見学 → 坡州／高陽泊。",
+            "transit": "鉄道・バスまたはレンタカー",
+            "oneWayFare": "鉄道・バス 約₩2,000〜₩4,000 / 区間タクシー 約₩10,000〜₩20,000",
+            "image": "./images/gyeonggi-bukbu-haengjusanseong-sunset.gif"
+          },
+          {
+            "day": "2日目",
+            "title": "坡州 → 東豆川 → 抱川移動",
+            "detail": "坡州出発（馬場湖水吊り橋連携） → 東豆川ニジモリスタジオ → 抱川へ移動し抱川アートバレー見学 → 抱川泊。",
+            "transit": "レンタカー（48〜72時間 約₩90,000〜₩250,000台＋燃料・通行料）またはバス＋郊外タクシー",
+            "oneWayFare": "レンタカー 1日換算 約₩45,000〜₩85,000 / 郊外タクシー 約₩12,000〜₩25,000",
+            "image": "./images/pocheon-art-valley.gif"
+          },
+          {
+            "day": "3日目",
+            "title": "抱川テラファンタジア・帰路",
+            "detail": "抱川テラファンタジア見学＆カフェタイム → ソウル首都圏へ戻ります。",
+            "transit": "レンタカー返却または広域・市外バス＋抱川タクシー",
+            "oneWayFare": "バス 約₩4,000〜₩7,000 / 抱川タクシー 約₩12,000〜₩25,000",
+            "image": "./images/pocheon-terra-fantasia.gif"
           }
         ]
       },
@@ -776,7 +867,7 @@ travelData["ja"] = {
   },
   "destinations": {
     "sectionTitle": "地域別おすすめ旅行先",
-    "sectionSubtitle": "ソウル・釜山・江原道・済州島・仁川・全羅道・大田のプランを確認できます。",
+    "sectionSubtitle": "ソウル・釜山・江原道・済州島・仁川（松島・月尾島・江華島）・京畿北部・全羅道・大田のプランを確認できます。",
     "spots": []
   },
   "budget": {
