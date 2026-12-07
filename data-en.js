@@ -536,10 +536,10 @@ travelData["en"] = {
   },
   "itineraries": {
     "sectionTitle": "Recommended Itineraries by Region",
-    "sectionSubtitle": "Explore Seoul, Busan, Gangwon, Jeju, Incheon, Jeolla, and Daejeon with public transit routes and one-way fares.",
+    "sectionSubtitle": "Explore Seoul, Busan, Gangwon, Jeju, Incheon (Songdo, Wolmido & Ganghwa-do), Northern Gyeonggi, Jeolla, and Daejeon with transport & estimated fares.",
     "openBtn": "View Day-by-Day Plan",
-    "transitLabel": "Public Transit",
-    "fareLabel": "Est. One-Way Fare",
+    "transitLabel": "Public Transit & Transport",
+    "fareLabel": "Est. Fare",
     "plans": [
       {
         "id": "seoul-4d",
@@ -690,27 +690,118 @@ travelData["en"] = {
         ]
       },
       {
-        "id": "incheon-2d",
+        "id": "incheon-ganghwa-1n2d",
         "badge": "INCHEON · 1N 2D",
-        "title": "Incheon Chinatown, Songdo & Coastal 2-Day Route",
-        "summary": "Easy access near the airport: Chinatown & Jajangmyeon, Songdo Central Park, and Wolmido.",
-        "image": "./images/city-incheon.png",
+        "title": "Incheon (Songdo & Wolmido) + Ganghwa-do 1N 2D Route",
+        "summary": "Day 1 Songdo Central Park, Chinatown & Wolmido coast, followed by Day 2 Ganghwa-do (Jeondeungsa Daeungjeon & Mani Mountain).",
+        "image": "./images/incheon-day1-songdo-chinatown.gif",
         "days": [
           {
             "day": "Day 1",
-            "title": "Incheon Chinatown & Songdo Central Park",
-            "detail": "Explore Incheon Chinatown & Songwol-dong Fairy Tale Village → Evening walk at Songdo Central Park.",
-            "transit": "Seoul Subway Line 1 (Incheon Stn.) + Incheon Subway Line 1 (Central Park Stn.) or Bus",
+            "title": "Songdo Central Park, Chinatown & Wolmido Coast",
+            "detail": "Chinatown & Songwol-dong + Songdo Central Park canal walk → Wolmido seaside promenade & Ferris wheel views → Stay in Incheon city or near Ganghwa.",
+            "transit": "Subway Line 1 (Incheon Stn.) + Incheon Subway Line 1 (Central Park Stn.) & Incheon City Bus",
+            "oneWayFare": "Subway/Bus ~₩1,400–₩1,650 / Local Taxi ~₩7,000–₩18,000",
+            "image": "./images/incheon-day1-songdo-chinatown.gif"
+          },
+          {
+            "day": "Day 2",
+            "title": "Ganghwa-do Jeondeungsa Daeungjeon & Mani Mountain → Return",
+            "detail": "Head to Ganghwa-do → Visit Jeondeungsa Daeungjeon Hall → Walk Mani Mountain trails before returning. Rental car or local taxis are recommended on Ganghwa-do due to sparse bus intervals.",
+            "transit": "Intercity/Express Bus or Rental Car + Ganghwa local taxis/driving",
+            "oneWayFare": "Bus ~₩2,500–₩5,500 / Ganghwa Taxi ~₩10,000–₩25,000 / Rental Car ~₩45,000–₩80,000/day",
+            "image": "./images/incheon-ganghwa-jeondeungsa-daeungjeon.gif"
+          }
+        ]
+      },
+      {
+        "id": "incheon-ganghwa-2n3d",
+        "badge": "INCHEON · 2N 3D",
+        "title": "Incheon City/Coast + Ganghwa-do Relaxed 2N 3D Route",
+        "summary": "A relaxed 3-day itinerary pairing Songdo and Wolmido with Jeondeungsa Daeungjeon and Mani Mountain on Ganghwa-do.",
+        "image": "./images/incheon-day2-seaside-airport.gif",
+        "days": [
+          {
+            "day": "Day 1",
+            "title": "Songdo Central Park & Chinatown",
+            "detail": "Chinatown food & stroll → Evening walk around Songdo Central Park → Overnight in Incheon.",
+            "transit": "Subway Line 1 + Incheon Subway Line 1 or City Bus",
             "oneWayFare": "~₩1,400–₩1,650",
             "image": "./images/incheon-day1-songdo-chinatown.gif"
           },
           {
             "day": "Day 2",
-            "title": "Wolmido / Yeongjong Seaside & Airport",
-            "detail": "Seaside walk & seafood lunch → Smooth transfer to Incheon International Airport.",
-            "transit": "Incheon Bus (2, 15, 45) + AREX or Airport Bus to Incheon Airport",
-            "oneWayFare": "~₩1,500–₩4,500",
-            "image": "./images/incheon-day2-seaside-airport.gif"
+            "title": "Wolmido Coast → Ganghwa-do Jeondeungsa Daeungjeon",
+            "detail": "Wolmido seaside walk then head to Ganghwa-do → Visit Jeondeungsa Daeungjeon Hall & coastal cafes → Overnight on Ganghwa-do.",
+            "transit": "Incheon Bus (2, 15, 45) & Ganghwa buses or Rental Car",
+            "oneWayFare": "Bus ~₩1,500–₩5,000 / Ganghwa Taxi ~₩10,000–₩25,000",
+            "image": "./images/incheon-ganghwa-jeondeungsa-daeungjeon.gif"
+          },
+          {
+            "day": "Day 3",
+            "title": "Ganghwa-do Mani Mountain Walk & Return",
+            "detail": "Morning trail walk on Mani Mountain → Return to Incheon Airport or Seoul/capital area.",
+            "transit": "Ganghwa bus/taxi or Rental Car → AREX / Intercity & Express Bus",
+            "oneWayFare": "Bus ~₩1,500–₩5,500 / Rental Car ~₩45,000–₩80,000/day",
+            "image": "./images/incheon-ganghwa-manisan.gif"
+          }
+        ]
+      },
+      {
+        "id": "gyeonggi-bukbu-1n2d",
+        "badge": "NORTHERN GYEONGGI · 1N 2D",
+        "title": "Northern Gyeonggi West-to-East Compact 1N 2D Route",
+        "summary": "A practical west-to-east route across Paju, Goyang (Ilsan), Dongducheon, and Pocheon accounting for wide distances and transit gaps (rental car recommended).",
+        "image": "./images/gyeonggi-bukbu-goyang-ilsan-lake-park.gif",
+        "days": [
+          {
+            "day": "Day 1",
+            "title": "Goyang (Ilsan) & Paju (West Zone)",
+            "detail": "Walk Ilsan Lake Park → Paju Book City book cafes & stroll → Focus on one major spot in the afternoon (Majang Lake Suspension Bridge or Imjingak Pyeonghwa Nuri / DMZ Gondola) → Overnight in Paju or Goyang.",
+            "transit": "Rental car recommended (~₩45,000–₩85,000/day + fuel/tolls) or rail/bus + taxis to outlying spots",
+            "oneWayFare": "Rail/Bus ~₩2,000–₩3,500 / Outlying Taxi ~₩10,000–₩25,000 / Rental Car ~₩45,000–₩85,000/day",
+            "image": "./images/gyeonggi-bukbu-goyang-ilsan-lake-park.gif"
+          },
+          {
+            "day": "Day 2",
+            "title": "Dongducheon & Pocheon → Return",
+            "detail": "Depart Paju/Goyang → Visit Nijimori Studio in Dongducheon & lunch → Head to Pocheon and focus on one spot (Pocheon Art Valley or Terra Fantasia) → Return to Seoul/capital area.",
+            "transit": "Rental car recommended (public transit transfers between Paju, Dongducheon, and Pocheon are cumbersome) or intercity/wide-area bus + Pocheon taxi",
+            "oneWayFare": "Bus ~₩4,000–₩7,000 / Pocheon Taxi ~₩12,000–₩25,000 (Rental car preferred)",
+            "image": "./images/gyeonggi-bukbu-dongducheon-nijimori-studio.gif"
+          }
+        ]
+      },
+      {
+        "id": "gyeonggi-bukbu-2n3d",
+        "badge": "NORTHERN GYEONGGI · 2N 3D",
+        "title": "Northern Gyeonggi Relaxed All-Zone 2N 3D Route",
+        "summary": "A relaxed 3-day itinerary covering Ilsan, Paju, Dongducheon, and Pocheon with lighter daily driving and transfer stress.",
+        "image": "./images/gyeonggi-bukbu-haengjusanseong-sunset.gif",
+        "days": [
+          {
+            "day": "Day 1",
+            "title": "Goyang (Ilsan Lake Park & Haengjusanseong) · Start Paju",
+            "detail": "Stroll Ilsan Lake Park → Sunset views at Haengjusanseong Fortress → Paju Book City and Imjingak Pyeonghwa Nuri area → Overnight in Paju or Goyang.",
+            "transit": "Rail/Bus or Rental Car",
+            "oneWayFare": "Rail/Bus ~₩2,000–₩4,000 / Segment Taxi ~₩10,000–₩20,000",
+            "image": "./images/gyeonggi-bukbu-haengjusanseong-sunset.gif"
+          },
+          {
+            "day": "Day 2",
+            "title": "Paju → Dongducheon → Pocheon",
+            "detail": "Depart Paju (with Majang Lake Suspension Bridge) → Nijimori Studio in Dongducheon → Continue to Pocheon and visit Pocheon Art Valley → Overnight in Pocheon.",
+            "transit": "Rental car (~₩90,000–₩250,000 for 48–72h + fuel/tolls) or bus + taxis to outlying spots",
+            "oneWayFare": "Rental Car ~₩45,000–₩85,000/day equiv. / Outlying Taxi ~₩12,000–₩25,000",
+            "image": "./images/pocheon-art-valley.gif"
+          },
+          {
+            "day": "Day 3",
+            "title": "Pocheon Terra Fantasia & Return",
+            "detail": "Visit Terra Fantasia in Pocheon and enjoy a relaxed cafe stop → Return to Seoul/capital area.",
+            "transit": "Rental Car return or Wide-area/Intercity Bus + Pocheon Taxi",
+            "oneWayFare": "Bus ~₩4,000–₩7,000 / Pocheon Taxi ~₩12,000–₩25,000",
+            "image": "./images/pocheon-terra-fantasia.gif"
           }
         ]
       },
@@ -776,7 +867,7 @@ travelData["en"] = {
   },
   "destinations": {
     "sectionTitle": "Recommended Destinations by Region",
-    "sectionSubtitle": "Explore regional itineraries across Seoul, Busan, Gangwon, Jeju, Incheon, Jeolla, and Daejeon.",
+    "sectionSubtitle": "Explore regional itineraries across Seoul, Busan, Gangwon, Jeju, Incheon (Songdo, Wolmido & Ganghwa-do), Northern Gyeonggi, Jeolla, and Daejeon.",
     "spots": []
   },
   "budget": {
