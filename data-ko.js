@@ -747,32 +747,7 @@ travelData["ko"] = {
           }
         ]
       },
-      {
-        "id": "gyeonggi-bukbu-1n2d",
-        "badge": "경기 북부 · 1박 2일",
-        "title": "경기 북부 서→동 핵심 압축 코스 (렌터카 추천)",
-        "summary": "파주·고양(일산)·동두천·포천 이동 거리와 교통 여건을 반영해 1박 2일로 묶은 서→동 핵심 일정입니다.",
-        "image": "./images/gyeonggi-bukbu-goyang-ilsan-lake-park.gif",
-        "days": [
-          {
-            "day": "1일차",
-            "title": "고양(일산) · 파주 (서부 권역)",
-            "detail": "일산호수공원 산책 → 파주출판도시 북카페·산책 → 오후에는 마장호수 출렁다리 또는 임진각 평화누리·DMZ 곤돌라 중 1곳 집중 관람 → 파주/고양 숙박.",
-            "transit": "렌터카(1일 약 ₩45,000~₩85,000 + 유류비·통행료 권장) 또는 전철·버스 + 외곽 스팟 택시 연계",
-            "oneWayFare": "전철/버스 약 ₩2,000~₩3,500 / 외곽 택시 구간별 약 ₩10,000~₩25,000 / 렌터카 1일 약 ₩45,000~₩85,000",
-            "image": "./images/gyeonggi-bukbu-goyang-ilsan-lake-park.gif"
-          },
-          {
-            "day": "2일차",
-            "title": "동두천 · 포천 → 귀경 (북동부 권역)",
-            "detail": "파주/고양 출발 → 동두천 니지모리 스튜디오 관람 및 점심 → 포천 이동 후 포천아트밸리 또는 테라판타지아 중 1곳 관람 → 서울/수도권 복귀.",
-            "transit": "렌터카 직행 추천(파주→동두천→포천 대중교통 환승 부담 큼) 또는 시외·광역버스 + 포천 시내 택시",
-            "oneWayFare": "시외·광역버스 약 ₩4,000~₩7,000 / 포천 시내 택시 구간별 약 ₩12,000~₩25,000 (렌터카 연계 유리)",
-            "image": "./images/gyeonggi-bukbu-dongducheon-nijimori-studio.gif"
-          }
-        ]
-      },
-      {
+   {
         "id": "gyeonggi-bukbu-2n3d",
         "badge": "경기 북부 · 2박 3일",
         "title": "경기 북부 전 권역 여유 투어 코스",
@@ -801,7 +776,7 @@ travelData["ko"] = {
             "detail": "포천 테라판타지아 관람 및 여유로운 카페 타임 → 서울/수도권 복귀.",
             "transit": "렌터카 복귀 또는 광역·시외버스 + 포천 택시",
             "oneWayFare": "광역·시외버스 약 ₩4,000~₩7,000 / 포천 택시 약 ₩12,000~₩25,000",
-            "image": "./images/pocheon-art-valley.gif"
+            "image": "./images/pocheon-terra-fantasia.gif"
           }
         ]
       },
