@@ -15,7 +15,10 @@ const REGION_FILTERS = [
       th: "ทั้งหมด",
       es: "Todos",
       ar: "الكل",
-      ru: "Все"
+      ru: "Все",
+      zh: "全部",
+      fr: "Tout",
+      de: "Alle"
     },
     planIds: null
   },
@@ -28,7 +31,10 @@ const REGION_FILTERS = [
       th: "โซล",
       es: "Seúl",
       ar: "سيول",
-      ru: "Сеул"
+      ru: "Сеул",
+      zh: "首尔",
+      fr: "Séoul",
+      de: "Seoul"
     },
     planIds: ["seoul-4d"]
   },
@@ -41,7 +47,10 @@ const REGION_FILTERS = [
       th: "อินชอน",
       es: "Incheon",
       ar: "إنتشون",
-      ru: "Инчхон"
+      ru: "Инчхон",
+      zh: "仁川",
+      fr: "Incheon",
+      de: "Incheon"
     },
     planIds: ["incheon-ganghwa-1n2d", "incheon-ganghwa-2n3d"]
   },
@@ -54,7 +63,10 @@ const REGION_FILTERS = [
       th: "คยองกี",
       es: "Gyeonggi",
       ar: "غيونغي",
-      ru: "Кёнгидо"
+      ru: "Кёнгидо",
+      zh: "京畿道",
+      fr: "Gyeonggi",
+      de: "Gyeonggi"
     },
     planIds: ["gyeonggi-bukbu-2n3d", "gapyeong-1n2d", "gapyeong-2n3d", "yangpyeong-1n2d"]
   },
@@ -67,7 +79,10 @@ const REGION_FILTERS = [
       th: "คังวอน",
       es: "Gangwon",
       ar: "غانغوون",
-      ru: "Канвондо"
+      ru: "Канвондо",
+      zh: "江原道",
+      fr: "Gangwon",
+      de: "Gangwon"
     },
     planIds: ["gangwon-3d"]
   },
@@ -80,7 +95,10 @@ const REGION_FILTERS = [
       th: "ชุงชอง · แทจอน",
       es: "Chungcheong · Daejeon",
       ar: "تشيونغتشونغ · دايجون",
-      ru: "Чхунчхон · Тэджон"
+      ru: "Чхунчхон · Тэджон",
+      zh: "忠清·大田",
+      fr: "Chungcheong · Daejeon",
+      de: "Chungcheong · Daejeon"
     },
     planIds: ["daejeon-2d"]
   },
@@ -93,7 +111,10 @@ const REGION_FILTERS = [
       th: "ชอลลา",
       es: "Jeolla",
       ar: "جولا",
-      ru: "Чолладо"
+      ru: "Чолладо",
+      zh: "全罗道",
+      fr: "Jeolla",
+      de: "Jeolla"
     },
     planIds: ["jeolla-3d"]
   },
@@ -106,7 +127,10 @@ const REGION_FILTERS = [
       th: "คยองซัง · ปูซาน",
       es: "Gyeongsang · Busán",
       ar: "غيونغسانغ · بوسان",
-      ru: "Кёнсандо · Пусан"
+      ru: "Кёнсандо · Пусан",
+      zh: "庆尚道·釜山",
+      fr: "Gyeongsang · Pusan",
+      de: "Gyeongsang · Busan"
     },
     planIds: ["busan-3d"]
   },
@@ -119,7 +143,10 @@ const REGION_FILTERS = [
       th: "เชจู",
       es: "Jeju",
       ar: "جيجو",
-      ru: "Чеджу"
+      ru: "Чеджу",
+      zh: "济州岛",
+      fr: "Jeju",
+      de: "Jeju"
     },
     planIds: ["jeju-4d"]
   }
@@ -138,6 +165,9 @@ function getDefaultReadMoreLabel(lang) {
   if (lang === "es") return "Leer guía completa";
   if (lang === "ar") return "اقرأ الدليل الكامل";
   if (lang === "ru") return "Подробнее";
+  if (lang === "zh") return "查看详情";
+  if (lang === "fr") return "Lire le guide complet";
+  if (lang === "de") return "Vollständigen Guide lesen";
   return "Read Full Guide";
 }
 
@@ -148,6 +178,9 @@ function getCloseButtonLabel(lang) {
   if (lang === "es") return "Cerrar";
   if (lang === "ar") return "إغلاق";
   if (lang === "ru") return "Закрыть";
+  if (lang === "zh") return "关闭";
+  if (lang === "fr") return "Fermer";
+  if (lang === "de") return "Schließen";
   return "Close";
 }
 
