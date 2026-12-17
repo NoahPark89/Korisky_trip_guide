@@ -1,4 +1,4 @@
-const langOrder = ["en", "ko", "ja", "th", "es", "ar", "ru"];
+const langOrder = ["en", "ko", "ja", "th", "es", "ar", "ru", "zh", "fr", "de"];
 const langLabels = {
   en: "한국어",
   ko: "日本語",
@@ -6,7 +6,10 @@ const langLabels = {
   th: "Español",
   es: "العربية",
   ar: "Русский",
-  ru: "English"
+  ru: "中文",
+  zh: "Français",
+  fr: "Deutsch",
+  de: "English"
 };
 
 let currentView = "tips"; // "tips" | "planner" | "destinations"
