@@ -15,12 +15,12 @@
   <title>Korisky Trip Guide | Essential Korea Travel Tips</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700;900&family=Noto+Sans+KR:wght@400;600;700;900&family=Noto+Sans+Thai:wght@400;600;700;900&family=Noto+Sans:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700;900&family=Noto+Sans+KR:wght@400;600;700;900&family=Noto+Sans+SC:wght@400;600;700;900&family=Noto+Sans+Thai:wght@400;600;700;900&family=Noto+Sans:wght@400;600;700;900&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
   <style>
     body {
-      font-family: 'Noto Sans', 'Noto Sans KR', 'Noto Sans JP', 'Noto Sans Thai', 'Noto Naskh Arabic', sans-serif;
+      font-family: 'Noto Sans', 'Noto Sans KR', 'Noto Sans JP', 'Noto Sans SC', 'Noto Sans Thai', 'Noto Naskh Arabic', sans-serif;
     }
     .hero-bright {
       background-color: #FAF8F5;
@@ -79,6 +79,15 @@
         </button>
         <button type="button" onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
           Русский
+        </button>
+        <button type="button" onclick="setLanguage('zh')" data-lang="zh" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          中文
+        </button>
+        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          Français
+        </button>
+        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap">
+          Deutsch
         </button>
       </div>
     </div>
@@ -250,6 +259,9 @@
   <script src="data-es.js?v=17"></script>
   <script src="data-ar.js?v=17"></script>
   <script src="data-ru.js?v=17"></script>
+  <script src="data-zh.js?v=17"></script>
+  <script src="data-fr.js?v=17"></script>
+  <script src="data-de.js?v=17"></script>
   <script src="fx-budget.js?v=17"></script>
   <script src="itineraries-modal.js?v=17"></script>
   <script src="app.js?v=17"></script>
