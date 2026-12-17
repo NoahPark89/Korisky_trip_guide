@@ -12,6 +12,7 @@ const langLabels = {
 let currentView = "tips"; // "tips" | "planner" | "destinations"
 let currentLang = "en";
 let currentCategory = "all";
+let currentItineraryRegion = "all";
 let searchQuery = "";
 
 const tipsGrid = document.getElementById("tips-grid");
@@ -187,6 +188,14 @@ function renderPage() {
 function selectCategory(catId) {
   currentCategory = catId;
   renderPage();
+}
+
+function selectItineraryRegion(regionId) {
+  currentItineraryRegion = regionId || "all";
+  renderItinerariesSection();
+  if (window.AOS) {
+    window.AOS.refresh();
+  }
 }
 
 document.addEventListener("keydown", (e) => {
