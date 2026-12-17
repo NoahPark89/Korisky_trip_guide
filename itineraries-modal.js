@@ -5,6 +5,131 @@ const modalTitle = document.getElementById("modal-title");
 const modalDetail = document.getElementById("modal-detail");
 const closeModalBtn = document.getElementById("close-modal");
 
+const REGION_FILTERS = [
+  {
+    id: "all",
+    labels: {
+      ko: "전체",
+      en: "All",
+      ja: "すべて",
+      th: "ทั้งหมด",
+      es: "Todos",
+      ar: "الكل",
+      ru: "Все"
+    },
+    planIds: null
+  },
+  {
+    id: "seoul",
+    labels: {
+      ko: "서울",
+      en: "Seoul",
+      ja: "ソウル",
+      th: "โซล",
+      es: "Seúl",
+      ar: "سيول",
+      ru: "Сеул"
+    },
+    planIds: ["seoul-4d"]
+  },
+  {
+    id: "incheon",
+    labels: {
+      ko: "인천",
+      en: "Incheon",
+      ja: "仁川",
+      th: "อินชอน",
+      es: "Incheon",
+      ar: "إنتشون",
+      ru: "Инчхон"
+    },
+    planIds: ["incheon-ganghwa-1n2d", "incheon-ganghwa-2n3d"]
+  },
+  {
+    id: "gyeonggi",
+    labels: {
+      ko: "경기도",
+      en: "Gyeonggi",
+      ja: "京畿道",
+      th: "คยองกี",
+      es: "Gyeonggi",
+      ar: "غيونغي",
+      ru: "Кёнгидо"
+    },
+    planIds: ["gyeonggi-bukbu-2n3d", "gapyeong-1n2d", "gapyeong-2n3d", "yangpyeong-1n2d"]
+  },
+  {
+    id: "gangwon",
+    labels: {
+      ko: "강원도",
+      en: "Gangwon",
+      ja: "江原道",
+      th: "คังวอน",
+      es: "Gangwon",
+      ar: "غانغوون",
+      ru: "Канвондо"
+    },
+    planIds: ["gangwon-3d"]
+  },
+  {
+    id: "chungcheong",
+    labels: {
+      ko: "충청·대전",
+      en: "Chungcheong · Daejeon",
+      ja: "忠清・大田",
+      th: "ชุงชอง · แทจอน",
+      es: "Chungcheong · Daejeon",
+      ar: "تشيونغتشونغ · دايجون",
+      ru: "Чхунчхон · Тэджон"
+    },
+    planIds: ["daejeon-2d"]
+  },
+  {
+    id: "jeolla",
+    labels: {
+      ko: "전라도",
+      en: "Jeolla",
+      ja: "全羅道",
+      th: "ชอลลา",
+      es: "Jeolla",
+      ar: "جولا",
+      ru: "Чолладо"
+    },
+    planIds: ["jeolla-3d"]
+  },
+  {
+    id: "gyeongsang",
+    labels: {
+      ko: "경상도·부산",
+      en: "Gyeongsang · Busan",
+      ja: "慶尚道・釜山",
+      th: "คยองซัง · ปูซาน",
+      es: "Gyeongsang · Busán",
+      ar: "غيونغسانغ · بوسان",
+      ru: "Кёнсандо · Пусан"
+    },
+    planIds: ["busan-3d"]
+  },
+  {
+    id: "jeju",
+    labels: {
+      ko: "제주도",
+      en: "Jeju",
+      ja: "済州島",
+      th: "เชจู",
+      es: "Jeju",
+      ar: "جيجو",
+      ru: "Чеджу"
+    },
+    planIds: ["jeju-4d"]
+  }
+];
+
+function getRegionLabel(regionId, lang) {
+  const item = REGION_FILTERS.find((r) => r.id === regionId) || REGION_FILTERS[0];
+  return item.labels[lang] || item.labels.en;
+}
+
 function getDefaultReadMoreLabel(lang) {
   if (travelData?.[lang]?.readMore) return travelData[lang].readMore;
   if (lang === "ko") return "자세히 보기";
@@ -60,6 +185,132 @@ function closePhotoLightbox() {
   }
 }
 
+function renderSouthKoreaMapSvg(lang) {
+  const isSelected = (id) => currentItineraryRegion === id;
+  const shapeClass = (id) =>
+    isSelected(id)
+      ? "cursor-pointer transition-all duration-200 fill-rose-500 stroke-rose-900 stroke-[2.5]"
+      : "cursor-pointer transition-all duration-200 fill-amber-100/90 hover:fill-rose-200 stroke-slate-600 stroke-[1.6]";
+  const badgeBg = (id) => (isSelected(id) ? "#e11d48" : "#1e293b");
+
+  const labelSeoul = getRegionLabel("seoul", lang);
+  const labelIncheon = getRegionLabel("incheon", lang);
+  const labelGyeonggi = getRegionLabel("gyeonggi", lang);
+  const labelGangwon = getRegionLabel("gangwon", lang);
+  const labelChungcheong = getRegionLabel("chungcheong", lang);
+  const labelJeolla = getRegionLabel("jeolla", lang);
+  const labelGyeongsang = getRegionLabel("gyeongsang", lang);
+  const labelJeju = getRegionLabel("jeju", lang);
+
+  return `
+    <svg viewBox="0 0 360 440" class="w-full max-w-[330px] h-auto mx-auto select-none" role="img" aria-label="South Korea Region Map">
+      <rect x="6" y="6" width="348" height="428" rx="24" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5" />
+
+      <!-- 경기도 -->
+      <path
+        d="M112 58 L162 52 L176 88 L172 136 L142 154 L106 144 L92 104 Z"
+        onclick="selectItineraryRegion('gyeonggi')"
+        class="${shapeClass("gyeonggi")}"
+      />
+
+      <!-- 인천 -->
+      <path
+        d="M72 96 L96 92 L106 122 L84 134 L66 118 Z"
+        onclick="selectItineraryRegion('incheon')"
+        class="${shapeClass("incheon")}"
+      />
+
+      <!-- 서울 -->
+      <circle
+        cx="126"
+        cy="104"
+        r="16"
+        onclick="selectItineraryRegion('seoul')"
+        class="${shapeClass("seoul")}"
+      />
+
+      <!-- 강원도 -->
+      <path
+        d="M162 52 L238 42 L266 78 L254 142 L198 156 L172 136 L176 88 Z"
+        onclick="selectItineraryRegion('gangwon')"
+        class="${shapeClass("gangwon")}"
+      />
+
+      <!-- 충청·대전 -->
+      <path
+        d="M92 152 L142 154 L178 164 L184 218 L142 232 L94 216 L84 182 Z"
+        onclick="selectItineraryRegion('chungcheong')"
+        class="${shapeClass("chungcheong")}"
+      />
+
+      <!-- 경상도·부산 -->
+      <path
+        d="M184 164 L254 152 L286 196 L272 276 L224 304 L184 274 L184 218 Z"
+        onclick="selectItineraryRegion('gyeongsang')"
+        class="${shapeClass("gyeongsang")}"
+      />
+
+      <!-- 전라도 -->
+      <path
+        d="M84 226 L142 232 L180 248 L178 326 L124 344 L78 312 L72 264 Z"
+        onclick="selectItineraryRegion('jeolla')"
+        class="${shapeClass("jeolla")}"
+      />
+
+      <!-- 제주도 -->
+      <ellipse
+        cx="118"
+        cy="394"
+        rx="34"
+        ry="15"
+        onclick="selectItineraryRegion('jeju')"
+        class="${shapeClass("jeju")}"
+      />
+
+      <!-- 지역 클릭 라벨 -->
+      <g onclick="selectItineraryRegion('gangwon')" class="cursor-pointer">
+        <rect x="186" y="84" width="68" height="22" rx="11" fill="${badgeBg("gangwon")}" />
+        <text x="220" y="99" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">${labelGangwon}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('gyeonggi')" class="cursor-pointer">
+        <rect x="114" y="62" width="58" height="20" rx="10" fill="${badgeBg("gyeonggi")}" />
+        <text x="143" y="76" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelGyeonggi}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('incheon')" class="cursor-pointer">
+        <rect x="42" y="102" width="54" height="20" rx="10" fill="${badgeBg("incheon")}" />
+        <text x="69" y="116" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelIncheon}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('seoul')" class="cursor-pointer">
+        <rect x="102" y="122" width="48" height="20" rx="10" fill="${badgeBg("seoul")}" />
+        <text x="126" y="136" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelSeoul}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('chungcheong')" class="cursor-pointer">
+        <rect x="92" y="182" width="84" height="22" rx="11" fill="${badgeBg("chungcheong")}" />
+        <text x="134" y="197" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelChungcheong}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('gyeongsang')" class="cursor-pointer">
+        <rect x="190" y="216" width="88" height="22" rx="11" fill="${badgeBg("gyeongsang")}" />
+        <text x="234" y="231" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelGyeongsang}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('jeolla')" class="cursor-pointer">
+        <rect x="86" y="274" width="76" height="22" rx="11" fill="${badgeBg("jeolla")}" />
+        <text x="124" y="289" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelJeolla}</text>
+      </g>
+
+      <g onclick="selectItineraryRegion('jeju')" class="cursor-pointer">
+        <rect x="86" y="383" width="64" height="22" rx="11" fill="${badgeBg("jeju")}" />
+        <text x="118" y="398" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelJeju}</text>
+      </g>
+    </svg>
+  `;
+}
+
 function renderItinerariesSection() {
   const itinWrap = document.getElementById("itinerary-section");
   const data = travelData[currentLang] || travelData.en;
@@ -69,14 +320,51 @@ function renderItinerariesSection() {
   const transitLabel = itin.transitLabel || "Public Transit";
   const fareLabel = itin.fareLabel || "Est. One-Way Fare";
 
+  const activeFilterObj =
+    REGION_FILTERS.find((r) => r.id === currentItineraryRegion) || REGION_FILTERS[0];
+  const filteredPlans = activeFilterObj.planIds
+    ? itin.plans.filter((plan) => activeFilterObj.planIds.includes(plan.id))
+    : itin.plans;
+
+  const filterButtonsHtml = REGION_FILTERS.map((region) => {
+    const isActive = region.id === currentItineraryRegion;
+    const label = getRegionLabel(region.id, currentLang);
+    return `
+      <button
+        type="button"
+        onclick="selectItineraryRegion('${region.id}')"
+        class="px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all ${
+          isActive
+            ? "bg-rose-600 text-white shadow-sm"
+            : "bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-600 border border-stone-200"
+        }">
+        ${label}
+      </button>
+    `;
+  }).join("");
+
   itinWrap.innerHTML = `
     <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-8 shadow-sm">
       <div class="mb-6 text-center sm:text-left">
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900">${itin.sectionTitle}</h2>
         <p class="text-sm text-slate-600 mt-1">${itin.sectionSubtitle}</p>
       </div>
+
+      <div class="mb-8 bg-[#FAF8F5] border border-stone-200/80 rounded-2xl p-4 sm:p-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-5">
+            ${renderSouthKoreaMapSvg(currentLang)}
+          </div>
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap gap-2">
+              ${filterButtonsHtml}
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        ${itin.plans
+        ${filteredPlans
           .map(
             (plan) => `
             <div class="bg-[#FAF8F5] border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
