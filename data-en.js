@@ -537,7 +537,7 @@ travelData["en"] = {
   },
   "itineraries": {
     "sectionTitle": "Recommended Itineraries by Region",
-    "sectionSubtitle": "Day-by-day routes and estimated fares for Seoul, Busan, Gangwon (Sokcho & East Coast), Jeju, Incheon (Songdo, Wolmido, Ganghwa), Northern Gyeonggi, Eastern Gyeonggi (Gapyeong, Yangpyeong), Jeolla (Jeonju), and Daejeon.",
+    "sectionSubtitle": "Day-by-day routes and estimated fares for Seoul, Busan, Gangwon (Sokcho & East Coast), Jeju, Incheon (Songdo, Wolmido, Ganghwa), Northern Gyeonggi, Eastern Gyeonggi (Gapyeong, Yangpyeong), Southern Gyeonggi (Yongin), Jeolla (Jeonju), and Daejeon.",
     "openBtn": "View Day-by-Day Details",
     "transitLabel": "Public Transit & Transport",
     "fareLabel": "Est. Fare",
@@ -865,6 +865,31 @@ travelData["en"] = {
         ]
       },
       {
+        "id": "yongin-1n2d",
+        "badge": "Southern Gyeonggi · Yongin 1N2D",
+        "title": "Yongin Korean Folk Village & Everland 1N2D Course",
+        "summary": "A dedicated 1-night, 2-day Yongin itinerary pairing traditional hanoks and performances at Korean Folk Village with a full day at Everland theme park.",
+        "image": "./images/yongin-thumbnai.png",
+        "days": [
+          {
+            "day": "Day 1",
+            "title": "Korean Folk Village Walk · Hotel Check-In",
+            "detail": "Explore Joseon-era village alleys and traditional folk performances at Korean Folk Village, then check in to a hotel or resort near Giheung or Everland for an evening rest.",
+            "transit": "Bundang Line & regional bus connection via Sanggal Station, or local taxi",
+            "oneWayFare": "Bus/subway ~₩1,800–₩3,500 (local taxi extra)",
+            "image": "./images/yongin-day1-folk-village.gif"
+          },
+          {
+            "day": "Day 2",
+            "title": "Full-Day Everland Tour · Return",
+            "detail": "Spend the day enjoying Everland's attractions, seasonal gardens, and parades before returning to Seoul or the capital area.",
+            "transit": "Yongin EverLine light rail + Bundang Line/regional bus transfer or direct seated bus",
+            "oneWayFare": "Public transit ~₩2,000–₩4,200",
+            "image": "./images/yongin-day2-everland.gif"
+          }
+        ]
+      },
+      {
         "id": "jeolla-3d",
         "badge": "Jeolla (Jeonju) · 2 Nights 3 Days",
         "title": "Jeolla Jeonju Hanok Village & Food 2-Night 3-Day Itinerary",
@@ -926,7 +951,7 @@ travelData["en"] = {
   },
   "destinations": {
     "sectionTitle": "Regional Destinations",
-    "sectionSubtitle": "Explore itineraries for Seoul, Busan, Gangwon, Jeju, Incheon (Songdo, Wolmido, Ganghwa), Northern Gyeonggi, Eastern Gyeonggi (Gapyeong, Yangpyeong), Jeolla, and Daejeon.",
+    "sectionSubtitle": "Explore itineraries for Seoul, Busan, Gangwon, Jeju, Incheon (Songdo, Wolmido, Ganghwa), Northern Gyeonggi, Eastern Gyeonggi (Gapyeong, Yangpyeong), Southern Gyeonggi (Yongin), Jeolla, and Daejeon.",
     "spots": []
   },
   "budget": {
