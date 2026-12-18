@@ -12,6 +12,7 @@ travelData["ko"] = {
   "navTips": "여행 팁",
   "navPlanner": "환율 · 일정 · 예산",
   "navDestinations": "지역별 추천 여행지",
+  "navBooking": "호텔, 공연티켓 예매",
   "categories": [
     {
       "id": "all",
