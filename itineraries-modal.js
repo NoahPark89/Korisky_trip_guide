@@ -46,6 +46,10 @@ const KO_ITINERARY_BOOKINGS = {
   "yangpyeong-1n2d": {
     stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/A0ZC7ZWAcX2" }
   },
+  "yongin-1n2d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/mCvsJo98cX2" },
+    show: { label: "투어 · 공연티켓 예매", url: "https://www.trip.com/t/mCvsJo98cX2" }
+  },
   "jeolla-3d": {
     stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/2za2yho8cX2" }
   },
@@ -156,7 +160,13 @@ const REGION_FILTERS = [
       fr: "Gyeonggi",
       de: "Gyeonggi"
     },
-    planIds: ["gyeonggi-bukbu-2n3d", "gapyeong-1n2d", "gapyeong-2n3d", "yangpyeong-1n2d"]
+    planIds: [
+      "gyeonggi-bukbu-2n3d",
+      "gapyeong-1n2d",
+      "gapyeong-2n3d",
+      "yangpyeong-1n2d",
+      "yongin-1n2d"
+    ]
   },
   {
     id: "gangwon",
