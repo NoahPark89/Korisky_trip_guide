@@ -919,7 +919,7 @@ travelData["ko"] = {
         "badge": "경기 남부 · 용인 1박 2일",
         "title": "용인 한국민속촌 & 에버랜드 1박 2일 코스",
         "summary": "전통 한옥·공연이 있는 한국민속촌과 테마파크 에버랜드를 1박 2일로 나누어 여유롭게 즐기는 용인 단독 일정입니다.",
-        "image": "./images/yongin-folk-village.gif",
+        "image": "./images/yongin-thumbnai.png",
         "days": [
           {
             "day": "1일차",
@@ -927,7 +927,7 @@ travelData["ko"] = {
             "detail": "조선시대 마을 골목과 민속 공연을 둘러본 뒤 용인 기흥·에버랜드 인근 호텔/리조트에 체크인해 저녁 휴식.",
             "transit": "분당선·광역버스 연계 + 상갈역·보라매공원 방면 연계 이동 또는 택시",
             "oneWayFare": "버스·전철 약 ₩1,800~₩3,500 / 구간 택시 별도",
-            "image": "./images/yongin-folk-village.gif"
+            "image": "./images/yongin-day1-folk-village.gif"
           },
           {
             "day": "2일차",
@@ -935,7 +935,7 @@ travelData["ko"] = {
             "detail": "오전부터 에버랜드 어트랙션·퍼레이드·가든 코스를 즐긴 뒤 서울/수도권으로 복귀.",
             "transit": "에버라인(경전철) + 분당선/광역버스 환승 또는 직행 좌석버스",
             "oneWayFare": "대중교통 약 ₩2,000~₩4,200",
-            "image": "./images/yongin-everland.gif"
+            "image": "./images/yongin-day2-everland.gif"
           }
         ]
       },
