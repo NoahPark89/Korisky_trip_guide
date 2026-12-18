@@ -5,6 +5,94 @@ const modalTitle = document.getElementById("modal-title");
 const modalDetail = document.getElementById("modal-detail");
 const closeModalBtn = document.getElementById("close-modal");
 
+const KO_ITINERARY_BOOKINGS = {
+  "seoul-4d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/OJmJPf88cX2" },
+    show: { label: "투어 · 공연티켓 예매", url: "https://www.trip.com/t/xv1s3xv8cX2" }
+  },
+  "busan-3d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/7KWc9AC8cX2" },
+    show: { label: "투어 · 공연티켓 예매", url: "https://www.trip.com/t/Q09TfDv8cX2" }
+  },
+  "gangwon-3d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/EwtBv2o8cX2" }
+  },
+  "jeju-4d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/NeYX8BB8cX2" },
+    show: { label: "투어 · 공연티켓 예매", url: "https://www.trip.com/t/6Px1Guz8cX2" }
+  },
+  "incheon-ganghwa-1n2d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/8ED42DD8cX2" }
+  },
+  "incheon-ganghwa-2n3d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/8ED42DD8cX2" }
+  },
+  "gyeonggi-bukbu-2n3d": {
+    dayBookings: {
+      0: [{ city: "고양", label: "고양 숙박 예매하기", url: "https://www.trip.com/t/JTiCcZy8cX2" }],
+      1: [
+        { city: "파주", label: "파주 숙박 예매하기", url: "https://www.trip.com/t/LPcpCwx8cX2" },
+        { city: "포천", label: "포천 숙박 예매하기", url: "https://www.trip.com/t/ioFexBs8cX2" }
+      ],
+      2: [{ city: "포천", label: "포천 숙박 예매하기", url: "https://www.trip.com/t/ioFexBs8cX2" }]
+    }
+  },
+  "gapyeong-1n2d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/IyqHAvq8cX2" }
+  },
+  "gapyeong-2n3d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/IyqHAvq8cX2" }
+  },
+  "yangpyeong-1n2d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/A0ZC7ZWAcX2" }
+  },
+  "jeolla-3d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/2za2yho8cX2" }
+  },
+  "daejeon-2d": {
+    stay: { label: "숙박 예매하기", url: "https://www.trip.com/t/lSGmukp8cX2" }
+  }
+};
+
+function getItineraryBookingConfig(plan, lang) {
+  if (lang !== "ko") return null;
+  return KO_ITINERARY_BOOKINGS[plan.id] || null;
+}
+
+function escapeSingleQuote(str) {
+  return String(str || "").replace(/'/g, "\\'");
+}
+
+function renderStayBookingButton(item, placement, extraKey = "") {
+  const safeLabel = escapeSingleQuote(item.label);
+  return `
+    <a
+      href="${item.url}"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+      onclick="if (typeof gtag === 'function') gtag('event', 'affiliate_click', { provider: 'tripcom', placement: '${placement}', plan_id: '${extraKey}', label: '${safeLabel}' });"
+      class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#2577E3] hover:bg-[#1B5FC0] text-white border border-[#1B5FC0] shadow-sm transition-colors">
+      <span>${item.label}</span>
+      <span>↗</span>
+    </a>
+  `;
+}
+
+function renderShowTicketButton(item, placement, planId = "") {
+  const safeLabel = escapeSingleQuote(item.label);
+  return `
+    <a
+      href="${item.url}"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+      onclick="if (typeof gtag === 'function') gtag('event', 'affiliate_click', { provider: 'tripcom', placement: '${placement}', plan_id: '${planId}', label: '${safeLabel}' });"
+      class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white border border-rose-300 hover:border-rose-600 transition-colors">
+      <span>${item.label}</span>
+      <span>↗</span>
+    </a>
+  `;
+}
+
 const REGION_FILTERS = [
   {
     id: "all",
@@ -239,108 +327,69 @@ function renderSouthKoreaMapSvg(lang) {
     <svg viewBox="0 0 360 440" class="w-full max-w-[330px] h-auto mx-auto select-none" role="img" aria-label="South Korea Region Map">
       <rect x="6" y="6" width="348" height="428" rx="24" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5" />
 
-      <!-- 경기도 -->
-      <path
-        d="M112 58 L162 52 L176 88 L172 136 L142 154 L106 144 L92 104 Z"
-        onclick="selectItineraryRegion('gyeonggi')"
-        class="${shapeClass("gyeonggi")}"
-      />
+      <path d="M112 58 L162 52 L176 88 L172 136 L142 154 L106 144 L92 104 Z" onclick="selectItineraryRegion('gyeonggi')" class="${shapeClass("gyeonggi")}" />
+      <path d="M72 96 L96 92 L106 122 L84 134 L66 118 Z" onclick="selectItineraryRegion('incheon')" class="${shapeClass("incheon")}" />
+      <circle cx="126" cy="104" r="16" onclick="selectItineraryRegion('seoul')" class="${shapeClass("seoul")}" />
+      <path d="M162 52 L238 42 L266 78 L254 142 L198 156 L172 136 L176 88 Z" onclick="selectItineraryRegion('gangwon')" class="${shapeClass("gangwon")}" />
+      <path d="M92 152 L142 154 L178 164 L184 218 L142 232 L94 216 L84 182 Z" onclick="selectItineraryRegion('chungcheong')" class="${shapeClass("chungcheong")}" />
+      <path d="M184 164 L254 152 L286 196 L272 276 L224 304 L184 274 L184 218 Z" onclick="selectItineraryRegion('gyeongsang')" class="${shapeClass("gyeongsang")}" />
+      <path d="M84 226 L142 232 L180 248 L178 326 L124 344 L78 312 L72 264 Z" onclick="selectItineraryRegion('jeolla')" class="${shapeClass("jeolla")}" />
+      <ellipse cx="118" cy="394" rx="34" ry="15" onclick="selectItineraryRegion('jeju')" class="${shapeClass("jeju")}" />
 
-      <!-- 인천 -->
-      <path
-        d="M72 96 L96 92 L106 122 L84 134 L66 118 Z"
-        onclick="selectItineraryRegion('incheon')"
-        class="${shapeClass("incheon")}"
-      />
-
-      <!-- 서울 -->
-      <circle
-        cx="126"
-        cy="104"
-        r="16"
-        onclick="selectItineraryRegion('seoul')"
-        class="${shapeClass("seoul")}"
-      />
-
-      <!-- 강원도 -->
-      <path
-        d="M162 52 L238 42 L266 78 L254 142 L198 156 L172 136 L176 88 Z"
-        onclick="selectItineraryRegion('gangwon')"
-        class="${shapeClass("gangwon")}"
-      />
-
-      <!-- 충청·대전 -->
-      <path
-        d="M92 152 L142 154 L178 164 L184 218 L142 232 L94 216 L84 182 Z"
-        onclick="selectItineraryRegion('chungcheong')"
-        class="${shapeClass("chungcheong")}"
-      />
-
-      <!-- 경상도·부산 -->
-      <path
-        d="M184 164 L254 152 L286 196 L272 276 L224 304 L184 274 L184 218 Z"
-        onclick="selectItineraryRegion('gyeongsang')"
-        class="${shapeClass("gyeongsang")}"
-      />
-
-      <!-- 전라도 -->
-      <path
-        d="M84 226 L142 232 L180 248 L178 326 L124 344 L78 312 L72 264 Z"
-        onclick="selectItineraryRegion('jeolla')"
-        class="${shapeClass("jeolla")}"
-      />
-
-      <!-- 제주도 -->
-      <ellipse
-        cx="118"
-        cy="394"
-        rx="34"
-        ry="15"
-        onclick="selectItineraryRegion('jeju')"
-        class="${shapeClass("jeju")}"
-      />
-
-      <!-- 지역 클릭 라벨 -->
       <g onclick="selectItineraryRegion('gangwon')" class="cursor-pointer">
         <rect x="186" y="84" width="68" height="22" rx="11" fill="${badgeBg("gangwon")}" />
         <text x="220" y="99" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">${labelGangwon}</text>
       </g>
-
       <g onclick="selectItineraryRegion('gyeonggi')" class="cursor-pointer">
         <rect x="114" y="62" width="58" height="20" rx="10" fill="${badgeBg("gyeonggi")}" />
         <text x="143" y="76" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelGyeonggi}</text>
       </g>
-
       <g onclick="selectItineraryRegion('incheon')" class="cursor-pointer">
         <rect x="42" y="102" width="54" height="20" rx="10" fill="${badgeBg("incheon")}" />
         <text x="69" y="116" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelIncheon}</text>
       </g>
-
       <g onclick="selectItineraryRegion('seoul')" class="cursor-pointer">
         <rect x="102" y="122" width="48" height="20" rx="10" fill="${badgeBg("seoul")}" />
         <text x="126" y="136" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelSeoul}</text>
       </g>
-
       <g onclick="selectItineraryRegion('chungcheong')" class="cursor-pointer">
         <rect x="92" y="182" width="84" height="22" rx="11" fill="${badgeBg("chungcheong")}" />
         <text x="134" y="197" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelChungcheong}</text>
       </g>
-
       <g onclick="selectItineraryRegion('gyeongsang')" class="cursor-pointer">
         <rect x="190" y="216" width="88" height="22" rx="11" fill="${badgeBg("gyeongsang")}" />
         <text x="234" y="231" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelGyeongsang}</text>
       </g>
-
       <g onclick="selectItineraryRegion('jeolla')" class="cursor-pointer">
         <rect x="86" y="274" width="76" height="22" rx="11" fill="${badgeBg("jeolla")}" />
         <text x="124" y="289" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelJeolla}</text>
       </g>
-
       <g onclick="selectItineraryRegion('jeju')" class="cursor-pointer">
         <rect x="86" y="383" width="64" height="22" rx="11" fill="${badgeBg("jeju")}" />
         <text x="118" y="398" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">${labelJeju}</text>
       </g>
     </svg>
+  `;
+}
+
+function renderPlanBookingBlock(plan, bookingCfg) {
+  if (!bookingCfg) return "";
+
+  const stayRow = bookingCfg.stay
+    ? `<div class="flex flex-wrap gap-2">${renderStayBookingButton(bookingCfg.stay, "itinerary_card_stay", plan.id)}</div>`
+    : "";
+
+  const showRow = bookingCfg.show
+    ? `<div class="flex flex-wrap gap-2 pt-1.5 border-t border-rose-200/70">${renderShowTicketButton(bookingCfg.show, "itinerary_card_show", plan.id)}</div>`
+    : "";
+
+  if (!stayRow && !showRow) return "";
+
+  return `
+    <div class="mt-3 pt-3 border-t border-stone-200/80 space-y-2">
+      ${stayRow}
+      ${showRow}
+    </div>
   `;
 }
 
@@ -398,8 +447,11 @@ function renderItinerariesSection() {
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         ${filteredPlans
-          .map(
-            (plan) => `
+          .map((plan) => {
+            const bookingCfg = getItineraryBookingConfig(plan, currentLang);
+            const planBookingHtml = renderPlanBookingBlock(plan, bookingCfg);
+
+            return `
             <div class="bg-[#FAF8F5] border border-stone-200/90 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
               <div>
                 <div class="relative h-44 overflow-hidden bg-stone-100">
@@ -419,8 +471,9 @@ function renderItinerariesSection() {
                   <div class="space-y-3 border-t border-stone-200/70 pt-3">
                     ${plan.days
                       .slice(0, 2)
-                      .map((d) => {
+                      .map((d, idx) => {
                         const cardMedia = d.image || plan.image || "./images/city-seoul.png";
+                        const dayLinks = bookingCfg?.dayBookings?.[idx] || [];
                         return `
                           <div class="text-xs text-slate-700 bg-white/90 rounded-xl p-2.5 border border-stone-200/70">
                             <div class="flex items-center gap-3">
@@ -445,22 +498,34 @@ function renderItinerariesSection() {
                                 ? `<div class="mt-1 text-[11px] font-bold text-rose-700">${fareLabel}: ${d.oneWayFare}</div>`
                                 : ""
                             }
+                            ${
+                              dayLinks.length > 0
+                                ? `<div class="mt-2 pt-2 border-t border-stone-200/70 flex flex-wrap gap-1.5">
+                                    ${dayLinks
+                                      .map((item) =>
+                                        renderStayBookingButton(item, "itinerary_card_day_stay", plan.id)
+                                      )
+                                      .join("")}
+                                  </div>`
+                                : ""
+                            }
                           </div>
                         `;
                       })
                       .join("")}
                   </div>
+                  ${planBookingHtml}
                   <button
                     type="button"
                     onclick="openItineraryModal('${plan.id}')"
-                    class="mt-5 w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors">
+                    class="mt-4 w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors">
                     ${itin.openBtn} →
                   </button>
                 </div>
               </div>
             </div>
-          `
-          )
+          `;
+          })
           .join("")}
       </div>
     </div>
@@ -485,14 +550,16 @@ function openItineraryModal(planId) {
 
   const transitLabel = data?.itineraries?.transitLabel || "Public Transit";
   const fareLabel = data?.itineraries?.fareLabel || "Est. One-Way Fare";
+  const bookingCfg = getItineraryBookingConfig(plan, currentLang);
 
   if (extraBox) {
     extraBox.innerHTML = `
       <div class="space-y-3.5">
         ${plan.days
-          .map((d) => {
+          .map((d, idx) => {
             const mediaSrc = d.image || plan.image || "./images/city-seoul.png";
-            const safeCaption = `${plan.badge} · ${d.day} · ${d.title}`.replace(/'/g, "\'");
+            const safeCaption = escapeSingleQuote(`${plan.badge} · ${d.day} · ${d.title}`);
+            const dayLinks = bookingCfg?.dayBookings?.[idx] || [];
             return `
               <div class="bg-stone-50 border border-stone-200 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row items-start gap-4">
                 <img
@@ -522,6 +589,17 @@ function openItineraryModal(planId) {
                         </div>`
                       : ""
                   }
+                  ${
+                    dayLinks.length > 0
+                      ? `<div class="mt-2.5 pt-2 border-t border-stone-200/80 flex flex-wrap gap-2">
+                          ${dayLinks
+                            .map((item) =>
+                              renderStayBookingButton(item, "itinerary_modal_day_stay", plan.id)
+                            )
+                            .join("")}
+                        </div>`
+                      : ""
+                  }
                 </div>
               </div>
             `;
@@ -533,8 +611,20 @@ function openItineraryModal(planId) {
   }
 
   if (linksBox) {
-    linksBox.innerHTML = "";
-    linksBox.classList.add("hidden");
+    const stayHtml = bookingCfg?.stay
+      ? `<div class="w-full flex flex-wrap gap-2">${renderStayBookingButton(bookingCfg.stay, "itinerary_modal_stay", plan.id)}</div>`
+      : "";
+    const showHtml = bookingCfg?.show
+      ? `<div class="w-full pt-3 mt-1 border-t border-rose-200/80 flex flex-wrap gap-2">${renderShowTicketButton(bookingCfg.show, "itinerary_modal_show", plan.id)}</div>`
+      : "";
+
+    if (stayHtml || showHtml) {
+      linksBox.innerHTML = stayHtml + showHtml;
+      linksBox.classList.remove("hidden");
+    } else {
+      linksBox.innerHTML = "";
+      linksBox.classList.add("hidden");
+    }
   }
 
   syncModalCloseButtonLabel();
@@ -647,17 +737,44 @@ function openModal(tipId) {
   }
 
   if (tip.links && tip.links.length > 0) {
-    linksBox.innerHTML = tip.links
+    const affiliateLinks = tip.links.filter((link) => /trip\.com/i.test(link.url));
+    const officialLinks = tip.links.filter((link) => !/trip\.com/i.test(link.url));
+
+    const officialHtml = officialLinks
       .map(
         (link) => `
         <a href="${link.url}" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-stone-100 hover:bg-rose-600 text-slate-800 hover:text-white border border-stone-300 hover:border-rose-600 transition-colors">
+           class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-stone-100 hover:bg-slate-800 text-slate-800 hover:text-white border border-stone-300 hover:border-slate-800 transition-colors">
           <span>${link.label}</span>
           <span>↗</span>
         </a>
       `
       )
       .join("");
+
+    const affiliateHtml =
+      affiliateLinks.length > 0
+        ? `
+        <div class="w-full pt-3 mt-1 border-t border-sky-200/80">
+          <div class="flex flex-wrap gap-2">
+            ${affiliateLinks
+              .map(
+                (link) => `
+              <a href="${link.url}" target="_blank" rel="noopener noreferrer sponsored"
+                 onclick="if (typeof gtag === 'function') gtag('event', 'affiliate_click', { provider: 'tripcom', tip_id: ${tip.id}, label: '${escapeSingleQuote(link.label)}' });"
+                 class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-extrabold bg-[#2577E3] hover:bg-[#1B5FC0] text-white border border-[#1B5FC0] shadow-sm transition-colors">
+                <span>${link.label}</span>
+                <span>↗</span>
+              </a>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+      `
+        : "";
+
+    linksBox.innerHTML = officialHtml + affiliateHtml;
     linksBox.classList.remove("hidden");
   } else {
     linksBox.innerHTML = "";
