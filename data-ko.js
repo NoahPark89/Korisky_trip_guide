@@ -895,7 +895,7 @@ travelData["ko"] = {
         "badge": "경기 동부 · 양평 1박 2일",
         "title": "양평 팔당댐 자전거 코스 & 펜션 휴식 1박 2일",
         "summary": "팔당~양평 수변 자전거 코스와 강변·산자락 펜션 휴식을 1박 2일에 담은 양평 단독 일정입니다.",
-        "image": "./images/gyeonggi-dongbu-thumbnail.gif",
+        "image": "./images/yangpyeong-sunset-bridge.gif",
         "days": [
           {
             "day": "1일차",
@@ -911,7 +911,7 @@ travelData["ko"] = {
             "detail": "펜션 주변 산책 및 체크아웃 → 인근 카페에서 여유를 즐긴 뒤 서울/수도권 복귀.",
             "transit": "택시·차량 또는 양평역·버스터미널 경유 경의중앙선·버스",
             "oneWayFare": "전철·버스 약 ₩2,000~₩6,500 / 구간 택시 약 ₩8,000~₩22,000",
-            "image": "./images/yangpyeong-paldang-bike.gif"
+            "image": "./images/yangpyeong-day2-riverside-cafe.gif"
           }
         ]
       },
