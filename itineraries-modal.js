@@ -58,9 +58,45 @@ const KO_ITINERARY_BOOKINGS = {
   }
 };
 
+const MULTI_LANG_BOOKING_LABELS = {
+  ko: { stay: "숙박 예매하기", show: "투어 · 공연티켓 예매" },
+  en: { stay: "Book Stay", show: "Tours & Show Tickets" },
+  ja: { stay: "宿泊を予約", show: "ツアー・公演チケット予約" },
+  th: { stay: "จองที่พัก", show: "จองทัวร์และตั๋วการแสดง" },
+  es: { stay: "Reservar alojamiento", show: "Tours y entradas" },
+  ar: { stay: "حجز الإقامة", show: "الجولات وتذاكر العروض" },
+  ru: { stay: "Бронировать отель", show: "Туры и билеты на шоу" },
+  zh: { stay: "预订住宿", show: "景点门票与演出预订" },
+  fr: { stay: "Réserver un hébergement", show: "Excursions et billets" },
+  de: { stay: "Unterkunft buchen", show: "Touren & Show-Tickets" }
+};
+
 function getItineraryBookingConfig(plan, lang) {
-  if (lang !== "ko") return null;
-  return KO_ITINERARY_BOOKINGS[plan.id] || null;
+  const base = KO_ITINERARY_BOOKINGS[plan.id];
+  if (!base) return null;
+  if (lang === "ko") return base;
+
+  const labels = MULTI_LANG_BOOKING_LABELS[lang] || MULTI_LANG_BOOKING_LABELS.en;
+  const localized = {};
+
+  if (base.stay) {
+    localized.stay = { label: labels.stay, url: base.stay.url };
+  }
+  if (base.show) {
+    localized.show = { label: labels.show, url: base.show.url };
+  }
+  if (base.dayBookings) {
+    localized.dayBookings = Object.fromEntries(
+      Object.entries(base.dayBookings).map(([dayIdx, list]) => [
+        dayIdx,
+        list.map((item) => ({
+          ...item,
+          label: `${item.city} · ${labels.stay}`
+        }))
+      ])
+    );
+  }
+  return localized;
 }
 
 function escapeSingleQuote(str) {
