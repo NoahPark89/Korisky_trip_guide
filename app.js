@@ -12,6 +12,19 @@ const langLabels = {
   de: "English"
 };
 
+const defaultNavBookingLabels = {
+  ko: "호텔, 공연티켓 예매",
+  en: "Hotels & Show Tickets",
+  ja: "ホテル・公演チケット予約",
+  th: "จองโรงแรมและตั๋วการแสดง",
+  es: "Hoteles y entradas",
+  ar: "حجز الفنادق وتذاكر العروض",
+  ru: "Отели и билеты на шоу",
+  zh: "酒店与演出门票预订",
+  fr: "Hôtels & Billets de spectacle",
+  de: "Hotels & Show-Tickets"
+};
+
 let currentView = "tips"; // "tips" | "planner" | "destinations"
 let currentLang = "en";
 let currentCategory = "all";
@@ -85,9 +98,14 @@ function renderPage() {
   const navTipsLabelEl = document.querySelector("#nav-btn-tips .view-nav-label");
   const navPlannerLabelEl = document.querySelector("#nav-btn-planner .view-nav-label");
   const navDestLabelEl = document.querySelector("#nav-btn-destinations .view-nav-label");
+  const navBookingLabelEl = document.querySelector("#nav-btn-booking [data-i18n='navBooking']");
   if (navTipsLabelEl && data.navTips) navTipsLabelEl.textContent = data.navTips;
   if (navPlannerLabelEl && data.navPlanner) navPlannerLabelEl.textContent = data.navPlanner;
   if (navDestLabelEl && data.navDestinations) navDestLabelEl.textContent = data.navDestinations;
+  if (navBookingLabelEl) {
+    navBookingLabelEl.textContent =
+      data.navBooking || defaultNavBookingLabels[currentLang] || defaultNavBookingLabels.en;
+  }
 
   if (langToggleBtn) {
     langToggleBtn.textContent = langLabels[currentLang] || "한국어";
