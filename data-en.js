@@ -125,7 +125,7 @@ travelData["en"] = {
       "badge": "Dining · Culture · Restroom",
       "title": "Restaurant, Cafe, Lodging Etiquette & Restroom Tips",
       "summary": "No tipping, 2-serving minimums on some dishes, taking off shoes, and restroom keypads.",
-      "detail": "Tipping is not customary in Korea, and side dishes are often requested via a call bell or self-service bar. Barbecue and hot pots sometimes require a 2-serving minimum, so solo diners often prefer kimbap/snacks, gukbap (soup with rice), rice bowls, or food courts.",
+      "detail": "Tipping is not customary in Korea, and side dishes are often requested via a call bell or self-service bar. Barbecue and hot pots sometimes require a 2-serving minimum, so solo diners often prefer kimbap/snacks, gukbap (soup with rice), rice bowls, or food courts. Check whether to remove shoes in hanoks or rooms, and note that some commercial restrooms use door codes sometimes printed on receipts.",
       "ctaLabel": "View Etiquette & Restrooms",
       "image": "./images/tip-food.png",
       "locationGuide": {
@@ -143,7 +143,7 @@ travelData["en"] = {
       "badge": "Entry · Visa · Customs",
       "title": "Entry Checkpoints, Visa Check & Customs / Tax-Free Guide",
       "summary": "Arrival steps, carrying your passport, visa verification, and customs/tax-free essentials.",
-      "detail": "Check visa and entry requirements for your nationality before flying, and keep your passport safe after arrival for Tax-Free shopping and hotel check-ins.",
+      "detail": "Check visa and entry requirements for your nationality before flying, and keep your passport safe after arrival for Tax-Free shopping and hotel check-ins. At customs, follow prohibited/declared item rules and duty-free allowances.",
       "ctaLabel": "View Entry & Customs",
       "image": "./images/tip-entry.png",
       "locationGuide": {
@@ -170,8 +170,8 @@ travelData["en"] = {
       "image": "./images/tip-arex.png",
       "comparison": {
         "heading": "Express Train vs. All-Stop Train Comparison",
-        "express": { "title": "Express Train", "tag": "43 min · Non-stop", "meta": "Reserved seating · Orange", "stops": "Stops: Incheon Terminals 1/2 ↔ Seoul Station direct." },
-        "allStop": { "title": "All-Stop Train", "tag": "~66 min · 14 stations", "meta": "T-money tap-in · Blue", "stops": "Stops: Incheon Terminals 1/2, Gimpo Airport, DMC, Hongdae, Seoul Station, etc." }
+        "express": { "title": "Express Train", "tag": "43 min · Non-stop", "meta": "Reserved seating · Orange", "stops": "Stops: Incheon Terminals 1/2 ↔ Seoul Station direct (no intermediate stops)." },
+        "allStop": { "title": "All-Stop Train", "tag": "~66 min · 14 stations", "meta": "T-money tap-in · Blue", "stops": "Stops: Incheon Terminals 1/2, Unseo, Geomam, Gyeyang, Gimpo Airport, Magongnaru, DMC, Hongdae, Gongdeok, Seoul Station, and more." }
       },
       "links": [{ "label": "AREX Official Website", "url": "https://www.arex.or.kr/" }]
     },
@@ -187,6 +187,7 @@ travelData["en"] = {
       "links": [
         { "label": "Naver Papago", "url": "https://papago.naver.com/" },
         { "label": "Kakao T (Google Play)", "url": "https://play.google.com/store/apps/details?id=com.kakao.taxi" },
+        { "label": "Kakao T (App Store)", "url": "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%83%9D%EC%8B%9C-%EC%84%B8%EC%B0%A8-%EC%A3%BC%EC%B0%A8-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%95%AD%EA%B3%B5-%ED%80%B5/id981110422" },
         { "label": "Uber Korea", "url": "https://www.uber.com/kr/ko/" }
       ]
     },
@@ -207,15 +208,15 @@ travelData["en"] = {
       "badge": "Step 1 · Airport Connectivity",
       "title": "First Arrival Mission: eSIM, SIM Card, or Pocket Wi-Fi",
       "summary": "Check SKT, KT, and LG U+ counter locations in Incheon arrivals and support numbers.",
-      "detail": "1) eSIM: Buy online before departure and activate via QR code. 2) Physical SIM: Show your passport at SKT, KT, or LG U+. 3) Pocket Wi-Fi: Handy for groups.",
+      "detail": "1) eSIM: Buy online before departure and activate via QR code on airport Wi-Fi. 2) Physical SIM: Show your passport at SKT, KT, or LG U+ counters. 3) Pocket Wi-Fi: Handy for groups and returned before departure.",
       "ctaLabel": "Carrier Locations & Contacts",
       "image": "./images/tip-sim.png",
       "locationGuide": {
-        "heading": "Incheon Airport Carriers (SKT · KT · LG U+)",
+        "heading": "Incheon Airport Carriers (SKT · KT · LG U+) Locations & Hotlines",
         "items": [
-          { "tag": "SK Telecom", "place": "T1 1F Arrivals / T2 1F", "desc": "Roaming support: +82-2-6343-9000" },
-          { "tag": "KT Roaming", "place": "T1 1F Arrivals / T2 1F", "desc": "Roaming support: +82-2-2190-0901" },
-          { "tag": "LG U+", "place": "T1 1F Arrivals / T2 1F", "desc": "Roaming support: +82-1544-0010" }
+          { "tag": "SK Telecom", "place": "T1 1F Arrivals (near Exits 2–3 & 12–13) / T2 1F", "desc": "Roaming support: +82-2-6343-9000" },
+          { "tag": "KT Roaming", "place": "T1 1F Arrivals (near Exits 4–5 & 9–10) / T2 1F", "desc": "Roaming support: +82-2-2190-0901" },
+          { "tag": "LG U+", "place": "T1 1F Arrivals (near Exits 6–8 & 10–11) / T2 1F", "desc": "Roaming support: +82-1544-0010" }
         ]
       },
       "links": [
@@ -230,20 +231,21 @@ travelData["en"] = {
       "badge": "Step 2 · Limousine Bus",
       "title": "Incheon Airport Limousine Buses: Routes, Bus Numbers & Stops",
       "summary": "Direct buses from the 1st-floor stops to Seoul (Myeongdong, Hongdae, Gangnam) and cities nationwide.",
-      "detail": "Buy a seat ticket at the indoor counter or outdoor kiosks on Floor 1, then head to the matching stop number.",
+      "detail": "Buy a seat ticket for your destination at the indoor counter or outdoor kiosks on Floor 1, then head to the matching stop number. Drivers load luggage into the cargo hold.",
       "ctaLabel": "View Bus Numbers & Stops",
       "image": "./images/tip-bus.png",
       "locationGuide": {
-        "heading": "Key Destinations & T1 1F Stops",
+        "heading": "Key Destinations, Bus Numbers & Terminal 1 1F Stops",
         "items": [
-          { "tag": "6001 / 6015", "place": "Myeongdong · Euljiro · Dongdaemun", "desc": "T1 1F Stops 5B / 11B" },
-          { "tag": "6002", "place": "Hongdae · Sinchon · Jongno", "desc": "T1 1F Stop 5B" },
-          { "tag": "6009 / 6000", "place": "Gangnam · Garosu-gil · COEX", "desc": "T1 1F Stops 4A / 7A" }
+          { "tag": "6001 / 6015", "place": "Seoul Myeongdong · Euljiro · Dongdaemun", "desc": "T1 1F Stops 5B / 11B · Roughly every 15–20 min" },
+          { "tag": "6002", "place": "Seoul Hongdae · Sinchon · Jongno", "desc": "T1 1F Stop 5B · Direct to Hongdae area" },
+          { "tag": "6009 / 6000", "place": "Seoul Gangnam · Garosu-gil · COEX", "desc": "T1 1F Stops 4A / 7A · Via Olympic-daero" },
+          { "tag": "Intercity Buses", "place": "Busan · Daegu · Daejeon · Gyeongju · Sokcho, etc.", "desc": "T1 1F stops near Gates 11–13 (seat reservation recommended)" }
         ]
       },
       "links": [
-        { "label": "Incheon Airport Bus Guide", "url": "https://www.airport.kr/ap_ko/1504/subview.do" },
-        { "label": "Bustago", "url": "https://www.bustago.or.kr/" }
+        { "label": "Incheon Airport Bus Routes & Stops", "url": "https://www.airport.kr/ap_ko/1504/subview.do" },
+        { "label": "Intercity Bus Booking (Bustago)", "url": "https://www.bustago.or.kr/" }
       ]
     },
     {
@@ -251,14 +253,21 @@ travelData["en"] = {
       "category": "transport",
       "badge": "Step 2 · Rental Car",
       "title": "Incheon Airport Rental Cars: Booking, Desks & IDP",
-      "summary": "Book rental cars in advance and pick up at T1 Floor 1 / T2 B1 with original IDP.",
-      "detail": "Bring your passport, home driver's license, and physical International Driving Permit (IDP).",
+      "summary": "Book rental cars in advance and pick up at T1 Floor 1 and T2 B1 desks! Original International Driving Permit (IDP) required.",
+      "detail": "At pickup, you generally need your passport, home driver's license, and an original physical International Driving Permit (IDP) issued under the Geneva convention. Digital licenses or photocopies are typically not accepted.",
       "ctaLabel": "Book Rental Car",
       "image": "./images/tip-rentcar.png",
+      "locationGuide": {
+        "heading": "Incheon Airport Rental Car Desk Locations",
+        "items": [
+          { "tag": "Terminal 1", "place": "1F Arrivals East (near Gates 13–14)", "desc": "Lotte Rent-a-Car and SK Rent-a-Car airport desk area" },
+          { "tag": "Terminal 2", "place": "B1 Transportation Center (near East/West concourses)", "desc": "Rental desks near rail and bus boarding areas" }
+        ]
+      },
       "links": [
         { "label": "Book Rental Car (Trip.com)", "url": "https://www.trip.com/t/mloZug29cX2" },
-        { "label": "Lotte Rent-a-Car", "url": "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
-        { "label": "SK Rent-a-Car", "url": "https://www.skcarrental.com/eng/" }
+        { "label": "Lotte Rent-a-Car Official", "url": "https://www.lotterentacar.net/hp/eng/reservation/index.do" },
+        { "label": "SK Rent-a-Car Official", "url": "https://www.skcarrental.com/eng/" }
       ]
     },
     {
@@ -267,16 +276,16 @@ travelData["en"] = {
       "badge": "KTX · Train Booking",
       "title": "Book KTX Trains",
       "summary": "Key KTX routes from Seoul Station (Busan, Daejeon, Yeosu, Jeonju) and direct booking links.",
-      "detail": "Popular KTX slots sell out quickly on weekends and peak seasons, so booking early helps.",
+      "detail": "Popular KTX slots sell out quickly on weekends and peak seasons, so booking early helps. Use the route links below to check schedules and reserve.",
       "ctaLabel": "View KTX Routes & Booking",
       "image": "./images/tip-ktx.png",
       "locationGuide": {
         "heading": "Major KTX Routes from Seoul Station",
         "items": [
-          { "tag": "Seoul → Busan", "place": "Gyeongbu Line KTX · ~2h 15m–2h 45m", "desc": "Haeundae, Gwangalli, Jagalchi" },
-          { "tag": "Seoul → Daejeon", "place": "Gyeongbu Line KTX · ~50m–1h", "desc": "Sungsimdang & old town" },
-          { "tag": "Seoul → Yeosu Expo", "place": "Jeolla Line KTX · ~3h", "desc": "Night sea & cable car" },
-          { "tag": "Seoul → Jeonju", "place": "Jeolla Line KTX · ~1h 40m–2h", "desc": "Hanok Village & Nambu Market" }
+          { "tag": "Seoul → Busan", "place": "Gyeongbu Line KTX · ~2h 15m–2h 45m", "desc": "Connects Haeundae, Gwangalli, and Jagalchi" },
+          { "tag": "Seoul → Daejeon", "place": "Gyeongbu Line KTX · ~50m–1h", "desc": "Popular for day trips or 1N2D around Sungsimdang" },
+          { "tag": "Seoul → Yeosu Expo", "place": "Jeolla Line KTX · ~3h", "desc": "Check direct timetables for night sea views and cable car" },
+          { "tag": "Seoul → Jeonju", "place": "Jeolla Line KTX · ~1h 40m–2h", "desc": "Convenient for Jeonju Hanok Village and Nambu Market" }
         ]
       },
       "links": [
@@ -293,58 +302,215 @@ travelData["en"] = {
     "converterLabel": "Quick KRW Converter",
     "amountPlaceholder": "Enter amount",
     "updatedPrefix": "Updated:",
-    "fallbackNote": "Reference rates",
-    "currencies": { "USD": "US Dollar (USD)", "EUR": "Euro (EUR)", "JPY": "Japanese Yen (JPY)", "CNY": "Chinese Yuan (CNY)", "THB": "Thai Baht (THB)", "RUB": "Russian Ruble (RUB)" }
+    "fallbackNote": "Reference rates (fallback when network is slow)",
+    "currencies": {
+      "USD": "US Dollar (USD)", "EUR": "Euro (EUR)", "JPY": "Japanese Yen (JPY)", "CNY": "Chinese Yuan (CNY)",
+      "THB": "Thai Baht (THB)", "MXN": "Mexican Peso (MXN)", "BRL": "Brazilian Real (BRL)",
+      "SAR": "Saudi Riyal (SAR)", "AED": "UAE Dirham (AED)", "RUB": "Russian Ruble (RUB)",
+      "KZT": "Kazakhstani Tenge (KZT)", "UZS": "Uzbekistani Som (UZS)", "MNT": "Mongolian Tugrik (MNT)"
+    }
   },
   "itineraries": {
     "sectionTitle": "Recommended Itineraries by Region",
-    "sectionSubtitle": "Day-by-day routes for Seoul, Busan, Gangwon, Jeju, Incheon, Northern/Eastern/Southern Gyeonggi (Yongin), Jeolla, and Daejeon.",
+    "sectionSubtitle": "Day-by-day routes and estimated fares for Seoul, Busan, Gangwon (Sokcho & East Coast), Jeju, Incheon (Songdo, Wolmido, Ganghwa), Northern Gyeonggi, Eastern Gyeonggi (Gapyeong, Yangpyeong), Southern Gyeonggi (Yongin), Jeolla (Jeonju), and Daejeon.",
     "openBtn": "View Day-by-Day Details",
     "transitLabel": "Public Transit & Transport",
     "fareLabel": "Est. Fare",
     "plans": [
       {
+        "id": "seoul-4d",
+        "badge": "Seoul · 3 Nights 4 Days",
+        "title": "Seoul Core 3-Night 4-Day Best Itinerary",
+        "summary": "A core route covering Gyeongbokgung, Bukchon Hanok Village, Insadong, Namsan/Han River, Hongdae, and Myeongdong.",
+        "image": "./images/city-seoul.png",
+        "days": [
+          { "day": "Day 1", "title": "Incheon Arrival · Transit Card · Myeongdong Street", "detail": "Arrive at airport → get SIM/eSIM & T-money → head to Seoul via AREX or bus → explore Myeongdong food stalls.", "transit": "AREX All-Stop Train or Airport Limousine Bus (6001, 6015) + Subway Line 4 Myeongdong Station", "oneWayFare": "AREX+subway ~₩4,750 / limousine bus ~₩17,000", "image": "./images/seoul-day1-myeongdong.gif" },
+          { "day": "Day 2", "title": "Gyeongbokgung · Bukchon Hanok Village · Insadong/Ikseon-dong", "detail": "Morning visit to Gyeongbokgung → Bukchon hanok alleys and cafe time in Ikseon-dong → tea houses and shops in Insadong.", "transit": "Subway Line 3 (Gyeongbokgung, Anguk) or Seoul city buses (109, 171, 272)", "oneWayFare": "~₩1,400–₩1,550", "image": "./images/seoul-day2-gyeongbokgung.gif" },
+          { "day": "Day 3", "title": "Hongdae Vibe · Han River or N Seoul Tower", "detail": "Browse Hongdae shops and eateries → walk along the Han River or take in night views from N Seoul Tower.", "transit": "Subway Line 2 (Hongik Univ.) + Line 4 (Myeongdong) or Namsan shuttle buses (01A, 01B)", "oneWayFare": "~₩1,550–₩1,650", "image": "./images/seoul-day3-namsan-hanriver.gif" },
+          { "day": "Day 4", "title": "Seongsu-dong Walk · Airport Transfer & Departure", "detail": "Enjoy Seongsu-dong cafes and pop-ups, then head to Incheon Airport via AREX or limousine bus.", "transit": "Subway Line 2 (Seongsu) → AREX or airport limousine bus", "oneWayFare": "~₩4,750–₩17,000", "image": "./images/seoul-day4-seongsu.gif" }
+        ]
+      },
+      {
+        "id": "busan-3d",
+        "badge": "Busan · 2 Nights 3 Days",
+        "title": "Busan Coast & Atmosphere 2-Night 3-Day Itinerary",
+        "summary": "Haeundae Blue Line Park coastal train, Gamcheon Culture Village, Jagalchi Market seafood, and Gwangalli night views.",
+        "image": "./images/city-busan.png",
+        "days": [
+          { "day": "Day 1", "title": "Travel to Busan · Haeundae & Blue Line Park", "detail": "Arrive in Busan by KTX or flight → ride the coastal train between Mipo and Cheongsapo and walk around Haeundae.", "transit": "KTX (Seoul Station→Busan Station) + Busan Subway Line 2 (Haeundae) or express bus (1003)", "oneWayFare": "KTX standard one-way ~₩54,400 / local subway & bus ~₩1,500–₩2,100", "image": "./images/busan-day1-haeundae.gif" },
+          { "day": "Day 2", "title": "Gamcheon Culture Village · Jagalchi & BIFF Square", "detail": "Explore colorful lanes in Gamcheon Culture Village → seafood at Jagalchi Market and snacks around Nampo-dong.", "transit": "Busan Subway Line 1 (Jagalchi) + village buses (Saha 1-1, Seo-gu 2, 2-2)", "oneWayFare": "~₩1,500–₩1,600", "image": "./images/busan-day2-gamcheon.gif" },
+          { "day": "Day 3", "title": "Gwangalli Ocean View · Return or Departure", "detail": "Relax at a seaside cafe overlooking Gwangan Bridge → head to Busan Station (KTX) or Gimhae Airport.", "transit": "Busan Subway Line 2 (Gwangan) or Busan–Gimhae Light Rail", "oneWayFare": "~₩1,500–₩2,100", "image": "./images/busan-day3-gwangalli.gif" }
+        ]
+      },
+      {
+        "id": "gangwon-3d",
+        "badge": "Gangwon (Sokcho · East Coast) · 2 Nights 3 Days",
+        "title": "Gangwon Sokcho & East Coast 2-Night 3-Day Itinerary",
+        "summary": "East Coast beaches, Sokcho Central Market, Seoraksan scenery, and coastal hops.",
+        "image": "./images/city-gangwon.png",
+        "days": [
+          { "day": "Day 1", "title": "Sokcho Beach · Yeonggeumjeong · Sokcho Central Market", "detail": "Walk along open East Coast sands at Sokcho Beach → coastal views from Yeonggeumjeong → try snacks at Sokcho Central Market.", "transit": "Intercity/express bus to Sokcho + Sokcho city buses (7, 7-1, 9, 9-1)", "oneWayFare": "Sokcho city bus with card ~₩1,530 (cash ₩1,700)", "image": "./images/gangwon-day1-sokcho-beach.gif" },
+          { "day": "Day 2", "title": "Seoraksan National Park & East Coast Hop", "detail": "Take the Gwongeumseong cable car or trail in Seoraksan → move along the East Coast route.", "transit": "Sokcho city bus (7 or 7-1 toward Seoraksan / East Coast)", "oneWayFare": "~₩1,530–₩2,500", "image": "./images/gangwon-day2-seoraksan.gif" },
+          { "day": "Day 3", "title": "East Sea Morning Walk · Return", "detail": "Easy morning at an East Coast ocean-view cafe → head to the bus terminal for return.", "transit": "Sokcho city bus (7, 7-1) → Sokcho Intercity/Express Bus Terminal", "oneWayFare": "With card ~₩1,530", "image": "./images/gangwon-day3-east-coast-morning.gif" }
+        ]
+      },
+      {
+        "id": "jeju-4d",
+        "badge": "Jeju · 3 Nights 4 Days",
+        "title": "Jeju Nature & Coast 3-Night 4-Day Itinerary",
+        "summary": "Seongsan Ilchulbong, trail/coastal cafes, black pork, and citrus treats across Jeju.",
+        "image": "./images/city-jeju.png",
+        "days": [
+          { "day": "Day 1", "title": "Arrive in Jeju & Coastal Walk", "detail": "Arrive at Jeju Airport → coastal cafes and seaside stroll.", "transit": "City buses from Jeju Airport (200s·300s) or airport buses (600, 800)", "oneWayFare": "Regular bus with card ~₩1,150 / airport bus ~₩1,300–₩5,500", "image": "./images/jeju-day1-jeju-coast.gif" },
+          { "day": "Day 2", "title": "Seongsan Ilchulbong & Eastern Jeju", "detail": "Walk around Seongsan Ilchulbong → Seopjikoji and eastern coast.", "transit": "Jeju trunk/express buses (111, 210s toward Seongsan)", "oneWayFare": "Regular ~₩1,150 / express ~₩2,000–₩3,000", "image": "./images/jeju-day2-seongsan-ilchulbong.gif" },
+          { "day": "Day 3", "title": "Oreum/Tea & Western Sunset", "detail": "Walk an oreum or visit a tea museum → sunset on the west coast and black pork barbecue.", "transit": "Jeju city/express buses (150s·250s) or airport bus 600", "oneWayFare": "~₩1,150–₩4,500", "image": "./images/jeju-day3-jeju-sunset.gif" },
+          { "day": "Day 4", "title": "Dongmun Traditional Market · Depart Jeju Airport", "detail": "Pick up citrus snacks and souvenirs at Dongmun Market, then head to Jeju International Airport.", "transit": "Jeju city buses near Dongmun → Jeju International Airport", "oneWayFare": "With card ~₩1,150 (cash ₩1,200)", "image": "./images/jeju-day4-dongmun-market.gif" }
+        ]
+      },
+      {
+        "id": "incheon-ganghwa-1n2d",
+        "badge": "Incheon · 1 Night 2 Days",
+        "title": "Incheon (Songdo · Wolmido) + Ganghwa 1-Night 2-Day Route",
+        "summary": "Day 1 at Songdo Central Park, Chinatown, and Wolmido; Day 2 on Ganghwa Island (Jeondeungsa Daeungjeon & Mani Mountain).",
+        "image": "./images/incheon-day1-songdo-chinatown.gif",
+        "days": [
+          { "day": "Day 1", "title": "Songdo Central Park · Chinatown · Wolmido Coast", "detail": "Chinatown, Songwol-dong, and Songdo Central Park waterfront → Wolmido seawall and Ferris wheel views → stay in Incheon or toward Ganghwa.", "transit": "Subway Line 1 (Incheon), Incheon Subway Line 1 (Central Park), and Incheon city buses", "oneWayFare": "Subway/city bus ~₩1,400–₩1,650 / local taxi ~₩7,000–₩18,000", "image": "./images/incheon-day1-songdo-chinatown.gif" },
+          { "day": "Day 2", "title": "Ganghwa Jeondeungsa Daeungjeon · Mani Mountain → Return", "detail": "Head to Ganghwa → visit Daeungjeon at Jeondeungsa Temple → walk Mani Mountain trails before returning. Buses are infrequent on the island, so rental car or local taxi helps.", "transit": "Intercity/metropolitan bus or rental car + taxi/vehicle on Ganghwa Island", "oneWayFare": "Intercity/metro bus ~₩2,500–₩5,500 / taxi on Ganghwa ~₩10,000–₩25,000 / rental car ~₩45,000–₩80,000/day", "image": "./images/incheon-ganghwa-jeondeungsa-daeungjeon.gif" }
+        ]
+      },
+      {
+        "id": "incheon-ganghwa-2n3d",
+        "badge": "Incheon · 2 Nights 3 Days",
+        "title": "Incheon City & Coast + Ganghwa Relaxed 2-Night 3-Day Route",
+        "summary": "A laid-back 2-night, 3-day route pairing Songdo and Wolmido with Ganghwa's Jeondeungsa Daeungjeon and Mani Mountain.",
+        "image": "./images/incheon-day2-seaside-airport.gif",
+        "days": [
+          { "day": "Day 1", "title": "Songdo Central Park & Chinatown", "detail": "Food and stroll in Chinatown → evening waterfront lights at Songdo Central Park → stay in Incheon.", "transit": "Subway Line 1, Incheon Subway Line 1, or city buses", "oneWayFare": "~₩1,400–₩1,650", "image": "./images/incheon-day1-songdo-chinatown.gif" },
+          { "day": "Day 2", "title": "Wolmido Coast → Ganghwa Jeondeungsa Temple", "detail": "Walk along Wolmido coast then head to Ganghwa → see Daeungjeon at Jeondeungsa and rest by the coast or cafe → stay on Ganghwa.", "transit": "City buses (2, 15, 45, etc.) and buses toward Ganghwa or rental car", "oneWayFare": "Bus ~₩1,500–₩5,000 / Ganghwa local taxi ~₩10,000–₩25,000", "image": "./images/incheon-ganghwa-jeondeungsa-daeungjeon.gif" },
+          { "day": "Day 3", "title": "Ganghwa Mani Mountain Walk · Return", "detail": "Finish with a walk on Mani Mountain → head back to Incheon Airport, Seoul, or the capital area.", "transit": "Ganghwa bus/taxi or rental car → AREX or intercity/metro bus", "oneWayFare": "Bus ~₩1,500–₩5,500 / rental car ~₩45,000–₩80,000/day equiv.", "image": "./images/incheon-ganghwa-manisan.gif" }
+        ]
+      },
+      {
+        "id": "gyeonggi-bukbu-2n3d",
+        "badge": "Northern Gyeonggi · 2 Nights 3 Days",
+        "title": "Northern Gyeonggi Unhurried 2-Night 3-Day Route",
+        "summary": "Connects spots across Goyang, Paju, Dongducheon, and Pocheon at an easy pace over 2 nights and 3 days.",
+        "image": "./images/gyeonggi-bukbu-haengjusanseong-sunset.gif",
+        "days": [
+          { "day": "Day 1", "title": "Goyang (Ilsan Lake Park · Haengjusanseong) · Head to Paju", "detail": "Walk around Ilsan Lake Park → sunset view at Haengjusanseong → Paju Book City and Imjingak Pyeonghwa Nuri → stay in Paju or Goyang.", "transit": "Rail/subway, bus, or rental car", "oneWayFare": "Rail/bus ~₩2,000–₩4,000 / local taxi ~₩10,000–₩20,000", "image": "./images/gyeonggi-bukbu-haengjusanseong-sunset.gif" },
+          { "day": "Day 2", "title": "Move from Paju → Dongducheon → Pocheon", "detail": "Depart Paju (optional Majang Lake suspension bridge) → Nijimori Studio in Dongducheon → to Pocheon Art Valley → stay in Pocheon.", "transit": "Rental car (48–72h often ~₩90,000–₩250,000 + fuel/tolls) or bus + outer taxis", "oneWayFare": "Rental car ~₩45,000–₩85,000/day equiv. / outer taxis ~₩12,000–₩25,000/leg", "image": "./images/pocheon-art-valley.gif" },
+          { "day": "Day 3", "title": "Pocheon Terra Fantasia · Return", "detail": "Visit Pocheon Terra Fantasia and enjoy a relaxed cafe stop → return to Seoul or the capital area.", "transit": "Rental car return or intercity/metro bus + Pocheon taxi", "oneWayFare": "Intercity/metro bus ~₩4,000–₩7,000 / Pocheon taxi ~₩12,000–₩25,000", "image": "./images/pocheon-terra-fantasia.gif" }
+        ]
+      },
+      {
+        "id": "gapyeong-1n2d",
+        "badge": "Eastern Gyeonggi · Gapyeong 1N2D",
+        "title": "Gapyeong Nami Island, Camping & Arboretum 1N2D Essentials",
+        "summary": "A 1-night, 2-day Gapyeong itinerary combining Nami Island walks, a camping stay, and nature trails.",
+        "image": "./images/gyeonggi-dongbu-thumbnail.gif",
+        "days": [
+          { "day": "Day 1", "title": "Arrive in Gapyeong · Nami Island Walk · Campsite Rest", "detail": "Arrive in Gapyeong -> stroll waterfront and forest paths on Nami Island -> check in at a Gapyeong campsite (or glamping/lodging) for evening rest.", "transit": "Gyeongchun Line / ITX-Cheongchun or intercity/metropolitan bus + Gapyeong local taxi or rental car", "oneWayFare": "Train/bus ~₩2,000–₩7,000 / local taxi ~₩10,000–₩25,000 / rental car ~₩45,000–₩85,000/day", "image": "./images/gapyeong-nami-island.gif" },
+          { "day": "Day 2", "title": "Gapyeong Arboretum Walk · Return", "detail": "Morning nature walk in a Gapyeong arboretum -> cafe and lunch before heading back to Seoul/capital area.", "transit": "Rental car or Gapyeong local bus/taxi -> Gyeongchun Line or bus", "oneWayFare": "Bus/taxi by leg ~₩2,000–₩25,000 / rental car ~₩45,000–₩85,000/day equiv.", "image": "./images/gapyeong-arboretum-camping.gif" }
+        ]
+      },
+      {
+        "id": "gapyeong-2n3d",
+        "badge": "Eastern Gyeonggi · Gapyeong 2N3D",
+        "title": "Gapyeong Nami Island, Arboretum & Camping Relaxed 2N3D",
+        "summary": "A relaxed 2-night, 3-day trip covering Nami Island, an arboretum, and a campsite stay.",
+        "image": "./images/gyeonggi-dongbu-thumbnail.gif",
+        "days": [
+          { "day": "Day 1", "title": "Arrive in Gapyeong · Explore Nami Island · Check In", "detail": "Travel to Gapyeong -> explore trails and photo spots on Nami Island -> check in at lodging and unwind.", "transit": "Gyeongchun Line / ITX or intercity/metropolitan bus / rental car", "oneWayFare": "Train/bus ~₩2,000–₩7,500 / rental car ~₩45,000–₩85,000/day", "image": "./images/gapyeong-nami-island.gif" },
+          { "day": "Day 2", "title": "Gapyeong Arboretum · Campsite Stay", "detail": "Walk the arboretum -> head to a Gapyeong campsite for outdoor rest and evening vibes.", "transit": "Rental car recommended, or pair Gapyeong local taxi with regional buses", "oneWayFare": "Local taxi ~₩10,000–₩25,000 / rental car ~₩45,000–₩85,000/day", "image": "./images/gapyeong-arboretum-camping.gif" },
+          { "day": "Day 3", "title": "Morning Stroll & Cafe · Return", "detail": "Depart campsite/lodging and pause at a nearby waterside or forest cafe -> return to Seoul/capital area.", "transit": "Return rental car or take train/bus via Gapyeong Station or terminal", "oneWayFare": "Train/bus ~₩2,000–₩7,500", "image": "./images/gapyeong-arboretum-camping.gif" }
+        ]
+      },
+      {
+        "id": "yangpyeong-1n2d",
+        "badge": "Eastern Gyeonggi · Yangpyeong 1N2D",
+        "title": "Yangpyeong Paldang Dam Bike Route & Pension Getaway 1N2D",
+        "summary": "A 1-night, 2-day Yangpyeong itinerary featuring the Paldang–Yangpyeong bike route and pension stay.",
+        "image": "./images/gyeonggi-dongbu-thumbnail.gif",
+        "days": [
+          { "day": "Day 1", "title": "Paldang–Yangpyeong Bike Route · Pension Check-In", "detail": "Ride the waterfront bike path from Paldang Dam toward Yangpyeong, then check into a riverside or hillside pension for evening rest.", "transit": "Gyeongui-Jungang Line / KTX or bus/car + waterfront bike path and local taxi/pickup/car to pension", "oneWayFare": "Train/bus ~₩2,000–₩6,500 / bike rental & local taxi separate (taxi ~₩8,000–₩22,000)", "image": "./images/yangpyeong-paldang-bike.gif" },
+          { "day": "Day 2", "title": "Morning Pension Rest & Cafe · Return", "detail": "Walk around the pension and check out -> relax at a nearby cafe before returning to Seoul/capital area.", "transit": "Taxi/car or Gyeongui-Jungang Line/bus via Yangpyeong Station or terminal", "oneWayFare": "Train/bus ~₩2,000–₩6,500 / local taxi ~₩8,000–₩22,000", "image": "./images/yangpyeong-paldang-bike.gif" }
+        ]
+      },
+      {
         "id": "yongin-1n2d",
         "badge": "Southern Gyeonggi · Yongin 1N2D",
         "title": "Yongin Korean Folk Village & Everland 1N2D Course",
-        "summary": "Korean Folk Village and Everland split across 1 night and 2 days.",
+        "summary": "A dedicated 1-night, 2-day Yongin itinerary pairing traditional hanoks and performances at Korean Folk Village with a full day at Everland theme park.",
         "image": "./images/yongin-thumbnai.png",
         "days": [
-          { "day": "Day 1", "title": "Korean Folk Village · Hotel Check-In", "detail": "Folk performances and hotel check-in.", "transit": "Bundang Line + Sanggal Station bus/taxi", "oneWayFare": "~₩1,800–₩3,500", "image": "./images/yongin-day1-folk-village.gif" },
-          { "day": "Day 2", "title": "Everland Full Day · Return", "detail": "Rides, gardens, and parades.", "transit": "EverLine + Bundang Line/bus", "oneWayFare": "~₩2,000–₩4,200", "image": "./images/yongin-day2-everland.gif" }
+          { "day": "Day 1", "title": "Korean Folk Village Walk · Hotel Check-In", "detail": "Explore Joseon-era village alleys and traditional folk performances, then check in at a hotel or resort near Giheung or Everland.", "transit": "Bundang Line & regional bus connection + Sanggal Station transfer or local taxi", "oneWayFare": "Bus/subway ~₩1,800–₩3,500 / local taxi separate", "image": "./images/yongin-day1-folk-village.gif" },
+          { "day": "Day 2", "title": "Full-Day Everland Tour · Return", "detail": "Enjoy Everland's rides, seasonal gardens, and parades from the morning before returning to Seoul or the capital area.", "transit": "Yongin EverLine light rail + Bundang Line/regional bus or direct seated bus", "oneWayFare": "Public transit ~₩2,000–₩4,200", "image": "./images/yongin-day2-everland.gif" }
+        ]
+      },
+      {
+        "id": "jeolla-3d",
+        "badge": "Jeolla (Jeonju) · 2 Nights 3 Days",
+        "title": "Jeolla Jeonju Hanok Village & Food 2-Night 3-Day Itinerary",
+        "summary": "Jeonju Hanok Village, Gyeonggijeon, Nambu Market, and regional dishes across Jeolla.",
+        "image": "./images/city-jeolla.png",
+        "days": [
+          { "day": "Day 1", "title": "Jeonju Hanok Village Walk & Jeonju Bibimbap", "detail": "Stroll traditional rooflines in Jeonju Hanok Village → taste Jeonju bibimbap and Jeolla side dishes.", "transit": "From Jeonju Station Bus 119 or from Bus Terminal Bus 79 → Hanok Village / Jeondong Cathedral stop", "oneWayFare": "Transit card ~₩1,650 (cash ₩1,700)", "image": "./images/jeolla-day1-jeonju-hanok.gif" },
+          { "day": "Day 2", "title": "Gyeonggijeon · Jeondong Cathedral · Nambu Night Market", "detail": "Visit Gyeonggijeon and Jeondong Cathedral → overlook from Omokdae → snacks and youth zone at Nambu Market.", "transit": "Jeonju city buses (79, 119, 508, etc.) or city taxi", "oneWayFare": "Bus with card ~₩1,650 / taxi ~₩7,000–₩8,000", "image": "./images/jeolla-day2-nambu-night-market.gif" },
+          { "day": "Day 3", "title": "Traditional Tea House & Final Jeolla Bite", "detail": "Tea at a hanok tea house → sample Jeolla specialties before heading to the station or terminal.", "transit": "Jeonju city buses (79, 119) → Jeonju Station or Bus Terminal", "oneWayFare": "Transit card ~₩1,650", "image": "./images/jeolla-day3-hanok-tea.gif" }
+        ]
+      },
+      {
+        "id": "daejeon-2d",
+        "badge": "Daejeon · 1 Night 2 Days",
+        "title": "Daejeon Sungsimdang & Old Town 1-Night 2-Day Itinerary",
+        "summary": "Popular bakery Sungsimdang, kal-guksu/spicy tofu near Central Market, and Daecheongho or city park strolls.",
+        "image": "./images/city-daejeon.png",
+        "days": [
+          { "day": "Day 1", "title": "Daejeon Sungsimdang Stop & Central Market Eats", "detail": "Visit Daejeon's signature bakery Sungsimdang → kal-guksu or dubu-duruchigi near Central Market.", "transit": "Daejeon Subway Line 1 (Jungangno, Daejeon Station) or Daejeon city buses", "oneWayFare": "~₩1,400–₩1,550", "image": "./images/daejeon-day1-sungsimdang.gif" },
+          { "day": "Day 2", "title": "City Park / Daecheongho Stroll & Return", "detail": "Easy walk at a city park or toward Daecheongho Lake → depart from Daejeon Station or Complex Terminal.", "transit": "Daejeon city buses (101, 311, 606, etc.) and Subway Line 1", "oneWayFare": "~₩1,400–₩1,550", "image": "./images/daejeon-day2-daecheongho.gif" }
         ]
       }
     ]
   },
   "destinations": {
     "sectionTitle": "Regional Destinations",
-    "sectionSubtitle": "Explore itineraries for Seoul, Busan, Gangwon, Jeju, Incheon, Northern/Eastern/Southern Gyeonggi (Yongin), Jeolla, and Daejeon.",
+    "sectionSubtitle": "Explore itineraries for Seoul, Busan, Gangwon, Jeju, Incheon (Songdo, Wolmido, Ganghwa), Northern Gyeonggi, Eastern Gyeonggi (Gapyeong, Yangpyeong), Southern Gyeonggi (Yongin), Jeolla, and Daejeon.",
     "spots": []
   },
   "budget": {
-    "sectionTitle": "Korea Travel Prices & Budget Calculator",
-    "sectionSubtitle": "Estimate costs by trip length, travel style, and airport transfer.",
+    "sectionTitle": "Korea Travel Prices · Taxi Fares by City & Budget Calculator",
+    "sectionSubtitle": "Pick trip days, daily travel style, and airport transfer to estimate rough costs.",
     "daysLabel": "Trip Duration (Days)",
     "styleLabel": "Daily Travel Style",
     "transferLabel": "Airport Transfer (Round Trip)",
     "currencyLabel": "Converted Currency",
     "styles": {
-      "budget": { "label": "Budget Saver", "perDayKrw": 85000, "desc": "Snacks & transit" },
-      "standard": { "label": "Balanced Standard", "perDayKrw": 155000, "desc": "Casual dining & cafes" },
-      "comfort": { "label": "Comfort Plus", "perDayKrw": 260000, "desc": "BBQ, taxis & tours" }
+      "budget": { "label": "Budget Saver", "perDayKrw": 85000, "desc": "Snacks, chicken/simple meals, mostly subway & bus" },
+      "standard": { "label": "Balanced Standard", "perDayKrw": 155000, "desc": "Casual restaurants, cafes, admission tickets & occasional taxi" },
+      "comfort": { "label": "Comfort Plus", "perDayKrw": 260000, "desc": "More barbecue/dining out, shopping, taxis & tours" }
     },
     "transfers": {
-      "allstop": { "label": "AREX All-Stop", "krw": 9500 },
-      "express": { "label": "AREX Express", "krw": 22000 },
-      "bus": { "label": "Limousine Bus", "krw": 34000 }
+      "allstop": { "label": "AREX All-Stop Train (Round Trip)", "krw": 9500 },
+      "express": { "label": "AREX Express Train (Round Trip)", "krw": 22000 },
+      "bus": { "label": "Airport Limousine Bus (Round Trip)", "krw": 34000 }
     },
     "estimatedTotalKrw": "Estimated Total (KRW)",
-    "perDayAvg": "Daily budget",
-    "transferCostLabel": "Airport transfer",
+    "perDayAvg": "Daily food, transit & sight budget",
+    "transferCostLabel": "Airport round-trip transfer",
     "priceBenchmarksTitle": "Local Price Benchmarks",
-    "benchmarks": [{ "item": "Subway / bus base", "price": "~₩1,400–₩1,550" }],
-    "taxiSectionTitle": "Standard Taxi Base Fares",
-    "taxiNote": "Reference fares.",
-    "taxiFares": [{ "region": "Seoul · Incheon · Busan", "fare": "₩4,800" }]
+    "benchmarks": [
+      { "item": "Subway / city bus base fare", "price": "~₩1,400–₩1,550" },
+      { "item": "Kimbap / snack / casual meal", "price": "₩8,000–₩13,000" },
+      { "item": "Whole fried chicken (chain avg.)", "price": "₩18,000–₩24,000" },
+      { "item": "Cafe Americano / latte", "price": "₩4,500–₩6,500" },
+      { "item": "Samgyeopsal / BBQ meal (per person)", "price": "₩18,000–₩30,000" }
+    ],
+    "taxiSectionTitle": "Standard Taxi Base Fares by City (Reference)",
+    "taxiNote": "Based on standard medium-taxi base fares (subject to local revisions and late-night surcharges).",
+    "taxiFares": [
+      { "region": "Seoul · Incheon · Busan", "fare": "₩4,800" },
+      { "region": "Daegu", "fare": "₩4,500" },
+      { "region": "Daejeon · Gwangju · Jeju · Gangwon · Jeolla", "fare": "₩4,000–₩4,800" }
+    ]
   }
 };
