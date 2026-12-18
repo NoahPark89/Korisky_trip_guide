@@ -502,15 +502,7 @@ travelData["ko"] = {
       },
       "links": [
         {
-          "label": "롯데렌터카 공식 사이트",
-          "url": "https://www.lotterentacar.net/hp/eng/reservation/index.do"
-        },
-        {
-          "label": "SK렌터카 공식 사이트",
-          "url": "https://www.skcarrental.com/eng/"
-        },
-        {
-          "label": "트립닷컴 인천공항 렌터카 예약",
+          "label": "인천공항 렌터카 예약",
           "url": "https://www.trip.com/t/mloZug29cX2"
         }
       ]
@@ -519,11 +511,11 @@ travelData["ko"] = {
       "id": 15,
       "category": "transport",
       "badge": "KTX · 기차 예매",
-      "title": "서울역 → 부산·대전·여수·전주 KTX 이동 & 예매",
+      "title": "KTX 예매하기",
       "summary": "서울역에서 출발하는 주요 지방 KTX 노선(부산·대전·여수·전주)과 바로 예매 링크를 정리했습니다.",
       "detail": "주말·성수기에는 인기 시간대 KTX 좌석이 빨리 매진되는 편이니 미리 예매하는 게 좋습니다. 아래 노선별 링크에서 바로 일정 조회와 예매를 진행할 수 있습니다.",
       "ctaLabel": "KTX 노선·예매 보기",
-      "image": "./images/tip-arex.png",
+      "image": "./images/tip-ktx.png.png",
       "locationGuide": {
         "heading": "서울역 출발 주요 KTX 노선 안내",
         "items": [
@@ -550,10 +542,7 @@ travelData["ko"] = {
         ]
       },
       "links": [
-        {
-          "label": "코레일(LetsKorail) 공식",
-          "url": "https://www.letskorail.com/"
-        },
+      
         {
           "label": "서울 → 부산 KTX 예매",
           "url": "https://www.trip.com/t/YLxtatC9cX2"
