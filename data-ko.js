@@ -516,7 +516,7 @@ travelData["ko"] = {
       "summary": "서울역에서 출발하는 주요 지방 KTX 노선(부산·대전·여수·전주)과 바로 예매 링크를 정리했습니다.",
       "detail": "주말·성수기에는 인기 시간대 KTX 좌석이 빨리 매진되는 편이니 미리 예매하는 게 좋습니다. 아래 노선별 링크에서 바로 일정 조회와 예매를 진행할 수 있습니다.",
       "ctaLabel": "KTX 노선·예매 보기",
-      "image": "./images/tip-ktx.png.png",
+      "image": "./images/tip-ktx.png",
       "locationGuide": {
         "heading": "서울역 출발 주요 KTX 노선 안내",
         "items": [
