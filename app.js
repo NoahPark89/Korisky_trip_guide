@@ -12,29 +12,88 @@ const langLabels = {
   de: "English"
 };
 
-
-const PARTNER_BANNER_URLS = {
-  en: "https://www.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  ar: "https://www.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  ja: "https://jp.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  zh: "https://hk.trip.com/partners/widgets/DB22338290?Allianceid=11761422&SID=338677557&trip_sub1=",
-  ko: "https://kr.trip.com/partners/widgets/DB22338290?Allianceid=11761422&SID=338677557&trip_sub1=",
-  th: "https://th.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  ru: "https://ru.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  de: "https://de.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  fr: "https://fr.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
-  es: "https://es.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1="
+const PARTNER_BANNER_CONFIG = {
+  ko: {
+    widgetId: "DB22338913",
+    width: 728,
+    height: 90,
+    src: "https://www.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  en: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://www.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  ar: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://www.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  ja: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://jp.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  zh: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://hk.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  th: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://th.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  ru: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://ru.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  de: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://de.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  es: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://es.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  },
+  fr: {
+    widgetId: "S22338990",
+    width: 900,
+    height: 200,
+    src: "https://fr.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
+  }
 };
 
 function syncPartnerBanner(lang) {
   const frame = document.getElementById("partner-banner-frame");
+  const wrap = document.getElementById("partner-banner-wrap");
   if (!frame) return;
-  const targetUrl = PARTNER_BANNER_URLS[lang] || PARTNER_BANNER_URLS.en;
-  if (frame.getAttribute("src") !== targetUrl) {
-    frame.setAttribute("src", targetUrl);
+
+  const cfg = PARTNER_BANNER_CONFIG[lang] || PARTNER_BANNER_CONFIG.en;
+  frame.dataset.partnerWidget = cfg.widgetId;
+  frame.dataset.bannerSize = `${cfg.width}x${cfg.height}`;
+  frame.style.width = `${cfg.width}px`;
+  frame.style.height = `${cfg.height}px`;
+
+  if (wrap) {
+    wrap.style.maxWidth = `${cfg.width + 40}px`;
+  }
+
+  if (frame.getAttribute("src") !== cfg.src) {
+    frame.setAttribute("src", cfg.src);
   }
 }
-
 
 const defaultNavBookingLabels = {
   ko: "호텔, 공연티켓 예매",
@@ -135,6 +194,7 @@ function renderPage() {
     langToggleBtn.textContent = langLabels[currentLang] || "한국어";
   }
   updateLangButtons();
+  syncPartnerBanner(currentLang);
 
   const heroBadge = document.getElementById("hero-badge");
   if (heroBadge && data.badge) heroBadge.textContent = data.badge;
