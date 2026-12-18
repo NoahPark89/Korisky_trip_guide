@@ -42,14 +42,19 @@
     }
 
     .partner-banner-frame {
-      width: 728px;
-      height: 90px;
+      width: 900px;
+      height: 200px;
       border: 0;
       display: block;
       flex-shrink: 0;
     }
 
-    @media (max-width: 767px) {
+    .partner-banner-frame[data-banner-size="728x90"] {
+      width: 728px;
+      height: 90px;
+    }
+
+    @media (max-width: 959px) {
       .partner-banner-scale-wrap {
         width: 100%;
         overflow: hidden;
@@ -57,6 +62,11 @@
         justify-content: center;
       }
       .partner-banner-frame {
+        transform: scale(0.38);
+        transform-origin: center center;
+        margin: -62px -279px;
+      }
+      .partner-banner-frame[data-banner-size="728x90"] {
         transform: scale(0.46);
         transform-origin: center center;
         margin: -24px -196px;
@@ -139,13 +149,14 @@
   </section>
 
   <main class="max-w-6xl mx-auto px-5 pt-6 pb-10">
-    <!-- 히어로 하단 ~ 메인 탭 바 사이 배너 영역 -->
+    <!-- 히어로 하단 ~ 메인 탭 바 사이 배너/검색 위젯 영역 -->
     <div class="w-full flex justify-center py-6 sm:py-8 mb-6">
-      <div class="partner-banner-scale-wrap w-full max-w-[768px] rounded-2xl bg-white/90 border border-stone-200/80 p-2 sm:p-3 shadow-sm">
-     <iframe
+      <div id="partner-banner-wrap" class="partner-banner-scale-wrap w-full max-w-[940px] rounded-2xl bg-white/90 border border-stone-200/80 p-2 sm:p-3 shadow-sm">
+        <iframe
           id="partner-banner-frame"
-          data-partner-widget="DB22338913"
-          src="https://www.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1="
+          data-partner-widget="S22338990"
+          data-banner-size="900x200"
+          src="https://www.trip.com/partners/widgets/S22338990?Allianceid=11761422&SID=338677557&trip_sub1="
           frameborder="0"
           scrolling="no"
           loading="lazy"
