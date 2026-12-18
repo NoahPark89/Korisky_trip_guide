@@ -12,6 +12,30 @@ const langLabels = {
   de: "English"
 };
 
+
+const PARTNER_BANNER_URLS = {
+  en: "https://www.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  ar: "https://www.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  ja: "https://jp.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  zh: "https://hk.trip.com/partners/widgets/DB22338290?Allianceid=11761422&SID=338677557&trip_sub1=",
+  ko: "https://kr.trip.com/partners/widgets/DB22338290?Allianceid=11761422&SID=338677557&trip_sub1=",
+  th: "https://th.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  ru: "https://ru.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  de: "https://de.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  fr: "https://fr.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1=",
+  es: "https://es.trip.com/partners/widgets/DB22338913?Allianceid=11761422&SID=338677557&trip_sub1="
+};
+
+function syncPartnerBanner(lang) {
+  const frame = document.getElementById("partner-banner-frame");
+  if (!frame) return;
+  const targetUrl = PARTNER_BANNER_URLS[lang] || PARTNER_BANNER_URLS.en;
+  if (frame.getAttribute("src") !== targetUrl) {
+    frame.setAttribute("src", targetUrl);
+  }
+}
+
+
 const defaultNavBookingLabels = {
   ko: "호텔, 공연티켓 예매",
   en: "Hotels & Show Tickets",
