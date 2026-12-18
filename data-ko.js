@@ -508,6 +508,67 @@ travelData["ko"] = {
         {
           "label": "SK렌터카 공식 사이트",
           "url": "https://www.skcarrental.com/eng/"
+        },
+        {
+          "label": "트립닷컴 인천공항 렌터카 예약",
+          "url": "https://www.trip.com/t/mloZug29cX2"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category": "transport",
+      "badge": "KTX · 기차 예매",
+      "title": "서울역 → 부산·대전·여수·전주 KTX 이동 & 예매",
+      "summary": "서울역에서 출발하는 주요 지방 KTX 노선(부산·대전·여수·전주)과 바로 예매 링크를 정리했습니다.",
+      "detail": "주말·성수기에는 인기 시간대 KTX 좌석이 빨리 매진되는 편이니 미리 예매하는 게 좋습니다. 아래 노선별 링크에서 바로 일정 조회와 예매를 진행할 수 있습니다.",
+      "ctaLabel": "KTX 노선·예매 보기",
+      "image": "./images/tip-arex.png",
+      "locationGuide": {
+        "heading": "서울역 출발 주요 KTX 노선 안내",
+        "items": [
+          {
+            "tag": "서울 → 부산",
+            "place": "경부선 KTX · 약 2시간 15분~2시간 45분",
+            "desc": "해운대·광안리·자갈치 코스 연결, 주말·연휴 조기 매진 잦음"
+          },
+          {
+            "tag": "서울 → 대전",
+            "place": "경부선 KTX · 약 50분~1시간 내외",
+            "desc": "성심당·원도심 당일치기나 1박 2일에 가장 많이 이용하는 구간"
+          },
+          {
+            "tag": "서울 → 여수엑스포",
+            "place": "전라선 KTX · 약 3시간 내외",
+            "desc": "여수 밤바다·해상케이블카 이동 시 직통 열차 시간표 확인 권장"
+          },
+          {
+            "tag": "서울 → 전주",
+            "place": "전라선 KTX · 약 1시간 40분~2시간 내외",
+            "desc": "전주한옥마을·남부시장 미식 여행 시 가장 편리한 이동 수단"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "코레일(LetsKorail) 공식",
+          "url": "https://www.letskorail.com/"
+        },
+        {
+          "label": "서울 → 부산 KTX 예매",
+          "url": "https://www.trip.com/t/YLxtatC9cX2"
+        },
+        {
+          "label": "서울 → 대전 KTX 예매",
+          "url": "https://www.trip.com/t/JrxxGgD9cX2"
+        },
+        {
+          "label": "서울 → 여수 KTX 예매",
+          "url": "https://www.trip.com/t/MLO4XHE9cX2"
+        },
+        {
+          "label": "서울 → 전주 KTX 예매",
+          "url": "https://www.trip.com/t/e9UyDpE9cX2"
         }
       ]
     }
@@ -523,6 +584,7 @@ travelData["ko"] = {
       "USD": "미국 달러 (USD)",
       "EUR": "유로 (EUR)",
       "JPY": "일본 엔 (JPY)",
+      "CNY": "중국 위안 (CNY)",
       "THB": "태국 바트 (THB)",
       "MXN": "멕시코 페소 (MXN)",
       "BRL": "브라질 헤알 (BRL)",
