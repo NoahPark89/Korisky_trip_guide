@@ -117,7 +117,7 @@
   </section>
 
   <main class="max-w-6xl mx-auto px-5 py-10">
-    <!-- 중앙 상단: 여행 팁 / 환율·일정·예산 / 지역별 추천 여행지 탭 -->
+    <!-- 중앙 상단: 여행 팁 / 환율·일정·예산 / 지역별 추천 여행지 / 호텔·공연티켓 예매 -->
     <div class="flex justify-center mb-8">
       <div class="inline-flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 p-2 rounded-3xl bg-white/95 border border-stone-200/90 shadow-md">
         <button
@@ -165,6 +165,20 @@
           </span>
           <span class="view-nav-label">지역별 추천 여행지</span>
         </button>
+
+        <a
+          id="nav-btn-booking"
+          href="https://www.trip.com/t/mCvsJo98cX2"
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          onclick="if (typeof gtag === 'function') gtag('event', 'affiliate_click', { provider: 'tripcom', placement: 'main_nav_booking' });"
+          class="group flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-black bg-[#2577E3] hover:bg-[#1B5FC0] text-white shadow-sm transition-all duration-300 whitespace-nowrap">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center bg-white/20 text-white group-hover:scale-105 transition-transform text-sm">
+            🎫
+          </span>
+          <span data-i18n="navBooking">호텔, 공연티켓 예매</span>
+          <span class="text-xs opacity-90">↗</span>
+        </a>
       </div>
     </div>
 
